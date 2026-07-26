@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Invoice Information</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #17202f;
+      --muted: #667085;
+      --border: #dfe3ec;
+      --accent: #3155e6;
+      --accent-soft: #eaeefc;
+      --ok: #0f7b45;
+      --ok-soft: #e6f5ec;
+      --warn: #9a5b00;
+      --warn-soft: #fdf1de;
+      --err: #b42318;
+      --err-soft: #fdeceb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10131a;
+        --card: #181c25;
+        --text: #e8ecf4;
+        --muted: #98a2b3;
+        --border: #2a3140;
+        --accent: #7f9bff;
+        --accent-soft: #1d2436;
+        --ok: #63d09b;
+        --ok-soft: #14261d;
+        --warn: #e5b168;
+        --warn-soft: #2a2114;
+        --err: #f58e84;
+        --err-soft: #2c1917;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2.5rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    main { max-width: 780px; margin: 0 auto; }
+
+    header { margin-bottom: 1.75rem; }
+
+    h1 { margin: 0 0 .35rem; font-size: 1.6rem; letter-spacing: -.015em; }
+
+    header p { margin: 0; color: var(--muted); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .drop {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 220px;
+      border: 2px dashed var(--border);
+      border-radius: 0;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+
+    .drop:hover, .drop.over {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .drop strong { display: block; margin-bottom: .3rem; }
+
+    .drop span { color: var(--muted); font-size: .875rem; }
+
+    input[type="file"] { display: none; }
+
+    .filename {
+      margin-top: 1rem;
+      font-size: .9rem;
+      color: var(--muted);
+      word-break: break-all;
+    }
+
+    button {
+      margin-top: 1.25rem;
+      width: 100%;
+      padding: .8rem 1rem;
+      font: inherit;
+      font-weight: 600;
+      color: #fff;
+      background: var(--accent);
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:disabled { opacity: .55; cursor: not-allowed; }
+
+    .banner {
+      display: flex;
+      gap: .6rem;
+      align-items: flex-start;
+      padding: .85rem 1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .banner.loaded { background: var(--ok-soft); color: var(--ok); }
+    .banner.duplicate { background: var(--warn-soft); color: var(--warn); }
+    .banner.validation_failed,
+    .banner.error { background: var(--err-soft); color: var(--err); }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .chip {
+      font-size: .78rem;
+      padding: .2rem .6rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    a.chip {
+      text-decoration: none;
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    h2 { font-size: .95rem; margin: 0 0 .7rem; }
+
+    .fields { overflow-x: auto; }
+
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+
+    th, td {
+      text-align: left;
+      padding: .5rem .6rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th { width: 42%; font-weight: 500; color: var(--muted); }
+
+    td { font-variant-numeric: tabular-nums; }
+
+    .null { color: var(--muted); font-style: italic; }
+
+    ul.errors { margin: 0; padding-left: 1.15rem; color: var(--err); font-size: .9rem; }
+
+    details { margin-top: 1.1rem; }
+
+    summary { cursor: pointer; color: var(--muted); font-size: .875rem; }
+
+    pre {
+      margin: .7rem 0 0;
+      padding: .8rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: .8rem;
+      white-space: pre-wrap;
+    }
+
+    footer { text-align: center; color: var(--muted); font-size: .85rem; }
+
+    footer a { color: var(--accent); }
+
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Invoice Information</h1>
+      <p>Upload a PDF or photo of an invoice to store it in a structured database.</p>
+    </header>
+
+    <form class="card" id="form">
+      <label class="drop" id="drop" for="file">
+        <strong>Choose a file or drop it here</strong>
+        <span>PDF, JPG, JPEG, or PNG &mdash; up to 15 MB</span>
+        <input type="file" id="file" name="file" accept=".pdf,.jpg,.jpeg,.png" />
+      </label>
+      <div class="filename" id="filename">No file selected.</div>
+      <button type="submit" id="submit" disabled>Extract and store</button>
+    </form>
+
+    <section class="card hidden" id="result"></section>
+
+    <footer>
+      Stored invoices at <a href="/invoices">/invoices</a>
+    </footer>
+  </main>
+
+  <script>
+    const form = document.getElementById("form");
+    const fileInput = document.getElementById("file");
+    const drop = document.getElementById("drop");
+    const filenameEl = document.getElementById("filename");
+    const submit = document.getElementById("submit");
+    const result = document.getElementById("result");
+
+    const LABELS = {
+      invoice_number: "Invoice number",
+      invoice_date: "Invoice date",
+      seller: "Seller",
+      client: "Client",
+      seller_tax_id: "Seller tax ID",
+      client_tax_id: "Client tax ID",
+      iban: "IBAN",
+      net_total: "Net total",
+      vat_total: "VAT total",
+      gross_total: "Gross total",
+      bill_to: "Bill to",
+      ship_to: "Ship to",
+      ship_mode: "Ship mode",
+      order_id: "Order ID",
+      subtotal: "Subtotal",
+      discount: "Discount",
+      shipping: "Shipping",
+      total: "Total",
+      balance_due: "Balance due",
+    };
+
+    function showFile() {
+      const file = fileInput.files[0];
+      filenameEl.textContent = file ? file.name : "No file selected.";
+      submit.disabled = !file;
+    }
+
+    fileInput.addEventListener("change", showFile);
+
+    ["dragenter", "dragover"].forEach((name) =>
+      drop.addEventListener(name, (event) => {
+        event.preventDefault();
+        drop.classList.add("over");
+      })
+    );
+
+    ["dragleave", "drop"].forEach((name) =>
+      drop.addEventListener(name, () => drop.classList.remove("over"))
+    );
+
+    drop.addEventListener("drop", (event) => {
+      event.preventDefault();
+      if (event.dataTransfer.files.length) {
+        fileInput.files = event.dataTransfer.files;
+        showFile();
+      }
+    });
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (character) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;",
+        '"': "&quot;", "'": "&#39;",
+      })[character]);
+    }
+
+    function renderFields(invoice) {
+      const rows = Object.keys(LABELS)
+        .filter((key) => key in invoice)
+        .map((key) => {
+          const value = invoice[key];
+          const cell =
+            value === null || value === undefined || value === ""
+              ? '<span class="null">not found</span>'
+              : escapeHtml(value);
+          return `<tr><th>${LABELS[key]}</th><td>${cell}</td></tr>`;
+        })
+        .join("");
+
+      return rows
+        ? `<h2>Extracted data</h2><div class="fields"><table>${rows}</table></div>`
+        : "";
+    }
+
+    function render(data, httpOk) {
+      result.classList.remove("hidden");
+
+      if (!httpOk) {
+        result.innerHTML =
+          `<div class="banner error">${escapeHtml(data.detail || "Upload failed.")}</div>`;
+        return;
+      }
+
+      let html = `<div class="banner ${data.status}">${escapeHtml(data.message)}</div>`;
+
+      html += '<div class="meta">';
+      html += `<span class="chip">layout: ${escapeHtml(data.layout)}</span>`;
+      html += `<span class="chip">file: ${escapeHtml(data.source_file)}</span>`;
+      if (data.file_url) {
+        html += `<a class="chip" href="${escapeHtml(data.file_url)}" target="_blank" rel="noopener">Open file &#8599;</a>`;
+      }
+      html += "</div>";
+
+      if (data.errors && data.errors.length) {
+        html += "<h2>Validation errors</h2><ul class='errors'>";
+        html += data.errors.map((error) => `<li>${escapeHtml(error)}</li>`).join("");
+        html += "</ul>";
+      }
+
+      html += renderFields(data.invoice || {});
+
+      if (data.raw_text) {
+        html +=
+          "<details><summary>Show extracted text</summary>" +
+          `<pre>${escapeHtml(data.raw_text)}</pre></details>`;
+      }
+
+      result.innerHTML = html;
+    }
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (!fileInput.files[0]) return;
+
+      submit.disabled = true;
+      submit.textContent = "Processing…";
+      result.classList.add("hidden");
+
+      const body = new FormData();
+      body.append("file", fileInput.files[0]);
+
+      try {
+        const response = await fetch("/invoices/upload", { method: "POST", body });
+        render(await response.json(), response.ok);
+      } catch (error) {
+        render({ detail: `Could not reach the API: ${error.message}` }, false);
+      } finally {
+        submit.disabled = false;
+        submit.textContent = "Extract and store";
+      }
+    });
+  </script>
+</body>
+</html>

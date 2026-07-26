@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Invoice ETL: files saved by the upload API
+data/uploads/
