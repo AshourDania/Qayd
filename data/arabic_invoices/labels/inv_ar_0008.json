@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0008",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "61049",
+  "invoice_date": "2025-07-10",
+  "bill_to": "أحمد لطيفة السهلي",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-468845-49139",
+  "currency": "SAR",
+  "subtotal": 2002.92,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 63.61,
+  "total": 2066.53,
+  "balance_due": 2066.53,
+  "net_total": 2002.92,
+  "gross_total": 2066.53,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-3503",
+      "quantity": 3,
+      "rate": 369.7,
+      "amount": 1109.1
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-7678",
+      "quantity": 4,
+      "rate": 108.63,
+      "amount": 434.52
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-7812",
+      "quantity": 6,
+      "rate": 76.55,
+      "amount": 459.3
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.82,
+    "blur_radius": 0.77,
+    "noise_sigma": 5.5,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0008.pdf",
+    "image": "images/inv_ar_0008.jpg"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0135",
+  "layout": "ocr",
+  "invoice_number": "70194264",
+  "invoice_date": "2024-09-23",
+  "issue_time": "13:23:47",
+  "seller": "مجموعة الوفاء للاستشارات الهندسية وشركاه",
+  "client": "مجموعة الإتقان للطباعة والنشر المحدودة",
+  "seller_address": {
+    "building": "8145",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الحمراء",
+    "city": "جدة",
+    "postal_code": "24729",
+    "additional": "9581"
+  },
+  "client_address": {
+    "building": "1358",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الصفراء",
+    "city": "بريدة",
+    "postal_code": "19983",
+    "additional": "3112"
+  },
+  "seller_tax_id": "391093371189543",
+  "client_tax_id": "373820236848553",
+  "iban": "SA4740090367881278686694",
+  "currency": "SAR",
+  "net_total": 905.03,
+  "vat_total": 135.75,
+  "gross_total": 1040.78,
+  "items": [
+    {
+      "no": 1,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 815.4,
+      "net_amount": 815.4,
+      "vat_rate": 15,
+      "vat_amount": 122.31,
+      "gross_amount": 937.71
+    },
+    {
+      "no": 2,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 89.63,
+      "net_amount": 89.63,
+      "vat_rate": 15,
+      "vat_amount": 13.44,
+      "gross_amount": 103.07
+    }
+  ],
+  "qr_payload": "AUzZhdis2YXZiNi52Kkg2KfZhNmI2YHYp9ihINmE2YTYp9iz2KrYtNin2LHYp9iqINin2YTZh9mG2K/Ys9mK2Kkg2YjYtNix2YPYp9mHAg8zOTEwOTMzNzExODk1NDMDFDIwMjQtMDktMjNUMTM6MjM6NDdaBAcxMDQwLjc4BQYxMzUuNzU=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.41,
+    "blur_radius": 0.28,
+    "noise_sigma": 2.9,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0135.pdf",
+    "image": "images/inv_ar_0135.jpg"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0081",
+  "layout": "ocr",
+  "invoice_number": "18866414",
+  "invoice_date": "2025-06-12",
+  "issue_time": "13:25:11",
+  "seller": "متجر الجزيرة للمواد الغذائية القابضة",
+  "client": "مصنع الأفق للمقاولات العامة القابضة",
+  "seller_address": {
+    "building": "4411",
+    "street": "شارع الثلاثين",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "25265",
+    "additional": "6606"
+  },
+  "client_address": {
+    "building": "4869",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الصفراء",
+    "city": "بريدة",
+    "postal_code": "32941",
+    "additional": "2276"
+  },
+  "seller_tax_id": "324599281615813",
+  "client_tax_id": "348769639382763",
+  "iban": "SA2480719975817246191965",
+  "currency": "SAR",
+  "net_total": 484.5,
+  "vat_total": 72.68,
+  "gross_total": 557.18,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 5,
+      "unit": "كرتون",
+      "unit_price": 96.9,
+      "net_amount": 484.5,
+      "vat_rate": 15,
+      "vat_amount": 72.68,
+      "gross_amount": 557.18
+    }
+  ],
+  "qr_payload": "AUTZhdiq2KzYsSDYp9mE2KzYstmK2LHYqSDZhNmE2YXZiNin2K8g2KfZhNi62LDYp9im2YrYqSDYp9mE2YLYp9io2LbYqQIPMzI0NTk5MjgxNjE1ODEzAxQyMDI1LTA2LTEyVDEzOjI1OjExWgQGNTU3LjE4BQU3Mi42OA==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.55,
+    "blur_radius": 0.73,
+    "noise_sigma": 7.3,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0081.pdf",
+    "image": "images/inv_ar_0081.jpg"
+  }
+}

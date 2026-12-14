@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0025",
+  "layout": "ocr",
+  "invoice_number": "56442431",
+  "invoice_date": "2025-02-15",
+  "issue_time": "20:08:15",
+  "seller": "مصنع الأفق للمواد الغذائية وشركاه",
+  "client": "مكتب القمة للتسويق الرقمي وشركاه",
+  "seller_address": {
+    "building": "5653",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الإسكان",
+    "city": "بريدة",
+    "postal_code": "17432",
+    "additional": "5496"
+  },
+  "client_address": {
+    "building": "5961",
+    "street": "طريق المدينة",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "27468",
+    "additional": "3762"
+  },
+  "seller_tax_id": "369125177852893",
+  "client_tax_id": "322680182422533",
+  "iban": "SA8780922995900109439690",
+  "currency": "SAR",
+  "net_total": 14791.51,
+  "vat_total": 2218.73,
+  "gross_total": 17010.24,
+  "items": [
+    {
+      "no": 1,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 556.3,
+      "net_amount": 556.3,
+      "vat_rate": 15,
+      "vat_amount": 83.45,
+      "gross_amount": 639.75
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 4745.07,
+      "net_amount": 14235.21,
+      "vat_rate": 15,
+      "vat_amount": 2135.28,
+      "gross_amount": 16370.49
+    }
+  ],
+  "qr_payload": "AT7Zhdi12YbYuSDYp9mE2KPZgdmCINmE2YTZhdmI2KfYryDYp9mE2LrYsNin2KbZitipINmI2LTYsdmD2KfZhwIPMzY5MTI1MTc3ODUyODkzAxQyMDI1LTAyLTE1VDIwOjA4OjE1WgQIMTcwMTAuMjQFBzIyMTguNzM=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.08,
+    "blur_radius": 0.58,
+    "noise_sigma": 7.9,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0025.pdf",
+    "image": "images/inv_ar_0025.jpg"
+  }
+}

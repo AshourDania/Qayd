@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0131",
+  "layout": "ocr",
+  "invoice_number": "74003316",
+  "invoice_date": "2025-05-21",
+  "issue_time": "09:17:07",
+  "seller": "مكتب الواحة للطباعة والنشر وشركاه",
+  "client": "مصنع الريادة للمواد الغذائية",
+  "seller_address": {
+    "building": "3090",
+    "street": "شارع الستين",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "33500",
+    "additional": "9414"
+  },
+  "client_address": {
+    "building": "3070",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "29597",
+    "additional": "5380"
+  },
+  "seller_tax_id": "311284971859483",
+  "client_tax_id": "349102562588963",
+  "iban": "SA5110539672757844683414",
+  "currency": "SAR",
+  "net_total": 678.25,
+  "vat_total": 101.75,
+  "gross_total": 780.0,
+  "items": [
+    {
+      "no": 1,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 25.39,
+      "net_amount": 50.78,
+      "vat_rate": 15,
+      "vat_amount": 7.62,
+      "gross_amount": 58.4
+    },
+    {
+      "no": 2,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 17.77,
+      "net_amount": 17.77,
+      "vat_rate": 15,
+      "vat_amount": 2.67,
+      "gross_amount": 20.44
+    },
+    {
+      "no": 3,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 609.7,
+      "net_amount": 609.7,
+      "vat_rate": 15,
+      "vat_amount": 91.46,
+      "gross_amount": 701.16
+    }
+  ],
+  "qr_payload": "AT7ZhdmD2KrYqCDYp9mE2YjYp9it2Kkg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixINmI2LTYsdmD2KfZhwIPMzExMjg0OTcxODU5NDgzAxQyMDI1LTA1LTIxVDA5OjE3OjA3WgQGNzgwLjAwBQYxMDEuNzU=",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.75,
+    "blur_radius": 0.49,
+    "noise_sigma": 3.4,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0131.pdf",
+    "image": "images/inv_ar_0131.jpg"
+  }
+}

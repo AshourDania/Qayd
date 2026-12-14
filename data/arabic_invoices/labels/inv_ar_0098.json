@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0098",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "70412",
+  "invoice_date": "2026-01-01",
+  "bill_to": "جود دانة السبيعي",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-829765-71564",
+  "currency": "SAR",
+  "subtotal": 3043.93,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 141.53,
+  "total": 3185.46,
+  "balance_due": 3185.46,
+  "net_total": 3043.93,
+  "gross_total": 3185.46,
+  "items": [
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-6113",
+      "quantity": 4,
+      "rate": 651.93,
+      "amount": 2607.72
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-2073",
+      "quantity": 2,
+      "rate": 88.73,
+      "amount": 177.46
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-3781",
+      "quantity": 5,
+      "rate": 51.75,
+      "amount": 258.75
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.8,
+    "blur_radius": 0.75,
+    "noise_sigma": 8.4,
+    "jpeg_quality": 71
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0098.pdf",
+    "image": "images/inv_ar_0098.jpg"
+  }
+}

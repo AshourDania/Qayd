@@ -1,0 +1,45 @@
+{
+  "id": "inv_ar_0142",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "14105",
+  "invoice_date": "2025-07-24",
+  "bill_to": "لطيفة عبدالرحمن الرشيدي",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2025-596405-37973",
+  "currency": "SAR",
+  "subtotal": 3153.33,
+  "discount_rate": 15,
+  "discount": 473.0,
+  "shipping": 65.17,
+  "total": 2745.5,
+  "balance_due": 2745.5,
+  "net_total": 3153.33,
+  "gross_total": 2745.5,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-3384",
+      "quantity": 3,
+      "rate": 1051.11,
+      "amount": 3153.33
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 95
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0142.pdf",
+    "image": "images/inv_ar_0142.jpg"
+  }
+}

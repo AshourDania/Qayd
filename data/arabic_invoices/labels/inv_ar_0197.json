@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0197",
+  "layout": "ocr",
+  "invoice_number": "33788142",
+  "invoice_date": "2024-11-04",
+  "issue_time": "11:19:53",
+  "seller": "شركة القمة للمستلزمات الطبية المحدودة",
+  "client": "مكتب المستقبل للتسويق الرقمي المحدودة",
+  "seller_address": {
+    "building": "5916",
+    "street": "شارع صاري",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "15898",
+    "additional": "2818"
+  },
+  "client_address": {
+    "building": "6254",
+    "street": "شارع الستين",
+    "district": "حي قباء",
+    "city": "المدينة المنورة",
+    "postal_code": "22623",
+    "additional": "9105"
+  },
+  "seller_tax_id": "327102676720953",
+  "client_tax_id": "379927079551513",
+  "iban": "SA4910996254384807520344",
+  "currency": "SAR",
+  "net_total": 41634.13,
+  "vat_total": 6245.12,
+  "gross_total": 47879.25,
+  "items": [
+    {
+      "no": 1,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 2724.43,
+      "net_amount": 2724.43,
+      "vat_rate": 15,
+      "vat_amount": 408.66,
+      "gross_amount": 3133.09
+    },
+    {
+      "no": 2,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 1,
+      "unit": "طن",
+      "unit_price": 3025.84,
+      "net_amount": 3025.84,
+      "vat_rate": 15,
+      "vat_amount": 453.88,
+      "gross_amount": 3479.72
+    },
+    {
+      "no": 3,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 390.94,
+      "net_amount": 1172.82,
+      "vat_rate": 15,
+      "vat_amount": 175.92,
+      "gross_amount": 1348.74
+    },
+    {
+      "no": 4,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 1539.84,
+      "net_amount": 4619.52,
+      "vat_rate": 15,
+      "vat_amount": 692.93,
+      "gross_amount": 5312.45
+    },
+    {
+      "no": 5,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 14574.36,
+      "net_amount": 29148.72,
+      "vat_rate": 15,
+      "vat_amount": 4372.31,
+      "gross_amount": 33521.03
+    },
+    {
+      "no": 6,
+      "description": "حبر طابعة أصلي",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 471.4,
+      "net_amount": 942.8,
+      "vat_rate": 15,
+      "vat_amount": 141.42,
+      "gross_amount": 1084.22
+    }
+  ],
+  "qr_payload": "AUbYtNix2YPYqSDYp9mE2YLZhdipINmE2YTZhdiz2KrZhNiy2YXYp9iqINin2YTYt9io2YrYqSDYp9mE2YXYrdiv2YjYr9ipAg8zMjcxMDI2NzY3MjA5NTMDFDIwMjQtMTEtMDRUMTE6MTk6NTNaBAg0Nzg3OS4yNQUHNjI0NS4xMg==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.47,
+    "blur_radius": 0.21,
+    "noise_sigma": 2.1,
+    "jpeg_quality": 89
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0197.pdf",
+    "image": "images/inv_ar_0197.jpg"
+  }
+}

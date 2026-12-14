@@ -1,188 +1,211 @@
-# invoice-etl-pipeline
+# Qayd · قيد — invoice data pipeline for Arabic and English invoices
 
-An end-to-end ETL pipeline that extracts structured data from invoices and
-loads it into PostgreSQL. Invoices can be submitted two ways:
+Qayd reads invoices (PDFs and scanned photos, in Arabic and English), pulls
+out the fields a finance team needs, and turns them into clean tables and
+reports. It is built as a modern data stack: object storage, Parquet, a
+cloud warehouse and dbt, arranged in **raw → bronze → silver → gold** layers.
 
-- **Upload API** — a web page and JSON endpoints for one invoice at a time
-- **Batch runner** — processes everything in `data/raw/`
+> *Qayd* (قيد) is the Arabic word for a ledger entry: recording a
+> transaction in the books, which is what the pipeline does with each invoice.
 
-Both paths share the same extract → parse → validate → load code.
+![The original invoice next to the data read from it](docs/images/upload.png)
 
-## How it works
+## What it does
 
-```
-upload (PDF / JPG / PNG)
-        |
-        v
-  text extraction          PDF text layer (pdfplumber)
-                           image or scanned PDF -> Tesseract OCR
-        |
-        v
-  layout detection         'ocr'        Invoice no / Seller / Client
-                           'superstore' Bill To / Ship To / Subtotal
-        |
-        v
-  parse -> validate -> INSERT into invoices (ON CONFLICT DO NOTHING)
-```
+- **Upload or batch-load invoices.** A web page and API for one invoice at a
+  time, and a batch job for a whole folder.
+- **Reads Arabic and English.** PDF text layers with pdfplumber, scans with
+  Tesseract OCR (`ara+eng`), and the ZATCA e-invoice QR code on Saudi tax
+  invoices.
+- **Keeps every original.** Files are stored unchanged in S3-compatible
+  object storage, so any step can be re-run from the source.
+- **Records every result, including failures.** Each read is a row in a
+  Parquet bronze table with its status and the reason it failed.
+- **Cleans and tests the data with dbt.** Silver removes duplicates and
+  unifies dates, amounts and currency; gold answers business questions.
+  18 dbt tests check the data, including the Saudi 15% VAT rule.
+- **Shows it.** Three pages: upload, a ledger of every invoice, and a
+  management report built from the gold layer.
 
-Scanned PDFs with no text layer are rasterised at ~300 DPI and sent through
-the same OCR pipeline used for photographed invoices.
+## Architecture
 
-### Supported layouts
-
-Both layouts live in one `invoices` table, tagged by a `layout` column.
-Columns that do not apply to a layout are `NULL`.
-
-| Layout | Source | Key fields |
-| --- | --- | --- |
-| `ocr` | Photographed / scanned invoices | `seller`, `client`, tax IDs, `iban`, `net_total`, `vat_total`, `gross_total` |
-| `superstore` | Text-based SuperStore PDFs | `bill_to`, `ship_to`, `ship_mode`, `order_id`, `subtotal`, `discount`, `shipping`, `total` |
-
-For `superstore` rows, `net_total` mirrors `subtotal` and `gross_total`
-mirrors `total` so that cross-layout queries stay useful.
-
-Validation is per layout: `ocr` checks `net + vat = gross`, while
-`superstore` checks `subtotal - discount + shipping = total`.
-
-## Setup
-
-**1. Install Tesseract OCR.** On Windows the default path is
-`C:\Program Files\Tesseract-OCR\tesseract.exe`. If yours differs, set
-`TESSERACT_PATH` in `.env`.
-
-**2. Install Python dependencies:**
-
-```bash
-python -m venv venv
-venv\Scripts\activate          # Windows
-pip install -r requirements.txt
+```mermaid
+flowchart LR
+    U[Upload page / API] --> R
+    B[Batch: data folder] --> R
+    R[("RAW<br/>original files<br/>RustFS (S3)")] --> X[Extract<br/>pdfplumber · Tesseract<br/>ZATCA QR]
+    X --> BR[("BRONZE<br/>one row per file<br/>Parquet in RustFS")]
+    BR --> MD[(MotherDuck)]
+    MD --> S[SILVER<br/>clean, deduplicated<br/>dbt]
+    S --> G[GOLD<br/>monthly VAT · top suppliers<br/>reading quality · dbt]
+    G --> P[Reports page]
+    BR --> L[Ledger page]
 ```
 
-**3. Configure the database** in `.env`:
+| Layer | Where | What it holds | Question it answers |
+| --- | --- | --- | --- |
+| **Raw** | RustFS bucket `invoices/raw/ingest_date=…/` | The original PDF or image, never changed | What exactly did we receive? |
+| **Bronze** | `invoices/bronze/invoices/ingest_date=…/invoices.parquet`, then `bronze.invoices` in MotherDuck | Every extraction result: fields, status, errors, raw OCR text, extractor version | What did we read from each file? |
+| **Silver** | `silver.silver_invoices` (dbt) | Accepted invoices only: dates and amounts in one format, currency added, duplicates removed (the PDF wins over a photo of the same invoice) | Which data can we trust? |
+| **Gold** | `gold.*` (dbt) | `gold_monthly_vat`, `gold_top_suppliers`, `gold_extraction_quality` | What does the business need to know? |
 
-```
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=invoice_etl
-DB_USER=postgres
-DB_PASSWORD=your-password
-TESSERACT_PATH=C:\Program Files\Tesseract-OCR\tesseract.exe
-```
+Why layers: when the OCR improved, bronze was rebuilt from raw without
+re-uploading anything; failed invoices stay visible in bronze so they can be
+studied; and each audience reads the layer it needs.
 
-**4. Create the schema:**
+## Results
 
-```bash
-python -m src.database
-```
+Measured on a synthetic dataset of 200 Arabic invoices (100 tax invoices,
+100 store invoices), each as a PDF and as a scanned JPG, plus 21 English
+sample invoices. The raw files were never edited to make them easier to read:
+every gain below comes from code.
 
-This applies [src/schema.sql](src/schema.sql), which is idempotent — safe to
-re-run, and it migrates an existing single-layout `invoices` table to the
-superset shape without losing rows.
-
-## Running the API
-
-```bash
-uvicorn src.api:app --reload
-```
-
-| URL | Purpose |
+| Arabic scanned images (200) | Read correctly |
 | --- | --- |
-| <http://127.0.0.1:8000/> | Upload page (drag and drop, shows extracted fields) |
+| Tesseract only | 26 (13%) |
+| + ZATCA QR reader on tax invoices | 38 (19%) |
+| + Arabic OCR fixes (digits, `#` marks, dates, invoice numbers, client name) | 71 (35.5%) |
 
-The auto-generated OpenAPI docs (`/docs`, `/redoc`, `/openapi.json`) are
-disabled.
+Arabic PDFs: 200 / 200. English images: 16 / 16. Results depend on the
+Tesseract build: the same code reads 111 / 200 Arabic scans (55.5%) with
+Tesseract 5.3.4 on Linux.
 
-### Endpoints
+| Speed (421 files, 4 workers) | Time |
+| --- | --- |
+| Full read | ~14 min |
+| Re-run with nothing changed (incremental) | 2 s |
+
+## Arabic: what made it hard
+
+- **Arabic-Indic digits** (٠١٢٣…) are often misread by Tesseract, so a small
+  k-nearest-neighbours digit reader ([src/arabic_digits.py](src/arabic_digits.py))
+  reads number boxes itself.
+- **Right-to-left text** comes out of OCR in visual order; `python-bidi`
+  and the parser put it back in reading order.
+- **ZATCA QR codes** on Saudi tax invoices carry the seller, VAT number,
+  timestamp, total and VAT as base64 TLV. [src/zatca_qr.py](src/zatca_qr.py)
+  decodes them with OpenCV (97 of 100 tax scans) and uses them to correct
+  the OCR.
+- **A `#` before invoice numbers** was read as an extra digit; a shape check
+  drops it.
+
+## Data quality (dbt)
+
+- `unique` and `not_null` on the silver invoice key, `not_null` on the gold keys
+- `accepted_values` for layout, language and currency
+- `assert_saudi_vat_is_15_percent`: VAT = 15% of net on Saudi tax invoices
+- `assert_saudi_vat_number_format`: VAT numbers are 15 digits that start and end with 3
+- `assert_gold_vat_matches_silver`: gold totals reconcile with silver
+
+## Tech stack
+
+| Part | Tool |
+| --- | --- |
+| API and pages | FastAPI, plain HTML/CSS/JS |
+| Extraction | pdfplumber, Tesseract OCR, OpenCV, python-bidi |
+| Object storage | RustFS (S3-compatible, Docker), boto3 |
+| File format | Parquet (pyarrow) |
+| Warehouse | MotherDuck (cloud DuckDB), DuckDB locally |
+| Transformations and tests | dbt (dbt-duckdb) |
+| Tests | pytest (72 tests) |
+
+## Quick start (Windows, PowerShell)
+
+You need Python 3.11+, Docker Desktop, and Tesseract OCR with the Arabic
+language pack (`ara.traineddata`).
+
+```powershell
+python -m venv venv
+.\venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env      # then fill in MOTHERDUCK_TOKEN
+docker compose up -d        # starts RustFS on :9000 (console on :9001)
+```
+
+Run the layers:
+
+```powershell
+python -m scripts.upload_to_storage                       # English samples -> raw
+python -m scripts.upload_to_storage data/arabic_invoices  # Arabic dataset -> raw
+python -m scripts.raw_to_bronze                           # raw -> bronze (new or changed files only)
+python -m scripts.bronze_to_motherduck                    # bronze -> MotherDuck
+python -m scripts.run_dbt build                           # silver + gold, with tests
+```
+
+Start the site and open <http://127.0.0.1:8000>:
+
+```powershell
+python -m uvicorn src.api:app
+```
+
+No MotherDuck account? `python -m scripts.run_dbt build --target local`
+builds silver and gold in a local DuckDB file, and the Reports page reads it
+when `MOTHERDUCK_TOKEN` is not set.
+
+### Configuration (`.env`)
+
+| Variable | Meaning |
+| --- | --- |
+| `S3_ENDPOINT_URL`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`, `S3_REGION`, `S3_BUCKET` | Object storage (RustFS locally, any S3 in the cloud) |
+| `TESSERACT_PATH` | Path to `tesseract.exe` |
+| `TESSDATA_DIR` | Optional folder with `ara` / `eng` traineddata |
+| `OCR_LANG` | `auto` (default) picks Arabic or English per page |
+| `MOTHERDUCK_TOKEN` | MotherDuck access token. Never commit it. |
+| `MOTHERDUCK_DATABASE` | Warehouse database, default `invoice_etl` |
+
+## Pages and API
 
 | Method | Path | Description |
 | --- | --- | --- |
-| `GET` | `/` | Upload page |
-| `GET` | `/health` | API and database status |
-| `POST` | `/invoices/upload` | Upload one invoice, run the pipeline |
-| `GET` | `/invoices?limit=50` | Most recently uploaded invoices |
-| `GET` | `/invoices/{invoice_number}` | One stored invoice |
-| `GET` | `/files/{filename}` | The original uploaded file, served inline |
+| `GET` | `/` | Upload page: the original next to the extracted fields |
+| `GET` | `/browse` | Ledger: every invoice in bronze, with search and filters |
+| `GET` | `/reports` | Management report from the gold layer |
+| `POST` | `/invoices/upload` | Upload one invoice: raw → extract → bronze |
+| `GET` | `/invoices?limit=50` | Latest invoices from bronze |
+| `GET` | `/invoices/{invoice_number}` | One invoice |
+| `GET` | `/files/{raw key}` | The original file from object storage |
+| `GET` | `/reports/data` | Gold tables as JSON (503 until dbt has built them) |
+| `GET` | `/health` | API and storage status |
 
-Upload accepts `.pdf`, `.jpg`, `.jpeg`, `.png` up to 15 MB. Files are saved
-under `data/uploads/` with a random name so repeat filenames never collide.
-
-```bash
-curl -X POST http://127.0.0.1:8000/invoices/upload \
-  -F "file=@data/raw/invoice1.pdf"
-```
-
-```json
-{
-  "status": "loaded",
-  "message": "Invoice loaded successfully.",
-  "layout": "superstore",
-  "source_file": "invoice1.pdf",
-  "stored_file": "8f0e...ad3.pdf",
-  "file_url": "/files/8f0e...ad3.pdf",
-  "invoice": { "invoice_number": "22902", "total": 9118.21, "...": "..." },
-  "errors": []
-}
-```
-
-`status` is one of `loaded`, `duplicate`, or `validation_failed`. A
-`validation_failed` response also returns `raw_text` so you can see what the
-extractor actually read.
-
-`file_url` opens the original file — PDFs and images render directly in the
-browser tab instead of downloading (`Content-Disposition: inline`). It is set
-on every upload response regardless of status, since the file is saved
-before the pipeline runs. On `/invoices` and `/invoices/{invoice_number}`,
-`file_url` is only present for invoices whose `stored_filename` is on
-record — rows loaded before this feature was added will have it as `null`.
-`/files/{filename}` only accepts a bare filename (no path segments) and only
-serves files inside `data/uploads/` or `data/raw/`, so it can't be used to
-read arbitrary paths.
-
-**Status codes:** `400` empty file or unreadable input · `413` over the size
-limit · `415` unsupported extension · `422` invoice layout not recognised ·
-`500` processing error · `503` database unavailable.
-
-## Running the batch pipeline
-
-```bash
-python -m src.main
-```
-
-Processes every supported file in `data/raw/` and prints a summary of loaded,
-duplicate, validation-failed, unsupported, and failed counts.
-
-## Tests
-
-```bash
-python -m pytest
-```
-
-Tests cover the parsers, layout detection, field mapping, and the upload
-service. The service tests stub out OCR and the database, so no Tesseract
-install or running PostgreSQL is needed.
+| Ledger | Reports |
+| --- | --- |
+| ![Ledger](docs/images/ledger.png) | ![Reports](docs/images/reports.png) |
 
 ## Project layout
 
-| File | Role |
-| --- | --- |
-| [src/api.py](src/api.py) | FastAPI app: upload page and JSON endpoints |
-| [src/templates/upload.html](src/templates/upload.html) | Upload page |
-| [src/service.py](src/service.py) | Shared pipeline: extract, detect, parse, validate, load |
-| [src/ocr_extract.py](src/ocr_extract.py) | Tesseract OCR for images and scanned PDFs |
-| [src/pdf_extract.py](src/pdf_extract.py) | PDF text-layer extraction |
-| [src/ocr_parser.py](src/ocr_parser.py) | Parser for the `ocr` layout |
-| [src/pdf_parser.py](src/pdf_parser.py) | Parser for the `superstore` layout |
-| [src/validate.py](src/validate.py) | Per-layout validation rules |
-| [src/load.py](src/load.py) | Inserts and queries against PostgreSQL |
-| [src/database.py](src/database.py) | Engine, connection check, schema migration |
-| [src/schema.sql](src/schema.sql) | Idempotent schema / migration |
-| [src/main.py](src/main.py) | Batch runner over `data/raw/` |
+```
+src/
+  api.py               FastAPI app (pages + JSON)
+  ingest.py            one file: raw -> extract -> bronze (shared by API and batch)
+  service.py           extraction: text, layout detection, parsing, validation
+  ocr_extract.py       Tesseract OCR
+  arabic_ocr.py        Arabic OCR clean-up
+  arabic_digits.py     Arabic-Indic digit reader
+  arabic_parser.py     Arabic invoice parser
+  zatca_qr.py          ZATCA QR decoder
+  storage.py           S3 / RustFS helpers
+  bronze.py            bronze Parquet schema, read and write
+  warehouse.py         MotherDuck connection and bronze load
+  reports.py           reads the gold tables for the Reports page
+  static/, templates/  the three pages
+scripts/               batch steps (upload, raw_to_bronze, bronze_to_motherduck, run_dbt)
+transform/             dbt project: silver and gold models, tests
+tools/                 generator for the synthetic Arabic invoice dataset
+data/                  English samples and the Arabic dataset (PDF, JPG, labels)
+tests/                 pytest
+```
 
 ## Known limitations
 
-- OCR accuracy depends on image quality. On some invoices where the seller
-  and client columns sit close together, `ocr_parser` merges both names into
-  one field. Check `raw_text` in the API response when a field looks wrong.
-- The `superstore` name/address split in [src/pdf_parser.py](src/pdf_parser.py) is
-  heuristic; a two-word customer name can be split between `bill_to` and
-  `ship_to`.
+- Arabic store invoices (no QR code) are the weakest case; amounts and
+  invoice numbers are sometimes read with a missing digit.
+- About 23 scanned invoices pass validation with a wrong invoice number.
+  Silver prefers the PDF copy, so reports are not affected in this dataset.
+- Currency is inferred from the language of the dataset (Arabic → SAR,
+  English → USD).
+
+## Next steps
+
+- One command to run every layer, and scheduled runs
+- GitHub Actions CI (pytest + dbt)
+- A stronger OCR engine for Arabic store invoices

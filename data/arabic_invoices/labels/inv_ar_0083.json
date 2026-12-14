@@ -1,0 +1,120 @@
+{
+  "id": "inv_ar_0083",
+  "layout": "ocr",
+  "invoice_number": "14741407",
+  "invoice_date": "2026-07-10",
+  "issue_time": "14:22:14",
+  "seller": "مؤسسة الأصالة للمستلزمات الطبية",
+  "client": "مكتب التميز للتجارة والتوزيع",
+  "seller_address": {
+    "building": "5981",
+    "street": "شارع الثلاثين",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "19534",
+    "additional": "2006"
+  },
+  "client_address": {
+    "building": "3770",
+    "street": "طريق المدينة",
+    "district": "حي المروج",
+    "city": "تبوك",
+    "postal_code": "32506",
+    "additional": "5780"
+  },
+  "seller_tax_id": "318913718949053",
+  "client_tax_id": "380778795654423",
+  "iban": "SA0780047128144294440192",
+  "currency": "SAR",
+  "net_total": 16794.25,
+  "vat_total": 2519.15,
+  "gross_total": 19313.4,
+  "items": [
+    {
+      "no": 1,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 9817.79,
+      "net_amount": 9817.79,
+      "vat_rate": 15,
+      "vat_amount": 1472.67,
+      "gross_amount": 11290.46
+    },
+    {
+      "no": 2,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 3,
+      "unit": "كيس",
+      "unit_price": 15.13,
+      "net_amount": 45.39,
+      "vat_rate": 15,
+      "vat_amount": 6.81,
+      "gross_amount": 52.2
+    },
+    {
+      "no": 3,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 5,
+      "unit": "حبة",
+      "unit_price": 63.58,
+      "net_amount": 317.9,
+      "vat_rate": 15,
+      "vat_amount": 47.69,
+      "gross_amount": 365.59
+    },
+    {
+      "no": 4,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 4986.53,
+      "net_amount": 4986.53,
+      "vat_rate": 15,
+      "vat_amount": 747.98,
+      "gross_amount": 5734.51
+    },
+    {
+      "no": 5,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 10,
+      "unit": "كرتون",
+      "unit_price": 138.69,
+      "net_amount": 1386.9,
+      "vat_rate": 15,
+      "vat_amount": 208.04,
+      "gross_amount": 1594.94
+    },
+    {
+      "no": 6,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 2,
+      "unit": "كرتون",
+      "unit_price": 119.87,
+      "net_amount": 239.74,
+      "vat_rate": 15,
+      "vat_amount": 35.96,
+      "gross_amount": 275.7
+    }
+  ],
+  "qr_payload": "ATvZhdik2LPYs9ipINin2YTYo9i12KfZhNipINmE2YTZhdiz2KrZhNiy2YXYp9iqINin2YTYt9io2YrYqQIPMzE4OTEzNzE4OTQ5MDUzAxQyMDI2LTA3LTEwVDE0OjIyOjE0WgQIMTkzMTMuNDAFBzI1MTkuMTU=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 3.74,
+    "blur_radius": 1.2,
+    "noise_sigma": 11.1,
+    "resample_factor": 0.64,
+    "jpeg_quality": 55
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0083.pdf",
+    "image": "images/inv_ar_0083.jpg"
+  }
+}

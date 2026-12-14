@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0117",
+  "layout": "ocr",
+  "invoice_number": "88394188",
+  "invoice_date": "2024-07-26",
+  "issue_time": "08:53:43",
+  "seller": "مؤسسة الفجر للطباعة والنشر",
+  "client": "مجموعة المدار للأجهزة الكهربائية القابضة",
+  "seller_address": {
+    "building": "4428",
+    "street": "شارع الثلاثين",
+    "district": "حي المروج",
+    "city": "تبوك",
+    "postal_code": "26422",
+    "additional": "2062"
+  },
+  "client_address": {
+    "building": "9333",
+    "street": "شارع العروبة",
+    "district": "حي النسيم",
+    "city": "مكة المكرمة",
+    "postal_code": "27337",
+    "additional": "9501"
+  },
+  "seller_tax_id": "311223386559633",
+  "client_tax_id": "309938425304283",
+  "iban": "SA1055255877749690333736",
+  "currency": "SAR",
+  "net_total": 5384.09,
+  "vat_total": 807.61,
+  "gross_total": 6191.7,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 135.29,
+      "net_amount": 135.29,
+      "vat_rate": 15,
+      "vat_amount": 20.29,
+      "gross_amount": 155.58
+    },
+    {
+      "no": 2,
+      "description": "حبر طابعة أصلي",
+      "quantity": 12,
+      "unit": "حبة",
+      "unit_price": 437.4,
+      "net_amount": 5248.8,
+      "vat_rate": 15,
+      "vat_amount": 787.32,
+      "gross_amount": 6036.12
+    }
+  ],
+  "qr_payload": "ATHZhdik2LPYs9ipINin2YTZgdis2LEg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixAg8zMTEyMjMzODY1NTk2MzMDFDIwMjQtMDctMjZUMDg6NTM6NDNaBAc2MTkxLjcwBQY4MDcuNjE=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.92,
+    "blur_radius": 0.35,
+    "noise_sigma": 3.1,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0117.pdf",
+    "image": "images/inv_ar_0117.jpg"
+  }
+}

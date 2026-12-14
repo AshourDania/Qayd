@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0087",
+  "layout": "ocr",
+  "invoice_number": "84277128",
+  "invoice_date": "2024-02-09",
+  "issue_time": "15:58:58",
+  "seller": "مكتب النخبة للخدمات اللوجستية",
+  "client": "شركة البيان للطباعة والنشر",
+  "seller_address": {
+    "building": "8187",
+    "street": "شارع التحلية",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "15370",
+    "additional": "2637"
+  },
+  "client_address": {
+    "building": "7162",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "26956",
+    "additional": "2322"
+  },
+  "seller_tax_id": "399313656519823",
+  "client_tax_id": "353092511426253",
+  "iban": "SA9110021946723248763290",
+  "currency": "SAR",
+  "net_total": 2253.84,
+  "vat_total": 338.07,
+  "gross_total": 2591.91,
+  "items": [
+    {
+      "no": 1,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1702.42,
+      "net_amount": 1702.42,
+      "vat_rate": 15,
+      "vat_amount": 255.36,
+      "gross_amount": 1957.78
+    },
+    {
+      "no": 2,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 106.34,
+      "net_amount": 106.34,
+      "vat_rate": 15,
+      "vat_amount": 15.95,
+      "gross_amount": 122.29
+    },
+    {
+      "no": 3,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 445.08,
+      "net_amount": 445.08,
+      "vat_rate": 15,
+      "vat_amount": 66.76,
+      "gross_amount": 511.84
+    }
+  ],
+  "qr_payload": "ATfZhdmD2KrYqCDYp9mE2YbYrtio2Kkg2YTZhNiu2K/Zhdin2Kog2KfZhNmE2YjYrNiz2KrZitipAg8zOTkzMTM2NTY1MTk4MjMDFDIwMjQtMDItMDlUMTU6NTg6NThaBAcyNTkxLjkxBQYzMzguMDc=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.59,
+    "blur_radius": 0.85,
+    "noise_sigma": 7.5,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0087.pdf",
+    "image": "images/inv_ar_0087.jpg"
+  }
+}

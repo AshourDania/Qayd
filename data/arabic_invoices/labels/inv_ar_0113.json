@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0113",
+  "layout": "ocr",
+  "invoice_number": "35704262",
+  "invoice_date": "2024-10-13",
+  "issue_time": "19:35:17",
+  "seller": "مصنع المدار للمستلزمات الطبية وشركاه",
+  "client": "مجموعة الجزيرة للطباعة والنشر المحدودة",
+  "seller_address": {
+    "building": "5967",
+    "street": "شارع الثلاثين",
+    "district": "حي الشاطئ",
+    "city": "جدة",
+    "postal_code": "18676",
+    "additional": "9090"
+  },
+  "client_address": {
+    "building": "1602",
+    "street": "شارع الستين",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "34070",
+    "additional": "4425"
+  },
+  "seller_tax_id": "376811807156953",
+  "client_tax_id": "362017537030453",
+  "iban": "SA0510361498728399921921",
+  "currency": "SAR",
+  "net_total": 4696.5,
+  "vat_total": 704.47,
+  "gross_total": 5400.97,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 5,
+      "unit": "علبة",
+      "unit_price": 116.92,
+      "net_amount": 584.6,
+      "vat_rate": 15,
+      "vat_amount": 87.69,
+      "gross_amount": 672.29
+    },
+    {
+      "no": 2,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 3,
+      "unit": "كيس",
+      "unit_price": 14.16,
+      "net_amount": 42.48,
+      "vat_rate": 15,
+      "vat_amount": 6.37,
+      "gross_amount": 48.85
+    },
+    {
+      "no": 3,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 2386.82,
+      "net_amount": 2386.82,
+      "vat_rate": 15,
+      "vat_amount": 358.02,
+      "gross_amount": 2744.84
+    },
+    {
+      "no": 4,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 34.44,
+      "net_amount": 34.44,
+      "vat_rate": 15,
+      "vat_amount": 5.17,
+      "gross_amount": 39.61
+    },
+    {
+      "no": 5,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 826.08,
+      "net_amount": 826.08,
+      "vat_rate": 15,
+      "vat_amount": 123.91,
+      "gross_amount": 949.99
+    },
+    {
+      "no": 6,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 822.08,
+      "net_amount": 822.08,
+      "vat_rate": 15,
+      "vat_amount": 123.31,
+      "gross_amount": 945.39
+    }
+  ],
+  "qr_payload": "AUTZhdi12YbYuSDYp9mE2YXYr9in2LEg2YTZhNmF2LPYqtmE2LLZhdin2Kog2KfZhNi32KjZitipINmI2LTYsdmD2KfZhwIPMzc2ODExODA3MTU2OTUzAxQyMDI0LTEwLTEzVDE5OjM1OjE3WgQHNTQwMC45NwUGNzA0LjQ3",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.36,
+    "blur_radius": 0.46,
+    "noise_sigma": 4.0,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0113.pdf",
+    "image": "images/inv_ar_0113.jpg"
+  }
+}

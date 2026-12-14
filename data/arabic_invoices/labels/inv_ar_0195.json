@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0195",
+  "layout": "ocr",
+  "invoice_number": "29382033",
+  "invoice_date": "2025-08-12",
+  "issue_time": "16:10:09",
+  "seller": "مكتب الجزيرة للتجارة",
+  "client": "متجر الريادة للأثاث المكتبي وشركاه",
+  "seller_address": {
+    "building": "3856",
+    "street": "شارع العروبة",
+    "district": "حي الريان",
+    "city": "الدمام",
+    "postal_code": "16253",
+    "additional": "7030"
+  },
+  "client_address": {
+    "building": "8073",
+    "street": "شارع الستين",
+    "district": "حي الملقا",
+    "city": "الرياض",
+    "postal_code": "12394",
+    "additional": "8535"
+  },
+  "seller_tax_id": "313098107964963",
+  "client_tax_id": "373794577278533",
+  "iban": "SA8950836253666777675556",
+  "currency": "SAR",
+  "net_total": 6751.22,
+  "vat_total": 1012.69,
+  "gross_total": 7763.91,
+  "items": [
+    {
+      "no": 1,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 901.1,
+      "net_amount": 901.1,
+      "vat_rate": 15,
+      "vat_amount": 135.17,
+      "gross_amount": 1036.27
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 770.06,
+      "net_amount": 770.06,
+      "vat_rate": 15,
+      "vat_amount": 115.51,
+      "gross_amount": 885.57
+    },
+    {
+      "no": 3,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 4359.1,
+      "net_amount": 4359.1,
+      "vat_rate": 15,
+      "vat_amount": 653.87,
+      "gross_amount": 5012.97
+    },
+    {
+      "no": 4,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 12,
+      "unit": "علبة",
+      "unit_price": 19.58,
+      "net_amount": 234.96,
+      "vat_rate": 15,
+      "vat_amount": 35.24,
+      "gross_amount": 270.2
+    },
+    {
+      "no": 5,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 4,
+      "unit": "كرتون",
+      "unit_price": 121.5,
+      "net_amount": 486.0,
+      "vat_rate": 15,
+      "vat_amount": 72.9,
+      "gross_amount": 558.9
+    }
+  ],
+  "qr_payload": "ASbZhdmD2KrYqCDYp9mE2KzYstmK2LHYqSDZhNmE2KrYrNin2LHYqQIPMzEzMDk4MTA3OTY0OTYzAxQyMDI1LTA4LTEyVDE2OjEwOjA5WgQHNzc2My45MQUHMTAxMi42OQ==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.58,
+    "blur_radius": 0.31,
+    "noise_sigma": 3.6,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0195.pdf",
+    "image": "images/inv_ar_0195.jpg"
+  }
+}

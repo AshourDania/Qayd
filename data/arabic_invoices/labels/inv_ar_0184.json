@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0184",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "72349",
+  "invoice_date": "2024-12-13",
+  "bill_to": "شهد دانة المالكي",
+  "ship_to": "جدة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2024-240934-89071",
+  "currency": "SAR",
+  "subtotal": 9874.68,
+  "discount_rate": 10,
+  "discount": 987.47,
+  "shipping": 247.23,
+  "total": 9134.44,
+  "balance_due": 9134.44,
+  "net_total": 9874.68,
+  "gross_total": 9134.44,
+  "items": [
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-2509",
+      "quantity": 6,
+      "rate": 1645.78,
+      "amount": 9874.68
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 2.65,
+    "blur_radius": 1.19,
+    "noise_sigma": 9.7,
+    "jpeg_quality": 62
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0184.pdf",
+    "image": "images/inv_ar_0184.jpg"
+  }
+}

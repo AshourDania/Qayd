@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0029",
+  "layout": "ocr",
+  "invoice_number": "25119192",
+  "invoice_date": "2024-11-19",
+  "issue_time": "14:41:59",
+  "seller": "مصنع التميز للطباعة والنشر",
+  "client": "مجموعة الجزيرة للأجهزة الكهربائية",
+  "seller_address": {
+    "building": "3662",
+    "street": "شارع الثلاثين",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "32243",
+    "additional": "5215"
+  },
+  "client_address": {
+    "building": "1230",
+    "street": "شارع الثلاثين",
+    "district": "حي النسيم",
+    "city": "مكة المكرمة",
+    "postal_code": "20667",
+    "additional": "4164"
+  },
+  "seller_tax_id": "302620672400493",
+  "client_tax_id": "391547887287433",
+  "iban": "SA3820966851612275304637",
+  "currency": "SAR",
+  "net_total": 797.96,
+  "vat_total": 119.69,
+  "gross_total": 917.65,
+  "items": [
+    {
+      "no": 1,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 797.96,
+      "net_amount": 797.96,
+      "vat_rate": 15,
+      "vat_amount": 119.69,
+      "gross_amount": 917.65
+    }
+  ],
+  "qr_payload": "ATHZhdi12YbYuSDYp9mE2KrZhdmK2LIg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixAg8zMDI2MjA2NzI0MDA0OTMDFDIwMjQtMTEtMTlUMTQ6NDE6NTlaBAY5MTcuNjUFBjExOS42OQ==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.01,
+    "blur_radius": 0.86,
+    "noise_sigma": 8.7,
+    "jpeg_quality": 76
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0029.pdf",
+    "image": "images/inv_ar_0029.jpg"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0034",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "20084",
+  "invoice_date": "2025-07-28",
+  "bill_to": "ياسر نايف الأحمدي",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-694223-61007",
+  "currency": "SAR",
+  "subtotal": 158.94,
+  "discount_rate": 10,
+  "discount": 15.89,
+  "shipping": 48.89,
+  "total": 191.94,
+  "balance_due": 191.94,
+  "net_total": 158.94,
+  "gross_total": 191.94,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-4394",
+      "quantity": 6,
+      "rate": 26.49,
+      "amount": 158.94
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.12,
+    "blur_radius": 0.74,
+    "noise_sigma": 6.3,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0034.pdf",
+    "image": "images/inv_ar_0034.jpg"
+  }
+}

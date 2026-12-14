@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ledger · Qayd</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <header class="letterhead">
+    <a class="brand" href="/">
+      <img src="/static/logo.svg" alt="" />
+      <span class="brand-name">Qayd<span class="ar">قيد</span>
+        <span class="brand-tag">Invoice desk · <span class="ar">مكتب الفواتير</span></span></span>
+    </a>
+    <div class="doc-meta">
+      <strong>RAW → BRONZE → SILVER → GOLD</strong>
+      <span id="today"></span>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <a href="/">Upload<span class="ar">رفع فاتورة</span></a>
+    <a href="/browse" class="active">Ledger<span class="ar">سجل الفواتير</span></a>
+    <a href="/reports">Reports<span class="ar">التقارير</span></a>
+  </nav>
+
+  <main class="folder">
+    <div class="page-title">
+      <h1>Invoice ledger <span class="ar">سجل الفواتير</span></h1>
+      <p>Every invoice the pipeline has read, newest first. Click an entry to see the original next to what was extracted.</p>
+    </div>
+
+    <div class="tally" id="tally"></div>
+
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search no., name, file… · ابحث" />
+      <select id="status">
+        <option value="">All statuses · كل الحالات</option>
+        <option value="parsed">Accepted · مقبولة</option>
+        <option value="validation_failed">Check · تحتاج مراجعة</option>
+        <option value="extraction_failed">Unreadable · غير مقروءة</option>
+      </select>
+      <select id="layout">
+        <option value="">All types · كل الأنواع</option>
+        <option value="ocr">Tax invoice · فاتورة ضريبية</option>
+        <option value="superstore">Store invoice · فاتورة متجر</option>
+      </select>
+    </div>
+
+    <div class="ledger">
+      <table class="list">
+        <thead>
+          <tr>
+            <th>Status<span class="ar">الحالة</span></th>
+            <th>Invoice no.<span class="ar">رقم الفاتورة</span></th>
+            <th>Date<span class="ar">التاريخ</span></th>
+            <th>Party<span class="ar">البائع / العميل</span></th>
+            <th class="num">Total<span class="ar">الإجمالي</span></th>
+            <th>Type<span class="ar">النوع</span></th>
+            <th>File<span class="ar">الملف</span></th>
+            <th>Read at<span class="ar">وقت القراءة</span></th>
+          </tr>
+        </thead>
+        <tbody id="rows"><tr><td colspan="8" class="empty">Loading the ledger…</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site">QAYD · RUSTFS · PARQUET · MOTHERDUCK · DBT</footer>
+
+  <div class="overlay hidden" id="overlay">
+    <div class="folder-sheet" id="detail"></div>
+  </div>
+
+  <script src="/static/app.js"></script>
+  <script>
+    const search = document.getElementById("search");
+    const statusFilter = document.getElementById("status");
+    const layoutFilter = document.getElementById("layout");
+    const rowsEl = document.getElementById("rows");
+    const tallyEl = document.getElementById("tally");
+    const overlay = document.getElementById("overlay");
+    const detail = document.getElementById("detail");
+    document.getElementById("today").textContent = new Date().toLocaleDateString("en-GB");
+
+    let invoices = [];
+    let shown = [];
+
+    const party = (invoice) => invoice.seller || invoice.bill_to || invoice.client || "";
+    const total = (invoice) => invoice.gross_total ?? invoice.total;
+    const TYPES = { ocr: "Tax", superstore: "Store" };
+
+    function matches(invoice) {
+      const query = search.value.trim().toLowerCase();
+      const text = [invoice.invoice_number, party(invoice), invoice.client, invoice.source_file]
+        .filter(Boolean).join(" ").toLowerCase();
+      return (!query || text.includes(query))
+        && (!statusFilter.value || invoice.status === statusFilter.value)
+        && (!layoutFilter.value || invoice.layout === layoutFilter.value);
+    }
+
+    function renderTally() {
+      const count = (status) => shown.filter((invoice) => invoice.status === status).length;
+      const parsed = count("parsed");
+      const failed = shown.length - parsed;
+      const rate = shown.length ? ((100 * parsed) / shown.length).toFixed(1) : "0.0";
+      tallyEl.innerHTML = `
+        <div><div class="n">${shown.length}</div><div class="t">Invoices · فاتورة</div></div>
+        <div class="ok"><div class="n">${parsed}</div><div class="t">Accepted · مقبولة</div></div>
+        <div class="bad"><div class="n">${failed}</div><div class="t">To review · تحتاج مراجعة</div></div>
+        <div class="rate"><div class="n">${rate}%</div><div class="t">Success rate · نسبة النجاح</div></div>`;
+    }
+
+    function renderRows() {
+      shown = invoices.filter(matches);
+      renderTally();
+      if (!shown.length) {
+        rowsEl.innerHTML = '<tr><td colspan="8" class="empty">No entries match · لا توجد نتائج</td></tr>';
+        return;
+      }
+      rowsEl.innerHTML = shown.map((invoice, index) => `
+        <tr data-index="${index}">
+          <td>${stamp(invoice.status, true)}</td>
+          <td class="mono">${escapeHtml(invoice.invoice_number || "—")}</td>
+          <td class="mono">${escapeHtml(invoice.invoice_date || "—")}</td>
+          <td class="wrap" dir="auto">${escapeHtml(party(invoice) || "—")}</td>
+          <td class="num">${isEmpty(total(invoice)) ? '<span class="null">—</span>' : formatAmount(total(invoice))}</td>
+          <td>${escapeHtml(TYPES[invoice.layout] || "—")}</td>
+          <td class="mono">${escapeHtml(invoice.source_file || "")}</td>
+          <td class="mono">${invoice.extracted_at ? escapeHtml(new Date(invoice.extracted_at).toLocaleString("en-GB")) : ""}</td>
+        </tr>`).join("");
+    }
+
+    function openDetail(invoice) {
+      detail.innerHTML = '<button class="close" id="close" type="button">CLOSE ✕ <span class="ar">إغلاق</span></button>' +
+        renderInvoice({ ...invoice, invoice });
+      overlay.classList.remove("hidden");
+      document.getElementById("close").addEventListener("click", closeDetail);
+    }
+
+    function closeDetail() {
+      overlay.classList.add("hidden");
+      detail.innerHTML = "";
+    }
+
+    rowsEl.addEventListener("click", (event) => {
+      const row = event.target.closest("tr[data-index]");
+      if (row) openDetail(shown[Number(row.dataset.index)]);
+    });
+    overlay.addEventListener("click", (event) => { if (event.target === overlay) closeDetail(); });
+    document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeDetail(); });
+    [search, statusFilter, layoutFilter].forEach((el) => el.addEventListener("input", renderRows));
+
+    async function load() {
+      try {
+        const response = await fetch("/invoices?limit=500");
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || response.statusText);
+        invoices = data.invoices;
+        renderRows();
+      } catch (error) {
+        rowsEl.innerHTML = `<tr><td colspan="8" class="empty">Could not load invoices: ${escapeHtml(error.message)}</td></tr>`;
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>

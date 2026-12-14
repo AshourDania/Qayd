@@ -1,0 +1,65 @@
+{
+  "id": "inv_ar_0085",
+  "layout": "ocr",
+  "invoice_number": "61378412",
+  "invoice_date": "2026-04-22",
+  "issue_time": "09:33:06",
+  "seller": "متجر المستقبل للمواد الغذائية",
+  "client": "متجر الرواد للأجهزة الكهربائية",
+  "seller_address": {
+    "building": "6450",
+    "street": "طريق الملك فهد",
+    "district": "حي الموظفين",
+    "city": "أبها",
+    "postal_code": "19672",
+    "additional": "3915"
+  },
+  "client_address": {
+    "building": "2137",
+    "street": "شارع الخليج",
+    "district": "حي المروج",
+    "city": "تبوك",
+    "postal_code": "30998",
+    "additional": "7432"
+  },
+  "seller_tax_id": "393911192692123",
+  "client_tax_id": "344717465421403",
+  "iban": "SA1720712863917410119470",
+  "currency": "SAR",
+  "net_total": 749.54,
+  "vat_total": 112.43,
+  "gross_total": 861.97,
+  "items": [
+    {
+      "no": 1,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 749.54,
+      "net_amount": 749.54,
+      "vat_rate": 15,
+      "vat_amount": 112.43,
+      "gross_amount": 861.97
+    }
+  ],
+  "qr_payload": "ATfZhdiq2KzYsSDYp9mE2YXYs9iq2YLYqNmEINmE2YTZhdmI2KfYryDYp9mE2LrYsNin2KbZitipAg8zOTM5MTExOTI2OTIxMjMDFDIwMjYtMDQtMjJUMDk6MzM6MDZaBAY4NjEuOTcFBjExMi40Mw==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -0.07,
+    "blur_radius": 1.12,
+    "noise_sigma": 11.7,
+    "resample_factor": 0.69,
+    "jpeg_quality": 65
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0085.pdf",
+    "image": "images/inv_ar_0085.jpg"
+  }
+}

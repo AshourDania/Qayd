@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0033",
+  "layout": "ocr",
+  "invoice_number": "65208920",
+  "invoice_date": "2026-05-05",
+  "issue_time": "12:09:12",
+  "seller": "مجموعة الإتقان للأثاث المكتبي وشركاه",
+  "client": "مؤسسة التميز للاستشارات الهندسية المحدودة",
+  "seller_address": {
+    "building": "1274",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "20002",
+    "additional": "9777"
+  },
+  "client_address": {
+    "building": "1280",
+    "street": "شارع الأمير ماجد",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "16874",
+    "additional": "2753"
+  },
+  "seller_tax_id": "380801006231203",
+  "client_tax_id": "338750997700883",
+  "iban": "SA0215823398454615679334",
+  "currency": "SAR",
+  "net_total": 2151.57,
+  "vat_total": 322.73,
+  "gross_total": 2474.3,
+  "items": [
+    {
+      "no": 1,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 529.75,
+      "net_amount": 529.75,
+      "vat_rate": 15,
+      "vat_amount": 79.46,
+      "gross_amount": 609.21
+    },
+    {
+      "no": 2,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 402.81,
+      "net_amount": 805.62,
+      "vat_rate": 15,
+      "vat_amount": 120.84,
+      "gross_amount": 926.46
+    },
+    {
+      "no": 3,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 10,
+      "unit": "علبة",
+      "unit_price": 81.62,
+      "net_amount": 816.2,
+      "vat_rate": 15,
+      "vat_amount": 122.43,
+      "gross_amount": 938.63
+    }
+  ],
+  "qr_payload": "AUTZhdis2YXZiNi52Kkg2KfZhNil2KrZgtin2YYg2YTZhNij2KvYp9irINin2YTZhdmD2KrYqNmKINmI2LTYsdmD2KfZhwIPMzgwODAxMDA2MjMxMjAzAxQyMDI2LTA1LTA1VDEyOjA5OjEyWgQHMjQ3NC4zMAUGMzIyLjcz",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.0,
+    "blur_radius": 0.67,
+    "noise_sigma": 5.4,
+    "jpeg_quality": 72
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0033.pdf",
+    "image": "images/inv_ar_0033.jpg"
+  }
+}

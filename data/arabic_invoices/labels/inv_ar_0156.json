@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0156",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "81557",
+  "invoice_date": "2024-11-19",
+  "bill_to": "تركي رغد السبيعي",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-133842-54308",
+  "currency": "SAR",
+  "subtotal": 3842.16,
+  "discount_rate": 5,
+  "discount": 192.11,
+  "shipping": 108.82,
+  "total": 3758.87,
+  "balance_due": 3758.87,
+  "net_total": 3842.16,
+  "gross_total": 3758.87,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-9192",
+      "quantity": 4,
+      "rate": 960.54,
+      "amount": 3842.16
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.61,
+    "blur_radius": 0.37,
+    "noise_sigma": 3.0,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0156.pdf",
+    "image": "images/inv_ar_0156.jpg"
+  }
+}

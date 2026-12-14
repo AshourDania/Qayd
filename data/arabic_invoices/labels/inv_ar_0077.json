@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0077",
+  "layout": "ocr",
+  "invoice_number": "90544341",
+  "invoice_date": "2024-12-01",
+  "issue_time": "19:46:07",
+  "seller": "شركة الواحة للتجارة والتوزيع القابضة",
+  "client": "متجر القمة للمقاولات العامة وشركاه",
+  "seller_address": {
+    "building": "5009",
+    "street": "شارع الأمير ماجد",
+    "district": "حي النرجس",
+    "city": "الرياض",
+    "postal_code": "31308",
+    "additional": "4401"
+  },
+  "client_address": {
+    "building": "4028",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي العليا",
+    "city": "الرياض",
+    "postal_code": "32406",
+    "additional": "6718"
+  },
+  "seller_tax_id": "374212309407773",
+  "client_tax_id": "380973397767193",
+  "iban": "SA6810209945101622499982",
+  "currency": "SAR",
+  "net_total": 53809.67,
+  "vat_total": 8071.46,
+  "gross_total": 61881.13,
+  "items": [
+    {
+      "no": 1,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 97.25,
+      "net_amount": 97.25,
+      "vat_rate": 15,
+      "vat_amount": 14.59,
+      "gross_amount": 111.84
+    },
+    {
+      "no": 2,
+      "description": "تصميم هوية بصرية",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 9785.9,
+      "net_amount": 19571.8,
+      "vat_rate": 15,
+      "vat_amount": 2935.77,
+      "gross_amount": 22507.57
+    },
+    {
+      "no": 3,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 472.41,
+      "net_amount": 472.41,
+      "vat_rate": 15,
+      "vat_amount": 70.86,
+      "gross_amount": 543.27
+    },
+    {
+      "no": 4,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 2841.5,
+      "net_amount": 2841.5,
+      "vat_rate": 15,
+      "vat_amount": 426.23,
+      "gross_amount": 3267.73
+    },
+    {
+      "no": 5,
+      "description": "حبر طابعة أصلي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 271.05,
+      "net_amount": 271.05,
+      "vat_rate": 15,
+      "vat_amount": 40.66,
+      "gross_amount": 311.71
+    },
+    {
+      "no": 6,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 15277.83,
+      "net_amount": 30555.66,
+      "vat_rate": 15,
+      "vat_amount": 4583.35,
+      "gross_amount": 35139.01
+    }
+  ],
+  "qr_payload": "AUTYtNix2YPYqSDYp9mE2YjYp9it2Kkg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuSDYp9mE2YLYp9io2LbYqQIPMzc0MjEyMzA5NDA3NzczAxQyMDI0LTEyLTAxVDE5OjQ2OjA3WgQINjE4ODEuMTMFBzgwNzEuNDY=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -0.23,
+    "blur_radius": 0.96,
+    "noise_sigma": 10.0,
+    "jpeg_quality": 53
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0077.pdf",
+    "image": "images/inv_ar_0077.jpg"
+  }
+}

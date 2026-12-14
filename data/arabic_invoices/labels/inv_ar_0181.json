@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0181",
+  "layout": "ocr",
+  "invoice_number": "49113647",
+  "invoice_date": "2026-08-20",
+  "issue_time": "08:49:42",
+  "seller": "مصنع التميز للخدمات اللوجستية المحدودة",
+  "client": "مكتب الوفاء للأثاث المكتبي",
+  "seller_address": {
+    "building": "3301",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "34311",
+    "additional": "6143"
+  },
+  "client_address": {
+    "building": "8304",
+    "street": "شارع الثلاثين",
+    "district": "حي الثقبة",
+    "city": "الخبر",
+    "postal_code": "17033",
+    "additional": "6263"
+  },
+  "seller_tax_id": "385741721562293",
+  "client_tax_id": "349381735984883",
+  "iban": "SA7155375534490216667080",
+  "currency": "SAR",
+  "net_total": 2214.0,
+  "vat_total": 332.1,
+  "gross_total": 2546.1,
+  "items": [
+    {
+      "no": 1,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 20,
+      "unit": "كرتون",
+      "unit_price": 110.7,
+      "net_amount": 2214.0,
+      "vat_rate": 15,
+      "vat_amount": 332.1,
+      "gross_amount": 2546.1
+    }
+  ],
+  "qr_payload": "AUjZhdi12YbYuSDYp9mE2KrZhdmK2LIg2YTZhNiu2K/Zhdin2Kog2KfZhNmE2YjYrNiz2KrZitipINin2YTZhdit2K/ZiNiv2KkCDzM4NTc0MTcyMTU2MjI5MwMUMjAyNi0wOC0yMFQwODo0OTo0MloEBzI1NDYuMTAFBjMzMi4xMA==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 1.88,
+    "blur_radius": 1.18,
+    "noise_sigma": 13.0,
+    "jpeg_quality": 64
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0181.pdf",
+    "image": "images/inv_ar_0181.jpg"
+  }
+}

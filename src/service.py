@@ -1,16 +1,21 @@
 """
-Upload-oriented entry point for the invoice ETL pipeline.
+Extraction for the invoice ETL pipeline: from one file to its fields.
 
-The API layer hands a saved file to :func:`process_uploaded_invoice`,
-which extracts text, detects the invoice layout, parses, validates,
-and loads the result into PostgreSQL.
+:func:`extract_invoice` reads a PDF or image, detects the invoice
+layout, parses the fields and, on Saudi tax invoices, reads the ZATCA
+QR code. Storing the result is done by src/ingest.py.
 """
 
 import re
 from pathlib import Path
 from typing import Any
 
-from src.load import load_invoice
+from src.arabic_parser import (
+    detect_arabic_layout,
+    parse_arabic_store_invoice,
+    parse_arabic_tax_invoice,
+)
+from src.arabic_text import contains_arabic, normalize_arabic_text
 from src.ocr_extract import (
     extract_text_from_image,
     extract_text_from_scanned_pdf,
@@ -18,7 +23,12 @@ from src.ocr_extract import (
 from src.ocr_parser import parse_ocr_invoice
 from src.pdf_extract import extract_text_from_pdf
 from src.pdf_parser import parse_invoice
-from src.validate import validate_invoice
+from src.zatca_qr import apply_zatca_qr, read_zatca_qr
+
+# Bump this whenever a change to the OCR or parsing code can change what
+# is extracted from a file. raw_to_bronze re-reads every file whose
+# bronze row was written by a different version.
+EXTRACTOR_VERSION = "2026.12.13"
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
 PDF_EXTENSIONS = {".pdf"}
@@ -113,8 +123,39 @@ def normalize_superstore_invoice(
     }
 
 
+def parse_arabic_invoice_text(
+    text: str,
+) -> tuple[str, dict[str, Any]] | None:
+    """
+    Parse Arabic invoice text, or return None if no Arabic layout fits.
+
+    Arabic invoices map onto the same two layouts and columns as the
+    English ones, so the rest of the pipeline is unchanged.
+    """
+
+    normalized = normalize_arabic_text(text)
+    layout = detect_arabic_layout(normalized)
+
+    if layout == "ocr":
+        return layout, parse_arabic_tax_invoice(normalized)
+
+    if layout == "superstore":
+        parsed = parse_arabic_store_invoice(normalized)
+        return layout, normalize_superstore_invoice(
+            {**parsed, "date": parsed["invoice_date"]}
+        )
+
+    return None
+
+
 def parse_invoice_text(text: str) -> tuple[str, dict[str, Any]]:
     """Parse extracted text using the parser for its layout."""
+
+    if contains_arabic(text):
+        arabic_result = parse_arabic_invoice_text(text)
+
+        if arabic_result is not None:
+            return arabic_result
 
     layout = detect_layout(text)
 
@@ -127,53 +168,34 @@ def parse_invoice_text(text: str) -> tuple[str, dict[str, Any]]:
         )
 
     raise UnsupportedInvoiceError(
-        "Could not recognise the invoice layout. Expected either a "
-        "scanned invoice with Seller/Client sections or a SuperStore "
-        "PDF with a Bill To section."
+        "Could not recognise the invoice layout. Expected a scanned "
+        "invoice with Seller/Client sections, a SuperStore PDF with a "
+        "Bill To section, or an Arabic tax or store invoice."
     )
 
 
-def process_uploaded_invoice(
-    file_path: Path,
-    source_file: str,
-) -> dict[str, Any]:
+def extract_invoice(file_path: Path) -> dict[str, Any]:
     """
-    Run one uploaded invoice through the ETL pipeline.
+    Read one invoice file: text, layout and fields.
 
-    Returns a dict with:
-        status       - 'loaded', 'duplicate', or 'validation_failed'
-        layout       - detected invoice layout
-        invoice_data - the parsed fields
-        errors       - validation errors, empty when status is not
-                       'validation_failed'
-        raw_text     - the extracted text, for troubleshooting
+    For scanned Saudi tax invoices the ZATCA QR code is read as well,
+    and its exact values replace what OCR read for the same fields.
+    Returns invoice_text, layout, invoice_data and qr_decoded.
     """
 
     invoice_text = extract_text_from_file(file_path)
     layout, invoice_data = parse_invoice_text(invoice_text)
 
-    validation_errors = validate_invoice(invoice_data, layout)
-
-    if validation_errors:
-        return {
-            "status": "validation_failed",
-            "layout": layout,
-            "invoice_data": invoice_data,
-            "errors": validation_errors,
-            "raw_text": invoice_text,
-        }
-
-    loaded = load_invoice(
-        invoice_data=invoice_data,
-        source_file=source_file,
-        layout=layout,
-        stored_filename=file_path.name,
-    )
+    qr_decoded = False
+    if layout == "ocr":
+        qr = read_zatca_qr(file_path)
+        if qr:
+            invoice_data = apply_zatca_qr(invoice_data, qr)
+            qr_decoded = True
 
     return {
-        "status": "loaded" if loaded else "duplicate",
+        "invoice_text": invoice_text,
         "layout": layout,
         "invoice_data": invoice_data,
-        "errors": [],
-        "raw_text": invoice_text,
+        "qr_decoded": qr_decoded,
     }

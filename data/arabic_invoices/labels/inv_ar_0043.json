@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0043",
+  "layout": "ocr",
+  "invoice_number": "21395409",
+  "invoice_date": "2025-01-02",
+  "issue_time": "11:51:33",
+  "seller": "شركة الفجر للمقاولات العامة القابضة",
+  "client": "مجموعة الرواد للمواد الغذائية",
+  "seller_address": {
+    "building": "2565",
+    "street": "شارع الأمير ماجد",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "31880",
+    "additional": "7461"
+  },
+  "client_address": {
+    "building": "2020",
+    "street": "شارع العروبة",
+    "district": "حي السلامة",
+    "city": "جدة",
+    "postal_code": "15283",
+    "additional": "4879"
+  },
+  "seller_tax_id": "360385050641383",
+  "client_tax_id": "336702410386573",
+  "iban": "SA3040456557431329121277",
+  "currency": "SAR",
+  "net_total": 8245.14,
+  "vat_total": 1236.77,
+  "gross_total": 9481.91,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 12,
+      "unit": "علبة",
+      "unit_price": 103.84,
+      "net_amount": 1246.08,
+      "vat_rate": 15,
+      "vat_amount": 186.91,
+      "gross_amount": 1432.99
+    },
+    {
+      "no": 2,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1461.87,
+      "net_amount": 1461.87,
+      "vat_rate": 15,
+      "vat_amount": 219.28,
+      "gross_amount": 1681.15
+    },
+    {
+      "no": 3,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 12,
+      "unit": "كرتون",
+      "unit_price": 137.75,
+      "net_amount": 1653.0,
+      "vat_rate": 15,
+      "vat_amount": 247.95,
+      "gross_amount": 1900.95
+    },
+    {
+      "no": 4,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1163.74,
+      "net_amount": 1163.74,
+      "vat_rate": 15,
+      "vat_amount": 174.56,
+      "gross_amount": 1338.3
+    },
+    {
+      "no": 5,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 1,
+      "unit": "طن",
+      "unit_price": 2720.45,
+      "net_amount": 2720.45,
+      "vat_rate": 15,
+      "vat_amount": 408.07,
+      "gross_amount": 3128.52
+    }
+  ],
+  "qr_payload": "AULYtNix2YPYqSDYp9mE2YHYrNixINmE2YTZhdmC2KfZiNmE2KfYqiDYp9mE2LnYp9mF2Kkg2KfZhNmC2KfYqNi22KkCDzM2MDM4NTA1MDY0MTM4MwMUMjAyNS0wMS0wMlQxMTo1MTozM1oEBzk0ODEuOTEFBzEyMzYuNzc=",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.21,
+    "blur_radius": 0.26,
+    "noise_sigma": 4.9,
+    "jpeg_quality": 86
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0043.pdf",
+    "image": "images/inv_ar_0043.jpg"
+  }
+}

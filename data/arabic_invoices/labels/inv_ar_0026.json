@@ -1,0 +1,65 @@
+{
+  "id": "inv_ar_0026",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "77466",
+  "invoice_date": "2026-08-13",
+  "bill_to": "شهد أمل الشهري",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2026-124302-21802",
+  "currency": "SAR",
+  "subtotal": 4027.29,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 194.33,
+  "total": 4221.62,
+  "balance_due": 4221.62,
+  "net_total": 4027.29,
+  "gross_total": 4221.62,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-7293",
+      "quantity": 2,
+      "rate": 1402.42,
+      "amount": 2804.84
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-3616",
+      "quantity": 7,
+      "rate": 77.17,
+      "amount": 540.19
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-6123",
+      "quantity": 6,
+      "rate": 113.71,
+      "amount": 682.26
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 2.78,
+    "blur_radius": 1.12,
+    "noise_sigma": 10.8,
+    "resample_factor": 0.66,
+    "jpeg_quality": 61
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0026.pdf",
+    "image": "images/inv_ar_0026.jpg"
+  }
+}

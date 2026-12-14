@@ -1,0 +1,65 @@
+{
+  "id": "inv_ar_0032",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "49739",
+  "invoice_date": "2025-06-06",
+  "bill_to": "محمد يوسف الدوسري",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-883159-72773",
+  "currency": "SAR",
+  "subtotal": 4261.97,
+  "discount_rate": 10,
+  "discount": 426.2,
+  "shipping": 64.09,
+  "total": 3899.86,
+  "balance_due": 3899.86,
+  "net_total": 4261.97,
+  "gross_total": 3899.86,
+  "items": [
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-4120",
+      "quantity": 6,
+      "rate": 31.47,
+      "amount": 188.82
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-1647",
+      "quantity": 1,
+      "rate": 167.85,
+      "amount": 167.85
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-4555",
+      "quantity": 2,
+      "rate": 1952.65,
+      "amount": 3905.3
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 3.06,
+    "blur_radius": 1.13,
+    "noise_sigma": 10.6,
+    "resample_factor": 0.63,
+    "jpeg_quality": 57
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0032.pdf",
+    "image": "images/inv_ar_0032.jpg"
+  }
+}

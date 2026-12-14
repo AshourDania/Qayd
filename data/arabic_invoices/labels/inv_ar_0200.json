@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0200",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "56316",
+  "invoice_date": "2024-07-13",
+  "bill_to": "سلطان فهد العنزي",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2024-737343-47921",
+  "currency": "SAR",
+  "subtotal": 35071.76,
+  "discount_rate": 10,
+  "discount": 3507.18,
+  "shipping": 242.74,
+  "total": 31807.32,
+  "balance_due": 31807.32,
+  "net_total": 35071.76,
+  "gross_total": 31807.32,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-7426",
+      "quantity": 4,
+      "rate": 1286.72,
+      "amount": 5146.88
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-5549",
+      "quantity": 3,
+      "rate": 53.83,
+      "amount": 161.49
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-9177",
+      "quantity": 4,
+      "rate": 627.94,
+      "amount": 2511.76
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-3618",
+      "quantity": 7,
+      "rate": 3893.09,
+      "amount": 27251.63
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.2,
+    "blur_radius": 0.36,
+    "noise_sigma": 2.4,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0200.pdf",
+    "image": "images/inv_ar_0200.jpg"
+  }
+}

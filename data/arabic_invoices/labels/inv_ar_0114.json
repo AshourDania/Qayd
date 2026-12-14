@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0114",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "61361",
+  "invoice_date": "2026-10-11",
+  "bill_to": "عمر سارة القحطاني",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-873266-39573",
+  "currency": "SAR",
+  "subtotal": 96.92,
+  "discount_rate": 10,
+  "discount": 9.69,
+  "shipping": 120.48,
+  "total": 207.71,
+  "balance_due": 207.71,
+  "net_total": 96.92,
+  "gross_total": 207.71,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-7882",
+      "quantity": 4,
+      "rate": 24.23,
+      "amount": 96.92
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 1.01,
+    "blur_radius": 1.07,
+    "noise_sigma": 10.7,
+    "jpeg_quality": 57
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0114.pdf",
+    "image": "images/inv_ar_0114.jpg"
+  }
+}

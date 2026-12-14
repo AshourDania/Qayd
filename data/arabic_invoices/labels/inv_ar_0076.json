@@ -1,0 +1,73 @@
+{
+  "id": "inv_ar_0076",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "83098",
+  "invoice_date": "2026-07-26",
+  "bill_to": "لطيفة عبدالرحمن الدوسري",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-560905-62171",
+  "currency": "SAR",
+  "subtotal": 51747.15,
+  "discount_rate": 10,
+  "discount": 5174.72,
+  "shipping": 141.4,
+  "total": 46713.83,
+  "balance_due": 46713.83,
+  "net_total": 51747.15,
+  "gross_total": 46713.83,
+  "items": [
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-9784",
+      "quantity": 6,
+      "rate": 1079.18,
+      "amount": 6475.08
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-1630",
+      "quantity": 9,
+      "rate": 1262.09,
+      "amount": 11358.81
+    },
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-8485",
+      "quantity": 9,
+      "rate": 3757.14,
+      "amount": 33814.26
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-5025",
+      "quantity": 1,
+      "rate": 99.0,
+      "amount": 99.0
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 0.01,
+    "blur_radius": 0.99,
+    "noise_sigma": 11.0,
+    "resample_factor": 0.59,
+    "jpeg_quality": 56
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0076.pdf",
+    "image": "images/inv_ar_0076.jpg"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0115",
+  "layout": "ocr",
+  "invoice_number": "19065665",
+  "invoice_date": "2024-06-24",
+  "issue_time": "08:58:02",
+  "seller": "مصنع الجزيرة للتجارة والتوزيع",
+  "client": "مؤسسة النخبة للتسويق الرقمي",
+  "seller_address": {
+    "building": "4172",
+    "street": "طريق المدينة",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "31885",
+    "additional": "9337"
+  },
+  "client_address": {
+    "building": "6822",
+    "street": "شارع العروبة",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "34744",
+    "additional": "8284"
+  },
+  "seller_tax_id": "361963990767693",
+  "client_tax_id": "391507859311093",
+  "iban": "SA6820320024968549822749",
+  "currency": "SAR",
+  "net_total": 1380.94,
+  "vat_total": 207.15,
+  "gross_total": 1588.09,
+  "items": [
+    {
+      "no": 1,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 438.04,
+      "net_amount": 438.04,
+      "vat_rate": 15,
+      "vat_amount": 65.71,
+      "gross_amount": 503.75
+    },
+    {
+      "no": 2,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 824.0,
+      "net_amount": 824.0,
+      "vat_rate": 15,
+      "vat_amount": 123.6,
+      "gross_amount": 947.6
+    },
+    {
+      "no": 3,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 59.45,
+      "net_amount": 118.9,
+      "vat_rate": 15,
+      "vat_amount": 17.84,
+      "gross_amount": 136.74
+    }
+  ],
+  "qr_payload": "ATfZhdi12YbYuSDYp9mE2KzYstmK2LHYqSDZhNmE2KrYrNin2LHYqSDZiNin2YTYqtmI2LLZiti5Ag8zNjE5NjM5OTA3Njc2OTMDFDIwMjQtMDYtMjRUMDg6NTg6MDJaBAcxNTg4LjA5BQYyMDcuMTU=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.6,
+    "blur_radius": 0.47,
+    "noise_sigma": 4.1,
+    "jpeg_quality": 87
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0115.pdf",
+    "image": "images/inv_ar_0115.jpg"
+  }
+}

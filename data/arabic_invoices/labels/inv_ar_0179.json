@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0179",
+  "layout": "ocr",
+  "invoice_number": "46338537",
+  "invoice_date": "2025-05-16",
+  "issue_time": "12:51:47",
+  "seller": "مؤسسة الإتقان للخدمات اللوجستية القابضة",
+  "client": "مؤسسة النخبة للمستلزمات الطبية المحدودة",
+  "seller_address": {
+    "building": "3892",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "26836",
+    "additional": "9424"
+  },
+  "client_address": {
+    "building": "5909",
+    "street": "شارع الستين",
+    "district": "حي الشاطئ",
+    "city": "الدمام",
+    "postal_code": "22178",
+    "additional": "5510"
+  },
+  "seller_tax_id": "317173189397493",
+  "client_tax_id": "309617399704693",
+  "iban": "SA2260847127058772216417",
+  "currency": "SAR",
+  "net_total": 12272.14,
+  "vat_total": 1840.83,
+  "gross_total": 14112.97,
+  "items": [
+    {
+      "no": 1,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 2,
+      "unit": "كيس",
+      "unit_price": 14.61,
+      "net_amount": 29.22,
+      "vat_rate": 15,
+      "vat_amount": 4.38,
+      "gross_amount": 33.6
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 3702.58,
+      "net_amount": 3702.58,
+      "vat_rate": 15,
+      "vat_amount": 555.39,
+      "gross_amount": 4257.97
+    },
+    {
+      "no": 3,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 876.77,
+      "net_amount": 2630.31,
+      "vat_rate": 15,
+      "vat_amount": 394.55,
+      "gross_amount": 3024.86
+    },
+    {
+      "no": 4,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 552.92,
+      "net_amount": 552.92,
+      "vat_rate": 15,
+      "vat_amount": 82.94,
+      "gross_amount": 635.86
+    },
+    {
+      "no": 5,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 5357.11,
+      "net_amount": 5357.11,
+      "vat_rate": 15,
+      "vat_amount": 803.57,
+      "gross_amount": 6160.68
+    }
+  ],
+  "qr_payload": "AUrZhdik2LPYs9ipINin2YTYpdiq2YLYp9mGINmE2YTYrtiv2YXYp9iqINin2YTZhNmI2KzYs9iq2YrYqSDYp9mE2YLYp9io2LbYqQIPMzE3MTczMTg5Mzk3NDkzAxQyMDI1LTA1LTE2VDEyOjUxOjQ3WgQIMTQxMTIuOTcFBzE4NDAuODM=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.86,
+    "blur_radius": 0.26,
+    "noise_sigma": 3.2,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0179.pdf",
+    "image": "images/inv_ar_0179.jpg"
+  }
+}

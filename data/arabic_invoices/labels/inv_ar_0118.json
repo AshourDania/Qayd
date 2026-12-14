@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0118",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "22898",
+  "invoice_date": "2024-06-04",
+  "bill_to": "تركي فهد الرشيدي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-672549-36254",
+  "currency": "SAR",
+  "subtotal": 9138.15,
+  "discount_rate": 20,
+  "discount": 1827.63,
+  "shipping": 79.96,
+  "total": 7390.48,
+  "balance_due": 7390.48,
+  "net_total": 9138.15,
+  "gross_total": 7390.48,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-2280",
+      "quantity": 9,
+      "rate": 1015.35,
+      "amount": 9138.15
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.09,
+    "blur_radius": 0.28,
+    "noise_sigma": 5.0,
+    "jpeg_quality": 87
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0118.pdf",
+    "image": "images/inv_ar_0118.jpg"
+  }
+}

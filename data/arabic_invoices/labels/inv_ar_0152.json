@@ -1,0 +1,49 @@
+{
+  "id": "inv_ar_0152",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "30321",
+  "invoice_date": "2025-12-22",
+  "bill_to": "خالد بندر الزهراني",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-553038-86706",
+  "currency": "SAR",
+  "subtotal": 2460.78,
+  "discount_rate": 20,
+  "discount": 492.16,
+  "shipping": 216.87,
+  "total": 2185.49,
+  "balance_due": 2185.49,
+  "net_total": 2460.78,
+  "gross_total": 2185.49,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-5641",
+      "quantity": 3,
+      "rate": 820.26,
+      "amount": 2460.78
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 0.78,
+    "blur_radius": 0.99,
+    "noise_sigma": 9.7,
+    "resample_factor": 0.63,
+    "jpeg_quality": 56
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0152.pdf",
+    "image": "images/inv_ar_0152.jpg"
+  }
+}

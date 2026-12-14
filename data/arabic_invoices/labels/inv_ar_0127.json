@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0127",
+  "layout": "ocr",
+  "invoice_number": "68648080",
+  "invoice_date": "2026-02-27",
+  "issue_time": "12:38:12",
+  "seller": "متجر الصفوة للاستشارات الهندسية وشركاه",
+  "client": "متجر الشروق للتجارة",
+  "seller_address": {
+    "building": "4662",
+    "street": "شارع الستين",
+    "district": "حي قباء",
+    "city": "المدينة المنورة",
+    "postal_code": "20534",
+    "additional": "2436"
+  },
+  "client_address": {
+    "building": "2460",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي السلامة",
+    "city": "جدة",
+    "postal_code": "30405",
+    "additional": "4082"
+  },
+  "seller_tax_id": "321160256434713",
+  "client_tax_id": "328715399156683",
+  "iban": "SA5615952569040983665528",
+  "currency": "SAR",
+  "net_total": 28909.0,
+  "vat_total": 4336.35,
+  "gross_total": 33245.35,
+  "items": [
+    {
+      "no": 1,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 3421.8,
+      "net_amount": 10265.4,
+      "vat_rate": 15,
+      "vat_amount": 1539.81,
+      "gross_amount": 11805.21
+    },
+    {
+      "no": 2,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 3,
+      "unit": "طن",
+      "unit_price": 3364.04,
+      "net_amount": 10092.12,
+      "vat_rate": 15,
+      "vat_amount": 1513.82,
+      "gross_amount": 11605.94
+    },
+    {
+      "no": 3,
+      "description": "حبر طابعة أصلي",
+      "quantity": 5,
+      "unit": "حبة",
+      "unit_price": 358.55,
+      "net_amount": 1792.75,
+      "vat_rate": 15,
+      "vat_amount": 268.91,
+      "gross_amount": 2061.66
+    },
+    {
+      "no": 4,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 6758.73,
+      "net_amount": 6758.73,
+      "vat_rate": 15,
+      "vat_amount": 1013.81,
+      "gross_amount": 7772.54
+    }
+  ],
+  "qr_payload": "AUjZhdiq2KzYsSDYp9mE2LXZgdmI2Kkg2YTZhNin2LPYqti02KfYsdin2Kog2KfZhNmH2YbYr9iz2YrYqSDZiNi02LHZg9in2YcCDzMyMTE2MDI1NjQzNDcxMwMUMjAyNi0wMi0yN1QxMjozODoxMloECDMzMjQ1LjM1BQc0MzM2LjM1",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.08,
+    "blur_radius": 0.8,
+    "noise_sigma": 6.3,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0127.pdf",
+    "image": "images/inv_ar_0127.jpg"
+  }
+}

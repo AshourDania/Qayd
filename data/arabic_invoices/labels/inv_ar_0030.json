@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0030",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "67912",
+  "invoice_date": "2026-02-04",
+  "bill_to": "تركي يوسف الفيفي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2026-195359-76895",
+  "currency": "SAR",
+  "subtotal": 38013.03,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 92.11,
+  "total": 38105.14,
+  "balance_due": 38105.14,
+  "net_total": 38013.03,
+  "gross_total": 38105.14,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-9653",
+      "quantity": 2,
+      "rate": 649.23,
+      "amount": 1298.46
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-2838",
+      "quantity": 6,
+      "rate": 30.47,
+      "amount": 182.82
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-9281",
+      "quantity": 1,
+      "rate": 187.47,
+      "amount": 187.47
+    },
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-3455",
+      "quantity": 4,
+      "rate": 9086.07,
+      "amount": 36344.28
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.56,
+    "blur_radius": 0.22,
+    "noise_sigma": 2.2,
+    "jpeg_quality": 85
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0030.pdf",
+    "image": "images/inv_ar_0030.jpg"
+  }
+}

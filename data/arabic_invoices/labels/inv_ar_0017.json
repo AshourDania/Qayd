@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0017",
+  "layout": "ocr",
+  "invoice_number": "73655158",
+  "invoice_date": "2026-09-07",
+  "issue_time": "21:25:27",
+  "seller": "متجر الواحة للتسويق الرقمي القابضة",
+  "client": "شركة الريادة للمواد الغذائية وشركاه",
+  "seller_address": {
+    "building": "2494",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الروضة",
+    "city": "جدة",
+    "postal_code": "25151",
+    "additional": "2582"
+  },
+  "client_address": {
+    "building": "3131",
+    "street": "شارع الأمير ماجد",
+    "district": "حي العقربية",
+    "city": "الخبر",
+    "postal_code": "30217",
+    "additional": "6400"
+  },
+  "seller_tax_id": "398478961183673",
+  "client_tax_id": "336576615654523",
+  "iban": "SA0415656049451983273158",
+  "currency": "SAR",
+  "net_total": 11443.66,
+  "vat_total": 1716.55,
+  "gross_total": 13160.21,
+  "items": [
+    {
+      "no": 1,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 5109.97,
+      "net_amount": 10219.94,
+      "vat_rate": 15,
+      "vat_amount": 1532.99,
+      "gross_amount": 11752.93
+    },
+    {
+      "no": 2,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 611.86,
+      "net_amount": 1223.72,
+      "vat_rate": 15,
+      "vat_amount": 183.56,
+      "gross_amount": 1407.28
+    }
+  ],
+  "qr_payload": "AUDZhdiq2KzYsSDYp9mE2YjYp9it2Kkg2YTZhNiq2LPZiNmK2YIg2KfZhNix2YLZhdmKINin2YTZgtin2KjYttipAg8zOTg0Nzg5NjExODM2NzMDFDIwMjYtMDktMDdUMjE6MjU6MjdaBAgxMzE2MC4yMQUHMTcxNi41NQ==",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.66,
+    "blur_radius": 0.28,
+    "noise_sigma": 3.0,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0017.pdf",
+    "image": "images/inv_ar_0017.jpg"
+  }
+}

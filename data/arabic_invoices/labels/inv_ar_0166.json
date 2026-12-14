@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0166",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "59241",
+  "invoice_date": "2026-04-12",
+  "bill_to": "فيصل محمد الشمري",
+  "ship_to": "جدة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-274270-35869",
+  "currency": "SAR",
+  "subtotal": 7011.03,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 115.04,
+  "total": 7126.07,
+  "balance_due": 7126.07,
+  "net_total": 7011.03,
+  "gross_total": 7126.07,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-6128",
+      "quantity": 8,
+      "rate": 69.1,
+      "amount": 552.8
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-8913",
+      "quantity": 4,
+      "rate": 91.15,
+      "amount": 364.6
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-2334",
+      "quantity": 9,
+      "rate": 677.07,
+      "amount": 6093.63
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.13,
+    "blur_radius": 0.29,
+    "noise_sigma": 3.8,
+    "jpeg_quality": 87
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0166.pdf",
+    "image": "images/inv_ar_0166.jpg"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0031",
+  "layout": "ocr",
+  "invoice_number": "14506531",
+  "invoice_date": "2026-05-10",
+  "issue_time": "13:57:24",
+  "seller": "مصنع الفجر للأثاث المكتبي",
+  "client": "متجر الدانة للتقنية المحدودة",
+  "seller_address": {
+    "building": "1797",
+    "street": "شارع التحلية",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "12449",
+    "additional": "7590"
+  },
+  "client_address": {
+    "building": "4839",
+    "street": "شارع الأمير ماجد",
+    "district": "حي المروج",
+    "city": "تبوك",
+    "postal_code": "12849",
+    "additional": "3295"
+  },
+  "seller_tax_id": "330047868633753",
+  "client_tax_id": "324310690331193",
+  "iban": "SA1860439599534283644089",
+  "currency": "SAR",
+  "net_total": 16398.96,
+  "vat_total": 2459.84,
+  "gross_total": 18858.8,
+  "items": [
+    {
+      "no": 1,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 3,
+      "unit": "اشتراك",
+      "unit_price": 5466.32,
+      "net_amount": 16398.96,
+      "vat_rate": 15,
+      "vat_amount": 2459.84,
+      "gross_amount": 18858.8
+    }
+  ],
+  "qr_payload": "AS/Zhdi12YbYuSDYp9mE2YHYrNixINmE2YTYo9ir2KfYqyDYp9mE2YXZg9iq2KjZigIPMzMwMDQ3ODY4NjMzNzUzAxQyMDI2LTA1LTEwVDEzOjU3OjI0WgQIMTg4NTguODAFBzI0NTkuODQ=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -2.81,
+    "blur_radius": 1.09,
+    "noise_sigma": 10.5,
+    "jpeg_quality": 51
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0031.pdf",
+    "image": "images/inv_ar_0031.jpg"
+  }
+}

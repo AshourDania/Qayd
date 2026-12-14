@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0010",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "53357",
+  "invoice_date": "2024-06-24",
+  "bill_to": "ريم شهد السبيعي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-363615-40217",
+  "currency": "SAR",
+  "subtotal": 25711.84,
+  "discount_rate": 10,
+  "discount": 2571.18,
+  "shipping": 249.21,
+  "total": 23389.87,
+  "balance_due": 23389.87,
+  "net_total": 25711.84,
+  "gross_total": 23389.87,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-1282",
+      "quantity": 8,
+      "rate": 2992.7,
+      "amount": 23941.6
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-7625",
+      "quantity": 2,
+      "rate": 429.52,
+      "amount": 859.04
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-7046",
+      "quantity": 4,
+      "rate": 88.18,
+      "amount": 352.72
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-6632",
+      "quantity": 8,
+      "rate": 69.81,
+      "amount": 558.48
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.43,
+    "blur_radius": 0.23,
+    "noise_sigma": 2.0,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0010.pdf",
+    "image": "images/inv_ar_0010.jpg"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0075",
+  "layout": "ocr",
+  "invoice_number": "25889673",
+  "invoice_date": "2024-02-07",
+  "issue_time": "13:43:22",
+  "seller": "مجموعة الرواد للخدمات اللوجستية وشركاه",
+  "client": "مجموعة النخبة للطباعة والنشر المحدودة",
+  "seller_address": {
+    "building": "6203",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "21442",
+    "additional": "7783"
+  },
+  "client_address": {
+    "building": "5970",
+    "street": "شارع الخليج",
+    "district": "حي النميص",
+    "city": "أبها",
+    "postal_code": "31868",
+    "additional": "5485"
+  },
+  "seller_tax_id": "392649578232983",
+  "client_tax_id": "332482629251883",
+  "iban": "SA4820312209949993933051",
+  "currency": "SAR",
+  "net_total": 45118.23,
+  "vat_total": 6767.74,
+  "gross_total": 51885.97,
+  "items": [
+    {
+      "no": 1,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1248.13,
+      "net_amount": 1248.13,
+      "vat_rate": 15,
+      "vat_amount": 187.22,
+      "gross_amount": 1435.35
+    },
+    {
+      "no": 2,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 13996.31,
+      "net_amount": 41988.93,
+      "vat_rate": 15,
+      "vat_amount": 6298.34,
+      "gross_amount": 48287.27
+    },
+    {
+      "no": 3,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 21.3,
+      "net_amount": 21.3,
+      "vat_rate": 15,
+      "vat_amount": 3.2,
+      "gross_amount": 24.5
+    },
+    {
+      "no": 4,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1859.87,
+      "net_amount": 1859.87,
+      "vat_rate": 15,
+      "vat_amount": 278.98,
+      "gross_amount": 2138.85
+    }
+  ],
+  "qr_payload": "AUjZhdis2YXZiNi52Kkg2KfZhNix2YjYp9ivINmE2YTYrtiv2YXYp9iqINin2YTZhNmI2KzYs9iq2YrYqSDZiNi02LHZg9in2YcCDzM5MjY0OTU3ODIzMjk4MwMUMjAyNC0wMi0wN1QxMzo0MzoyMloECDUxODg1Ljk3BQc2NzY3Ljc0",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.32,
+    "blur_radius": 0.51,
+    "noise_sigma": 9.0,
+    "jpeg_quality": 67
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0075.pdf",
+    "image": "images/inv_ar_0075.jpg"
+  }
+}

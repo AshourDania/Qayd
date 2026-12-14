@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0068",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "55073",
+  "invoice_date": "2025-12-12",
+  "bill_to": "مشعل رغد المالكي",
+  "ship_to": "مكة المكرمة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-821179-74478",
+  "currency": "SAR",
+  "subtotal": 8223.27,
+  "discount_rate": 10,
+  "discount": 822.33,
+  "shipping": 206.61,
+  "total": 7607.55,
+  "balance_due": 7607.55,
+  "net_total": 8223.27,
+  "gross_total": 7607.55,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-5256",
+      "quantity": 5,
+      "rate": 196.08,
+      "amount": 980.4
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-1001",
+      "quantity": 3,
+      "rate": 2414.29,
+      "amount": 7242.87
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -2.69,
+    "blur_radius": 1.27,
+    "noise_sigma": 11.1,
+    "jpeg_quality": 58
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0068.pdf",
+    "image": "images/inv_ar_0068.jpg"
+  }
+}

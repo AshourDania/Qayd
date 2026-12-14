@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0067",
+  "layout": "ocr",
+  "invoice_number": "58743159",
+  "invoice_date": "2025-06-11",
+  "issue_time": "13:01:26",
+  "seller": "شركة القمة للطباعة والنشر وشركاه",
+  "client": "مؤسسة الوفاء للمستلزمات الطبية وشركاه",
+  "seller_address": {
+    "building": "9535",
+    "street": "شارع الخليج",
+    "district": "حي المنتزه",
+    "city": "حائل",
+    "postal_code": "16482",
+    "additional": "4012"
+  },
+  "client_address": {
+    "building": "3048",
+    "street": "شارع الثلاثين",
+    "district": "حي الملقا",
+    "city": "الرياض",
+    "postal_code": "32693",
+    "additional": "5122"
+  },
+  "seller_tax_id": "371694722569963",
+  "client_tax_id": "311253554496473",
+  "iban": "SA0315326111780068114921",
+  "currency": "SAR",
+  "net_total": 6887.0,
+  "vat_total": 1033.06,
+  "gross_total": 7920.06,
+  "items": [
+    {
+      "no": 1,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 2,
+      "unit": "طن",
+      "unit_price": 3138.55,
+      "net_amount": 6277.1,
+      "vat_rate": 15,
+      "vat_amount": 941.57,
+      "gross_amount": 7218.67
+    },
+    {
+      "no": 2,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 5,
+      "unit": "كرتون",
+      "unit_price": 121.98,
+      "net_amount": 609.9,
+      "vat_rate": 15,
+      "vat_amount": 91.49,
+      "gross_amount": 701.39
+    }
+  ],
+  "qr_payload": "ATzYtNix2YPYqSDYp9mE2YLZhdipINmE2YTYt9io2KfYudipINmI2KfZhNmG2LTYsSDZiNi02LHZg9in2YcCDzM3MTY5NDcyMjU2OTk2MwMUMjAyNS0wNi0xMVQxMzowMToyNloEBzc5MjAuMDYFBzEwMzMuMDY=",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.87,
+    "blur_radius": 0.69,
+    "noise_sigma": 6.8,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0067.pdf",
+    "image": "images/inv_ar_0067.jpg"
+  }
+}

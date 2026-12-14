@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0080",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "23884",
+  "invoice_date": "2025-08-03",
+  "bill_to": "لطيفة عبدالرحمن القحطاني",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2025-510954-33459",
+  "currency": "SAR",
+  "subtotal": 2384.24,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 125.62,
+  "total": 2509.86,
+  "balance_due": 2509.86,
+  "net_total": 2384.24,
+  "gross_total": 2509.86,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-6549",
+      "quantity": 5,
+      "rate": 83.26,
+      "amount": 416.3
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-3131",
+      "quantity": 9,
+      "rate": 218.66,
+      "amount": 1967.94
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 2.11,
+    "blur_radius": 0.81,
+    "noise_sigma": 7.8,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0080.pdf",
+    "image": "images/inv_ar_0080.jpg"
+  }
+}

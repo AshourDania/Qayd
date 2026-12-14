@@ -1,0 +1,98 @@
+{
+  "id": "inv_ar_0039",
+  "layout": "ocr",
+  "invoice_number": "43511112",
+  "invoice_date": "2024-03-26",
+  "issue_time": "20:46:28",
+  "seller": "مكتب المدار للأثاث المكتبي",
+  "client": "متجر الإتقان للأجهزة الكهربائية",
+  "seller_address": {
+    "building": "6277",
+    "street": "شارع التحلية",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "27038",
+    "additional": "3329"
+  },
+  "client_address": {
+    "building": "5402",
+    "street": "شارع صاري",
+    "district": "حي المنتزه",
+    "city": "حائل",
+    "postal_code": "23293",
+    "additional": "8405"
+  },
+  "seller_tax_id": "329233095849823",
+  "client_tax_id": "354494812604223",
+  "iban": "SA3815168457759017518636",
+  "currency": "SAR",
+  "net_total": 13256.62,
+  "vat_total": 1988.49,
+  "gross_total": 15245.11,
+  "items": [
+    {
+      "no": 1,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 21.76,
+      "net_amount": 21.76,
+      "vat_rate": 15,
+      "vat_amount": 3.26,
+      "gross_amount": 25.02
+    },
+    {
+      "no": 2,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 2,
+      "unit": "كرتون",
+      "unit_price": 76.79,
+      "net_amount": 153.58,
+      "vat_rate": 15,
+      "vat_amount": 23.04,
+      "gross_amount": 176.62
+    },
+    {
+      "no": 3,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 5985.88,
+      "net_amount": 11971.76,
+      "vat_rate": 15,
+      "vat_amount": 1795.76,
+      "gross_amount": 13767.52
+    },
+    {
+      "no": 4,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 12,
+      "unit": "علبة",
+      "unit_price": 92.46,
+      "net_amount": 1109.52,
+      "vat_rate": 15,
+      "vat_amount": 166.43,
+      "gross_amount": 1275.95
+    }
+  ],
+  "qr_payload": "ATHZhdmD2KrYqCDYp9mE2YXYr9in2LEg2YTZhNij2KvYp9irINin2YTZhdmD2KrYqNmKAg8zMjkyMzMwOTU4NDk4MjMDFDIwMjQtMDMtMjZUMjA6NDY6MjhaBAgxNTI0NS4xMQUHMTk4OC40OQ==",
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 1.01,
+    "blur_radius": 1.32,
+    "noise_sigma": 11.3,
+    "resample_factor": 0.69,
+    "jpeg_quality": 54
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0039.pdf",
+    "image": "images/inv_ar_0039.jpg"
+  }
+}

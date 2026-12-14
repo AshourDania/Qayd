@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0048",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "78116",
+  "invoice_date": "2026-06-10",
+  "bill_to": "شهد محمد الفيفي",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2026-217984-64321",
+  "currency": "SAR",
+  "subtotal": 79576.94,
+  "discount_rate": 10,
+  "discount": 7957.69,
+  "shipping": 91.64,
+  "total": 71710.89,
+  "balance_due": 71710.89,
+  "net_total": 79576.94,
+  "gross_total": 71710.89,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-2097",
+      "quantity": 6,
+      "rate": 12974.25,
+      "amount": 77845.5
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-7510",
+      "quantity": 2,
+      "rate": 865.72,
+      "amount": 1731.44
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.47,
+    "blur_radius": 0.4,
+    "noise_sigma": 3.2,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0048.pdf",
+    "image": "images/inv_ar_0048.jpg"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0165",
+  "layout": "ocr",
+  "invoice_number": "71593272",
+  "invoice_date": "2025-02-10",
+  "issue_time": "10:53:34",
+  "seller": "مصنع الإتقان للأجهزة الكهربائية",
+  "client": "مجموعة الجزيرة للأثاث المكتبي",
+  "seller_address": {
+    "building": "2633",
+    "street": "شارع الستين",
+    "district": "حي السيح",
+    "city": "المدينة المنورة",
+    "postal_code": "23339",
+    "additional": "5771"
+  },
+  "client_address": {
+    "building": "2524",
+    "street": "شارع التحلية",
+    "district": "حي الموظفين",
+    "city": "أبها",
+    "postal_code": "29382",
+    "additional": "5563"
+  },
+  "seller_tax_id": "366241118600893",
+  "client_tax_id": "321963945680443",
+  "iban": "SA6355488360765817390637",
+  "currency": "SAR",
+  "net_total": 14339.5,
+  "vat_total": 2150.93,
+  "gross_total": 16490.43,
+  "items": [
+    {
+      "no": 1,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 2720.09,
+      "net_amount": 8160.27,
+      "vat_rate": 15,
+      "vat_amount": 1224.04,
+      "gross_amount": 9384.31
+    },
+    {
+      "no": 2,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 924.65,
+      "net_amount": 924.65,
+      "vat_rate": 15,
+      "vat_amount": 138.7,
+      "gross_amount": 1063.35
+    },
+    {
+      "no": 3,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 2,
+      "unit": "كرتون",
+      "unit_price": 86.82,
+      "net_amount": 173.64,
+      "vat_rate": 15,
+      "vat_amount": 26.05,
+      "gross_amount": 199.69
+    },
+    {
+      "no": 4,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 3405.34,
+      "net_amount": 3405.34,
+      "vat_rate": 15,
+      "vat_amount": 510.8,
+      "gross_amount": 3916.14
+    },
+    {
+      "no": 5,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1675.6,
+      "net_amount": 1675.6,
+      "vat_rate": 15,
+      "vat_amount": 251.34,
+      "gross_amount": 1926.94
+    }
+  ],
+  "qr_payload": "ATvZhdi12YbYuSDYp9mE2KXYqtmC2KfZhiDZhNmE2KPYrNmH2LLYqSDYp9mE2YPZh9ix2KjYp9im2YrYqQIPMzY2MjQxMTE4NjAwODkzAxQyMDI1LTAyLTEwVDEwOjUzOjM0WgQIMTY0OTAuNDMFBzIxNTAuOTM=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.72,
+    "blur_radius": 0.38,
+    "noise_sigma": 2.7,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0165.pdf",
+    "image": "images/inv_ar_0165.jpg"
+  }
+}

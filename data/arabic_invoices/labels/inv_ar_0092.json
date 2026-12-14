@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0092",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "54392",
+  "invoice_date": "2026-07-27",
+  "bill_to": "تركي رغد العتيبي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-810943-82215",
+  "currency": "SAR",
+  "subtotal": 15181.72,
+  "discount_rate": 20,
+  "discount": 3036.34,
+  "shipping": 147.83,
+  "total": 12293.21,
+  "balance_due": 12293.21,
+  "net_total": 15181.72,
+  "gross_total": 12293.21,
+  "items": [
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-5842",
+      "quantity": 9,
+      "rate": 796.92,
+      "amount": 7172.28
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-3409",
+      "quantity": 8,
+      "rate": 1001.18,
+      "amount": 8009.44
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.61,
+    "blur_radius": 0.23,
+    "noise_sigma": 4.9,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0092.pdf",
+    "image": "images/inv_ar_0092.jpg"
+  }
+}

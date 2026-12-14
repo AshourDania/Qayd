@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0167",
+  "layout": "ocr",
+  "invoice_number": "45290889",
+  "invoice_date": "2026-01-30",
+  "issue_time": "16:38:16",
+  "seller": "مصنع المستقبل للخدمات اللوجستية المحدودة",
+  "client": "متجر الصفوة للتقنية وشركاه",
+  "seller_address": {
+    "building": "2676",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "30245",
+    "additional": "7274"
+  },
+  "client_address": {
+    "building": "5542",
+    "street": "شارع الثلاثين",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "17858",
+    "additional": "3754"
+  },
+  "seller_tax_id": "315835034469453",
+  "client_tax_id": "396488319213423",
+  "iban": "SA7310331922270510287675",
+  "currency": "SAR",
+  "net_total": 8845.8,
+  "vat_total": 1326.88,
+  "gross_total": 10172.68,
+  "items": [
+    {
+      "no": 1,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 3,
+      "unit": "ساعة",
+      "unit_price": 230.17,
+      "net_amount": 690.51,
+      "vat_rate": 15,
+      "vat_amount": 103.58,
+      "gross_amount": 794.09
+    },
+    {
+      "no": 2,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1195.72,
+      "net_amount": 1195.72,
+      "vat_rate": 15,
+      "vat_amount": 179.36,
+      "gross_amount": 1375.08
+    },
+    {
+      "no": 3,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 23.38,
+      "net_amount": 46.76,
+      "vat_rate": 15,
+      "vat_amount": 7.01,
+      "gross_amount": 53.77
+    },
+    {
+      "no": 4,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 47.9,
+      "net_amount": 47.9,
+      "vat_rate": 15,
+      "vat_amount": 7.19,
+      "gross_amount": 55.09
+    },
+    {
+      "no": 5,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 2,
+      "unit": "اشتراك",
+      "unit_price": 2210.36,
+      "net_amount": 4420.72,
+      "vat_rate": 15,
+      "vat_amount": 663.11,
+      "gross_amount": 5083.83
+    },
+    {
+      "no": 6,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 814.73,
+      "net_amount": 2444.19,
+      "vat_rate": 15,
+      "vat_amount": 366.63,
+      "gross_amount": 2810.82
+    }
+  ],
+  "qr_payload": "AUzZhdi12YbYuSDYp9mE2YXYs9iq2YLYqNmEINmE2YTYrtiv2YXYp9iqINin2YTZhNmI2KzYs9iq2YrYqSDYp9mE2YXYrdiv2YjYr9ipAg8zMTU4MzUwMzQ0Njk0NTMDFDIwMjYtMDEtMzBUMTY6Mzg6MTZaBAgxMDE3Mi42OAUHMTMyNi44OA==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.57,
+    "blur_radius": 0.25,
+    "noise_sigma": 3.3,
+    "jpeg_quality": 85
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0167.pdf",
+    "image": "images/inv_ar_0167.jpg"
+  }
+}

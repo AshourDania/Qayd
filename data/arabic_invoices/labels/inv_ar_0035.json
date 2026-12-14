@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0035",
+  "layout": "ocr",
+  "invoice_number": "18491573",
+  "invoice_date": "2026-02-17",
+  "issue_time": "09:49:39",
+  "seller": "مجموعة الإتقان للتجارة والتوزيع",
+  "client": "شركة السنابل للتقنية القابضة",
+  "seller_address": {
+    "building": "8121",
+    "street": "شارع الستين",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "20822",
+    "additional": "8933"
+  },
+  "client_address": {
+    "building": "6916",
+    "street": "شارع الستين",
+    "district": "حي الشاطئ",
+    "city": "جدة",
+    "postal_code": "34622",
+    "additional": "9123"
+  },
+  "seller_tax_id": "315819956046613",
+  "client_tax_id": "383982622444723",
+  "iban": "SA0680937124065965756924",
+  "currency": "SAR",
+  "net_total": 4709.56,
+  "vat_total": 706.44,
+  "gross_total": 5416.0,
+  "items": [
+    {
+      "no": 1,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 225.61,
+      "net_amount": 225.61,
+      "vat_rate": 15,
+      "vat_amount": 33.84,
+      "gross_amount": 259.45
+    },
+    {
+      "no": 2,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 672.5,
+      "net_amount": 1345.0,
+      "vat_rate": 15,
+      "vat_amount": 201.75,
+      "gross_amount": 1546.75
+    },
+    {
+      "no": 3,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 2,
+      "unit": "كيس",
+      "unit_price": 60.62,
+      "net_amount": 121.24,
+      "vat_rate": 15,
+      "vat_amount": 18.19,
+      "gross_amount": 139.43
+    },
+    {
+      "no": 4,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 23.06,
+      "net_amount": 23.06,
+      "vat_rate": 15,
+      "vat_amount": 3.46,
+      "gross_amount": 26.52
+    },
+    {
+      "no": 5,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 5,
+      "unit": "كرتون",
+      "unit_price": 104.56,
+      "net_amount": 522.8,
+      "vat_rate": 15,
+      "vat_amount": 78.42,
+      "gross_amount": 601.22
+    },
+    {
+      "no": 6,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 823.95,
+      "net_amount": 2471.85,
+      "vat_rate": 15,
+      "vat_amount": 370.78,
+      "gross_amount": 2842.63
+    }
+  ],
+  "qr_payload": "ATvZhdis2YXZiNi52Kkg2KfZhNil2KrZgtin2YYg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuQIPMzE1ODE5OTU2MDQ2NjEzAxQyMDI2LTAyLTE3VDA5OjQ5OjM5WgQHNTQxNi4wMAUGNzA2LjQ0",
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.25,
+    "blur_radius": 0.44,
+    "noise_sigma": 3.8,
+    "jpeg_quality": 88
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0035.pdf",
+    "image": "images/inv_ar_0035.jpg"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0105",
+  "layout": "ocr",
+  "invoice_number": "25292162",
+  "invoice_date": "2026-03-05",
+  "issue_time": "15:17:36",
+  "seller": "مكتب الأصالة للمقاولات العامة القابضة",
+  "client": "مجموعة النماء للتقنية القابضة",
+  "seller_address": {
+    "building": "3941",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الريان",
+    "city": "تبوك",
+    "postal_code": "12483",
+    "additional": "2364"
+  },
+  "client_address": {
+    "building": "5876",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي النميص",
+    "city": "أبها",
+    "postal_code": "34727",
+    "additional": "8454"
+  },
+  "seller_tax_id": "324386490810813",
+  "client_tax_id": "386617945491803",
+  "iban": "SA7455945232194168006102",
+  "currency": "SAR",
+  "net_total": 15198.32,
+  "vat_total": 2279.75,
+  "gross_total": 17478.07,
+  "items": [
+    {
+      "no": 1,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 20,
+      "unit": "حبة",
+      "unit_price": 36.3,
+      "net_amount": 726.0,
+      "vat_rate": 15,
+      "vat_amount": 108.9,
+      "gross_amount": 834.9
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 6243.47,
+      "net_amount": 6243.47,
+      "vat_rate": 15,
+      "vat_amount": 936.52,
+      "gross_amount": 7179.99
+    },
+    {
+      "no": 3,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 10,
+      "unit": "كرتون",
+      "unit_price": 132.22,
+      "net_amount": 1322.2,
+      "vat_rate": 15,
+      "vat_amount": 198.33,
+      "gross_amount": 1520.53
+    },
+    {
+      "no": 4,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 6488.44,
+      "net_amount": 6488.44,
+      "vat_rate": 15,
+      "vat_amount": 973.27,
+      "gross_amount": 7461.71
+    },
+    {
+      "no": 5,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 4,
+      "unit": "علبة",
+      "unit_price": 20.14,
+      "net_amount": 80.56,
+      "vat_rate": 15,
+      "vat_amount": 12.08,
+      "gross_amount": 92.64
+    },
+    {
+      "no": 6,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 5,
+      "unit": "علبة",
+      "unit_price": 67.53,
+      "net_amount": 337.65,
+      "vat_rate": 15,
+      "vat_amount": 50.65,
+      "gross_amount": 388.3
+    }
+  ],
+  "qr_payload": "AUbZhdmD2KrYqCDYp9mE2KPYtdin2YTYqSDZhNmE2YXZgtin2YjZhNin2Kog2KfZhNi52KfZhdipINin2YTZgtin2KjYttipAg8zMjQzODY0OTA4MTA4MTMDFDIwMjYtMDMtMDVUMTU6MTc6MzZaBAgxNzQ3OC4wNwUHMjI3OS43NQ==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.88,
+    "blur_radius": 0.82,
+    "noise_sigma": 8.3,
+    "jpeg_quality": 65
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0105.pdf",
+    "image": "images/inv_ar_0105.jpg"
+  }
+}

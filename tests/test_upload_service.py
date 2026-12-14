@@ -8,7 +8,6 @@ from src.service import (
     extract_text_from_file,
     normalize_superstore_invoice,
     parse_invoice_text,
-    process_uploaded_invoice,
 )
 
 
@@ -43,20 +42,6 @@ Shipping: $118.26
 Total: $9,118.21
 Order ID : IN-2012-VS218207-41006
 """
-
-PARSED_OCR_INVOICE = {
-    "invoice_number": "98858130",
-    "invoice_date": "01/28/2021",
-    "seller": "Dominguez, Jackson and Steele",
-    "client": "Rodriguez, Hall and Tanner",
-    "seller_tax_id": "969-72-5121",
-    "client_tax_id": "941-88-5692",
-    "iban": "GB21OJGQ49248059733020",
-    "net_total": 401.88,
-    "vat_total": 40.19,
-    "gross_total": 442.07,
-}
-
 
 def test_detect_layout_recognises_ocr_invoices():
     assert detect_layout(SAMPLE_OCR_TEXT) == "ocr"
@@ -109,100 +94,3 @@ def test_extract_text_from_file_rejects_unsupported_extension(tmp_path):
 
     with pytest.raises(UnsupportedInvoiceError):
         extract_text_from_file(unsupported)
-
-
-def _stub_pipeline(monkeypatch, ocr_text, loaded=True):
-    monkeypatch.setattr(
-        "src.service.extract_text_from_file",
-        lambda file_path: ocr_text,
-    )
-    monkeypatch.setattr(
-        "src.service.parse_ocr_invoice",
-        lambda text: dict(PARSED_OCR_INVOICE),
-    )
-    monkeypatch.setattr(
-        "src.service.load_invoice",
-        lambda **kwargs: loaded,
-    )
-
-
-def test_process_uploaded_invoice_returns_loaded(monkeypatch, tmp_path):
-    invoice_path = tmp_path / "invoice.png"
-    invoice_path.write_bytes(b"fake-image-bytes")
-
-    _stub_pipeline(monkeypatch, SAMPLE_OCR_TEXT)
-
-    result = process_uploaded_invoice(invoice_path, "invoice.png")
-
-    assert result["status"] == "loaded"
-    assert result["layout"] == "ocr"
-    assert result["errors"] == []
-    assert result["invoice_data"]["invoice_number"] == "98858130"
-
-
-def test_process_uploaded_invoice_returns_duplicate(monkeypatch, tmp_path):
-    invoice_path = tmp_path / "invoice.png"
-    invoice_path.write_bytes(b"fake-image-bytes")
-
-    _stub_pipeline(monkeypatch, SAMPLE_OCR_TEXT, loaded=False)
-
-    result = process_uploaded_invoice(invoice_path, "invoice.png")
-
-    assert result["status"] == "duplicate"
-
-
-def test_process_uploaded_invoice_reports_validation_errors(
-    monkeypatch,
-    tmp_path,
-):
-    invoice_path = tmp_path / "invoice.png"
-    invoice_path.write_bytes(b"fake-image-bytes")
-
-    incomplete_invoice = dict(PARSED_OCR_INVOICE, seller=None)
-
-    monkeypatch.setattr(
-        "src.service.extract_text_from_file",
-        lambda file_path: SAMPLE_OCR_TEXT,
-    )
-    monkeypatch.setattr(
-        "src.service.parse_ocr_invoice",
-        lambda text: incomplete_invoice,
-    )
-
-    def fail_if_called(**kwargs):
-        raise AssertionError("load_invoice must not run on invalid data")
-
-    monkeypatch.setattr("src.service.load_invoice", fail_if_called)
-
-    result = process_uploaded_invoice(invoice_path, "invoice.png")
-
-    assert result["status"] == "validation_failed"
-    assert "Missing required field: seller" in result["errors"]
-    assert result["raw_text"] == SAMPLE_OCR_TEXT
-
-
-def test_process_uploaded_invoice_passes_layout_to_loader(
-    monkeypatch,
-    tmp_path,
-):
-    invoice_path = tmp_path / "invoice1.pdf"
-    invoice_path.write_bytes(b"fake-pdf-bytes")
-
-    recorded: dict = {}
-
-    monkeypatch.setattr(
-        "src.service.extract_text_from_file",
-        lambda file_path: SAMPLE_SUPERSTORE_TEXT,
-    )
-
-    def record(**kwargs):
-        recorded.update(kwargs)
-        return True
-
-    monkeypatch.setattr("src.service.load_invoice", record)
-
-    result = process_uploaded_invoice(invoice_path, "invoice1.pdf")
-
-    assert result["status"] == "loaded"
-    assert recorded["layout"] == "superstore"
-    assert recorded["source_file"] == "invoice1.pdf"

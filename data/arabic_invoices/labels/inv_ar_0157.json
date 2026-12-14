@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0157",
+  "layout": "ocr",
+  "invoice_number": "41142999",
+  "invoice_date": "2024-03-26",
+  "issue_time": "09:02:31",
+  "seller": "مكتب الإتقان للطباعة والنشر المحدودة",
+  "client": "مصنع التميز للأجهزة الكهربائية",
+  "seller_address": {
+    "building": "1164",
+    "street": "شارع التحلية",
+    "district": "حي الحمراء",
+    "city": "جدة",
+    "postal_code": "28570",
+    "additional": "1750"
+  },
+  "client_address": {
+    "building": "5094",
+    "street": "طريق الملك فهد",
+    "district": "حي العليا",
+    "city": "الرياض",
+    "postal_code": "12856",
+    "additional": "3076"
+  },
+  "seller_tax_id": "338960870662663",
+  "client_tax_id": "382171955356033",
+  "iban": "SA0355240559342967111483",
+  "currency": "SAR",
+  "net_total": 143.02,
+  "vat_total": 21.45,
+  "gross_total": 164.47,
+  "items": [
+    {
+      "no": 1,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 143.02,
+      "net_amount": 143.02,
+      "vat_rate": 15,
+      "vat_amount": 21.45,
+      "gross_amount": 164.47
+    }
+  ],
+  "qr_payload": "AUTZhdmD2KrYqCDYp9mE2KXYqtmC2KfZhiDZhNmE2LfYqNin2LnYqSDZiNin2YTZhti02LEg2KfZhNmF2K3Yr9mI2K/YqQIPMzM4OTYwODcwNjYyNjYzAxQyMDI0LTAzLTI2VDA5OjAyOjMxWgQGMTY0LjQ3BQUyMS40NQ==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.16,
+    "blur_radius": 0.78,
+    "noise_sigma": 7.8,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0157.pdf",
+    "image": "images/inv_ar_0157.jpg"
+  }
+}

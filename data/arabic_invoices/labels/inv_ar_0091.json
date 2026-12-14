@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0091",
+  "layout": "ocr",
+  "invoice_number": "79742280",
+  "invoice_date": "2026-08-20",
+  "issue_time": "19:34:43",
+  "seller": "مكتب الرواد للتسويق الرقمي وشركاه",
+  "client": "مجموعة الريادة للخدمات اللوجستية القابضة",
+  "seller_address": {
+    "building": "7745",
+    "street": "طريق المدينة",
+    "district": "حي اليرموك",
+    "city": "الخبر",
+    "postal_code": "32487",
+    "additional": "6346"
+  },
+  "client_address": {
+    "building": "9686",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الريان",
+    "city": "تبوك",
+    "postal_code": "26007",
+    "additional": "5982"
+  },
+  "seller_tax_id": "341124127238043",
+  "client_tax_id": "368275670431033",
+  "iban": "SA0380242437540254729284",
+  "currency": "SAR",
+  "net_total": 18367.2,
+  "vat_total": 2755.08,
+  "gross_total": 21122.28,
+  "items": [
+    {
+      "no": 1,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 6122.4,
+      "net_amount": 18367.2,
+      "vat_rate": 15,
+      "vat_amount": 2755.08,
+      "gross_amount": 21122.28
+    }
+  ],
+  "qr_payload": "AT7ZhdmD2KrYqCDYp9mE2LHZiNin2K8g2YTZhNiq2LPZiNmK2YIg2KfZhNix2YLZhdmKINmI2LTYsdmD2KfZhwIPMzQxMTI0MTI3MjM4MDQzAxQyMDI2LTA4LTIwVDE5OjM0OjQzWgQIMjExMjIuMjgFBzI3NTUuMDg=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.59,
+    "blur_radius": 0.41,
+    "noise_sigma": 3.3,
+    "jpeg_quality": 86
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0091.pdf",
+    "image": "images/inv_ar_0091.jpg"
+  }
+}

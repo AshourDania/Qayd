@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0158",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "17827",
+  "invoice_date": "2025-03-07",
+  "bill_to": "بندر لطيفة السهلي",
+  "ship_to": "جدة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-501172-60418",
+  "currency": "SAR",
+  "subtotal": 3970.19,
+  "discount_rate": 5,
+  "discount": 198.51,
+  "shipping": 209.39,
+  "total": 3981.07,
+  "balance_due": 3981.07,
+  "net_total": 3970.19,
+  "gross_total": 3981.07,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-8434",
+      "quantity": 4,
+      "rate": 82.85,
+      "amount": 331.4
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-1553",
+      "quantity": 2,
+      "rate": 27.02,
+      "amount": 54.04
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-7294",
+      "quantity": 5,
+      "rate": 716.95,
+      "amount": 3584.75
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.33,
+    "blur_radius": 0.45,
+    "noise_sigma": 2.1,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0158.pdf",
+    "image": "images/inv_ar_0158.jpg"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0153",
+  "layout": "ocr",
+  "invoice_number": "74621527",
+  "invoice_date": "2025-01-10",
+  "issue_time": "14:50:56",
+  "seller": "مصنع الواحة للتقنية وشركاه",
+  "client": "مصنع الجزيرة للاستشارات الهندسية المحدودة",
+  "seller_address": {
+    "building": "1997",
+    "street": "شارع الأمير سلطان",
+    "district": "حي العقربية",
+    "city": "الخبر",
+    "postal_code": "33989",
+    "additional": "4359"
+  },
+  "client_address": {
+    "building": "3361",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الصفراء",
+    "city": "بريدة",
+    "postal_code": "27230",
+    "additional": "3234"
+  },
+  "seller_tax_id": "398529894062603",
+  "client_tax_id": "378701041591493",
+  "iban": "SA3230244079311029181331",
+  "currency": "SAR",
+  "net_total": 4890.54,
+  "vat_total": 733.58,
+  "gross_total": 5624.12,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 10,
+      "unit": "كرتون",
+      "unit_price": 62.11,
+      "net_amount": 621.1,
+      "vat_rate": 15,
+      "vat_amount": 93.17,
+      "gross_amount": 714.27
+    },
+    {
+      "no": 2,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 4,
+      "unit": "حبة",
+      "unit_price": 31.27,
+      "net_amount": 125.08,
+      "vat_rate": 15,
+      "vat_amount": 18.76,
+      "gross_amount": 143.84
+    },
+    {
+      "no": 3,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 91.14,
+      "net_amount": 91.14,
+      "vat_rate": 15,
+      "vat_amount": 13.67,
+      "gross_amount": 104.81
+    },
+    {
+      "no": 4,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 2026.61,
+      "net_amount": 4053.22,
+      "vat_rate": 15,
+      "vat_amount": 607.98,
+      "gross_amount": 4661.2
+    }
+  ],
+  "qr_payload": "ATHZhdi12YbYuSDYp9mE2YjYp9it2Kkg2YTZhNiq2YLZhtmK2Kkg2YjYtNix2YPYp9mHAg8zOTg1Mjk4OTQwNjI2MDMDFDIwMjUtMDEtMTBUMTQ6NTA6NTZaBAc1NjI0LjEyBQY3MzMuNTg=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.91,
+    "blur_radius": 0.84,
+    "noise_sigma": 5.7,
+    "jpeg_quality": 70
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0153.pdf",
+    "image": "images/inv_ar_0153.jpg"
+  }
+}

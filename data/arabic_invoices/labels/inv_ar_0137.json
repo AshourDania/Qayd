@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0137",
+  "layout": "ocr",
+  "invoice_number": "82795691",
+  "invoice_date": "2026-03-20",
+  "issue_time": "10:28:14",
+  "seller": "متجر الأصالة للمواد الغذائية",
+  "client": "مصنع الريادة للتسويق الرقمي",
+  "seller_address": {
+    "building": "2392",
+    "street": "شارع التحلية",
+    "district": "حي الثقبة",
+    "city": "الخبر",
+    "postal_code": "26742",
+    "additional": "8279"
+  },
+  "client_address": {
+    "building": "6036",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "16063",
+    "additional": "4994"
+  },
+  "seller_tax_id": "316376182091663",
+  "client_tax_id": "301002314290013",
+  "iban": "SA3410848100184186203036",
+  "currency": "SAR",
+  "net_total": 8062.97,
+  "vat_total": 1209.45,
+  "gross_total": 9272.42,
+  "items": [
+    {
+      "no": 1,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 6356.73,
+      "net_amount": 6356.73,
+      "vat_rate": 15,
+      "vat_amount": 953.51,
+      "gross_amount": 7310.24
+    },
+    {
+      "no": 2,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 711.87,
+      "net_amount": 711.87,
+      "vat_rate": 15,
+      "vat_amount": 106.78,
+      "gross_amount": 818.65
+    },
+    {
+      "no": 3,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 763.12,
+      "net_amount": 763.12,
+      "vat_rate": 15,
+      "vat_amount": 114.47,
+      "gross_amount": 877.59
+    },
+    {
+      "no": 4,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 231.25,
+      "net_amount": 231.25,
+      "vat_rate": 15,
+      "vat_amount": 34.69,
+      "gross_amount": 265.94
+    }
+  ],
+  "qr_payload": "ATXZhdiq2KzYsSDYp9mE2KPYtdin2YTYqSDZhNmE2YXZiNin2K8g2KfZhNi62LDYp9im2YrYqQIPMzE2Mzc2MTgyMDkxNjYzAxQyMDI2LTAzLTIwVDEwOjI4OjE0WgQHOTI3Mi40MgUHMTIwOS40NQ==",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.91,
+    "blur_radius": 0.28,
+    "noise_sigma": 4.8,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0137.pdf",
+    "image": "images/inv_ar_0137.jpg"
+  }
+}

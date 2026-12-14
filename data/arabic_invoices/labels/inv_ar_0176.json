@@ -1,0 +1,53 @@
+{
+  "id": "inv_ar_0176",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "75564",
+  "invoice_date": "2025-02-13",
+  "bill_to": "تركي سارة الشمري",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-584664-19154",
+  "currency": "SAR",
+  "subtotal": 1936.89,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 202.24,
+  "total": 2139.13,
+  "balance_due": 2139.13,
+  "net_total": 1936.89,
+  "gross_total": 2139.13,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-8555",
+      "quantity": 1,
+      "rate": 648.41,
+      "amount": 648.41
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-8268",
+      "quantity": 8,
+      "rate": 161.06,
+      "amount": 1288.48
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 94
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0176.pdf",
+    "image": "images/inv_ar_0176.jpg"
+  }
+}

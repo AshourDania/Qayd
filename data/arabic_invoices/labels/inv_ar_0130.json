@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0130",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "88924",
+  "invoice_date": "2025-03-05",
+  "bill_to": "يوسف ريم السبيعي",
+  "ship_to": "مكة المكرمة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-864521-91567",
+  "currency": "SAR",
+  "subtotal": 65.73,
+  "discount_rate": 20,
+  "discount": 13.15,
+  "shipping": 210.67,
+  "total": 263.25,
+  "balance_due": 263.25,
+  "net_total": 65.73,
+  "gross_total": 263.25,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-5910",
+      "quantity": 1,
+      "rate": 65.73,
+      "amount": 65.73
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.26,
+    "blur_radius": 0.28,
+    "noise_sigma": 3.7,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0130.pdf",
+    "image": "images/inv_ar_0130.jpg"
+  }
+}

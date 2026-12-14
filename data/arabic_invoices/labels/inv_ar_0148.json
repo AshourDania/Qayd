@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0148",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "59008",
+  "invoice_date": "2026-10-08",
+  "bill_to": "سلطان أحمد المطيري",
+  "ship_to": "جدة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-965553-11362",
+  "currency": "SAR",
+  "subtotal": 8192.25,
+  "discount_rate": 10,
+  "discount": 819.23,
+  "shipping": 214.44,
+  "total": 7587.46,
+  "balance_due": 7587.46,
+  "net_total": 8192.25,
+  "gross_total": 7587.46,
+  "items": [
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-8447",
+      "quantity": 5,
+      "rate": 1638.45,
+      "amount": 8192.25
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.38,
+    "blur_radius": 0.22,
+    "noise_sigma": 2.9,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0148.pdf",
+    "image": "images/inv_ar_0148.jpg"
+  }
+}

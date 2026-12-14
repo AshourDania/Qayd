@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0049",
+  "layout": "ocr",
+  "invoice_number": "59439358",
+  "invoice_date": "2025-07-04",
+  "issue_time": "13:01:21",
+  "seller": "مجموعة الرواد للأجهزة الكهربائية القابضة",
+  "client": "متجر الواحة للخدمات اللوجستية",
+  "seller_address": {
+    "building": "9275",
+    "street": "شارع العروبة",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "15059",
+    "additional": "1500"
+  },
+  "client_address": {
+    "building": "7102",
+    "street": "شارع الخليج",
+    "district": "حي السيح",
+    "city": "المدينة المنورة",
+    "postal_code": "16819",
+    "additional": "8775"
+  },
+  "seller_tax_id": "367850821486283",
+  "client_tax_id": "390233030705343",
+  "iban": "SA2580855241406029333346",
+  "currency": "SAR",
+  "net_total": 430.81,
+  "vat_total": 64.62,
+  "gross_total": 495.43,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 4,
+      "unit": "علبة",
+      "unit_price": 90.37,
+      "net_amount": 361.48,
+      "vat_rate": 15,
+      "vat_amount": 54.22,
+      "gross_amount": 415.7
+    },
+    {
+      "no": 2,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 23.07,
+      "net_amount": 23.07,
+      "vat_rate": 15,
+      "vat_amount": 3.46,
+      "gross_amount": 26.53
+    },
+    {
+      "no": 3,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 2,
+      "unit": "كيس",
+      "unit_price": 23.13,
+      "net_amount": 46.26,
+      "vat_rate": 15,
+      "vat_amount": 6.94,
+      "gross_amount": 53.2
+    }
+  ],
+  "qr_payload": "AUzZhdis2YXZiNi52Kkg2KfZhNix2YjYp9ivINmE2YTYo9is2YfYstipINin2YTZg9mH2LHYqNin2KbZitipINin2YTZgtin2KjYttipAg8zNjc4NTA4MjE0ODYyODMDFDIwMjUtMDctMDRUMTM6MDE6MjFaBAY0OTUuNDMFBTY0LjYy",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.06,
+    "blur_radius": 0.78,
+    "noise_sigma": 6.8,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0049.pdf",
+    "image": "images/inv_ar_0049.jpg"
+  }
+}

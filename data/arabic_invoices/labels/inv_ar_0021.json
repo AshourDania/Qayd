@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0021",
+  "layout": "ocr",
+  "invoice_number": "93851247",
+  "invoice_date": "2026-03-13",
+  "issue_time": "10:38:45",
+  "seller": "شركة الرواد للاستشارات الهندسية القابضة",
+  "client": "متجر الجزيرة للتقنية وشركاه",
+  "seller_address": {
+    "building": "8170",
+    "street": "طريق الملك فهد",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "22937",
+    "additional": "4891"
+  },
+  "client_address": {
+    "building": "5668",
+    "street": "شارع الثلاثين",
+    "district": "حي الريان",
+    "city": "تبوك",
+    "postal_code": "18667",
+    "additional": "9749"
+  },
+  "seller_tax_id": "305423573322143",
+  "client_tax_id": "318880592962223",
+  "iban": "SA0930473597746886239240",
+  "currency": "SAR",
+  "net_total": 2307.51,
+  "vat_total": 346.13,
+  "gross_total": 2653.64,
+  "items": [
+    {
+      "no": 1,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 769.17,
+      "net_amount": 2307.51,
+      "vat_rate": 15,
+      "vat_amount": 346.13,
+      "gross_amount": 2653.64
+    }
+  ],
+  "qr_payload": "AUrYtNix2YPYqSDYp9mE2LHZiNin2K8g2YTZhNin2LPYqti02KfYsdin2Kog2KfZhNmH2YbYr9iz2YrYqSDYp9mE2YLYp9io2LbYqQIPMzA1NDIzNTczMzIyMTQzAxQyMDI2LTAzLTEzVDEwOjM4OjQ1WgQHMjY1My42NAUGMzQ2LjEz",
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.31,
+    "blur_radius": 0.88,
+    "noise_sigma": 5.1,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0021.pdf",
+    "image": "images/inv_ar_0021.jpg"
+  }
+}

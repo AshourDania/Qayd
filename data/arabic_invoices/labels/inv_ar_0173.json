@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0173",
+  "layout": "ocr",
+  "invoice_number": "14914026",
+  "invoice_date": "2026-10-25",
+  "issue_time": "13:49:30",
+  "seller": "متجر الجزيرة للاستشارات الهندسية المحدودة",
+  "client": "شركة البيان للأثاث المكتبي وشركاه",
+  "seller_address": {
+    "building": "7491",
+    "street": "شارع التحلية",
+    "district": "حي الريان",
+    "city": "بريدة",
+    "postal_code": "13754",
+    "additional": "9765"
+  },
+  "client_address": {
+    "building": "3065",
+    "street": "شارع الثلاثين",
+    "district": "حي الشاطئ",
+    "city": "جدة",
+    "postal_code": "31739",
+    "additional": "9084"
+  },
+  "seller_tax_id": "317750954654083",
+  "client_tax_id": "342456075409153",
+  "iban": "SA6850457938970155029168",
+  "currency": "SAR",
+  "net_total": 13864.81,
+  "vat_total": 2079.72,
+  "gross_total": 15944.53,
+  "items": [
+    {
+      "no": 1,
+      "description": "حبر طابعة أصلي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 461.35,
+      "net_amount": 1384.05,
+      "vat_rate": 15,
+      "vat_amount": 207.61,
+      "gross_amount": 1591.66
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 3531.17,
+      "net_amount": 7062.34,
+      "vat_rate": 15,
+      "vat_amount": 1059.35,
+      "gross_amount": 8121.69
+    },
+    {
+      "no": 3,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 663.14,
+      "net_amount": 1989.42,
+      "vat_rate": 15,
+      "vat_amount": 298.41,
+      "gross_amount": 2287.83
+    },
+    {
+      "no": 4,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 1143.0,
+      "net_amount": 3429.0,
+      "vat_rate": 15,
+      "vat_amount": 514.35,
+      "gross_amount": 3943.35
+    }
+  ],
+  "qr_payload": "AU7Zhdiq2KzYsSDYp9mE2KzYstmK2LHYqSDZhNmE2KfYs9iq2LTYp9ix2KfYqiDYp9mE2YfZhtiv2LPZitipINin2YTZhdit2K/ZiNiv2KkCDzMxNzc1MDk1NDY1NDA4MwMUMjAyNi0xMC0yNVQxMzo0OTozMFoECDE1OTQ0LjUzBQcyMDc5Ljcy",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -0.53,
+    "blur_radius": 0.96,
+    "noise_sigma": 11.6,
+    "jpeg_quality": 51
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0173.pdf",
+    "image": "images/inv_ar_0173.jpg"
+  }
+}

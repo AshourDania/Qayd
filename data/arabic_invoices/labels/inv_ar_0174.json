@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0174",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "12453",
+  "invoice_date": "2025-01-15",
+  "bill_to": "دانة فيصل السبيعي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-584904-88522",
+  "currency": "SAR",
+  "subtotal": 90734.56,
+  "discount_rate": 5,
+  "discount": 4536.73,
+  "shipping": 16.19,
+  "total": 86214.02,
+  "balance_due": 86214.02,
+  "net_total": 90734.56,
+  "gross_total": 86214.02,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-5668",
+      "quantity": 7,
+      "rate": 12962.08,
+      "amount": 90734.56
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.48,
+    "blur_radius": 0.72,
+    "noise_sigma": 6.3,
+    "jpeg_quality": 69
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0174.pdf",
+    "image": "images/inv_ar_0174.jpg"
+  }
+}

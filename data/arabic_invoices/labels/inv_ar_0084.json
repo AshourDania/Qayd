@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0084",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "66981",
+  "invoice_date": "2024-08-25",
+  "bill_to": "محمد مشعل العمري",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2024-811451-51377",
+  "currency": "SAR",
+  "subtotal": 23454.28,
+  "discount_rate": 10,
+  "discount": 2345.43,
+  "shipping": 76.72,
+  "total": 21185.57,
+  "balance_due": 21185.57,
+  "net_total": 23454.28,
+  "gross_total": 21185.57,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-9724",
+      "quantity": 8,
+      "rate": 2405.47,
+      "amount": 19243.76
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-7390",
+      "quantity": 4,
+      "rate": 1052.63,
+      "amount": 4210.52
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -3.21,
+    "blur_radius": 1.23,
+    "noise_sigma": 12.7,
+    "jpeg_quality": 55
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0084.pdf",
+    "image": "images/inv_ar_0084.jpg"
+  }
+}

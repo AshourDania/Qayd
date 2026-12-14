@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: silver_invoices
+    description: >
+      One row per real invoice, cleaned and de-duplicated. Built from
+      bronze.invoices rows whose status is 'parsed'.
+    columns:
+      - name: invoice_key
+        description: layout + invoice number, unique per invoice
+        data_tests: [unique, not_null]
+      - name: invoice_date
+        description: Real DATE parsed from the text formats seen in bronze
+        data_tests: [not_null]
+      - name: layout
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["ocr", "superstore"]
+      - name: language
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["ar", "en"]
+      - name: currency
+        description: SAR for the Arabic dataset, USD for the English one
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["SAR", "USD"]
+      - name: source_type
+        description: pdf when the PDF text layer was read, image when OCR was used
+      - name: gross_amount
+        description: Total including VAT and shipping
+        data_tests: [not_null]

@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0074",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "45557",
+  "invoice_date": "2026-09-16",
+  "bill_to": "عبدالرحمن شهد الشهراني",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-169832-60940",
+  "currency": "SAR",
+  "subtotal": 96.77,
+  "discount_rate": 5,
+  "discount": 4.84,
+  "shipping": 62.16,
+  "total": 154.09,
+  "balance_due": 154.09,
+  "net_total": 96.77,
+  "gross_total": 154.09,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-9631",
+      "quantity": 1,
+      "rate": 53.89,
+      "amount": 53.89
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-1984",
+      "quantity": 1,
+      "rate": 42.88,
+      "amount": 42.88
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 2.02,
+    "blur_radius": 0.69,
+    "noise_sigma": 8.9,
+    "jpeg_quality": 66
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0074.pdf",
+    "image": "images/inv_ar_0074.jpg"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "inv_ar_0189",
+  "layout": "ocr",
+  "invoice_number": "58924311",
+  "invoice_date": "2026-04-08",
+  "issue_time": "21:16:09",
+  "seller": "متجر الجزيرة للاستشارات الهندسية المحدودة",
+  "client": "مصنع الصفوة للأثاث المكتبي",
+  "seller_address": {
+    "building": "6245",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الدفاع",
+    "city": "المدينة المنورة",
+    "postal_code": "13524",
+    "additional": "3203"
+  },
+  "client_address": {
+    "building": "5045",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الثقبة",
+    "city": "الخبر",
+    "postal_code": "14166",
+    "additional": "9314"
+  },
+  "seller_tax_id": "332043097768893",
+  "client_tax_id": "336289696454653",
+  "iban": "SA4455851935837490797796",
+  "currency": "SAR",
+  "net_total": 18659.7,
+  "vat_total": 2798.95,
+  "gross_total": 21458.65,
+  "items": [
+    {
+      "no": 1,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 3,
+      "unit": "طن",
+      "unit_price": 3260.91,
+      "net_amount": 9782.73,
+      "vat_rate": 15,
+      "vat_amount": 1467.41,
+      "gross_amount": 11250.14
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 692.35,
+      "net_amount": 692.35,
+      "vat_rate": 15,
+      "vat_amount": 103.85,
+      "gross_amount": 796.2
+    },
+    {
+      "no": 3,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 2,
+      "unit": "رحلة",
+      "unit_price": 169.77,
+      "net_amount": 339.54,
+      "vat_rate": 15,
+      "vat_amount": 50.93,
+      "gross_amount": 390.47
+    },
+    {
+      "no": 4,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 5883.02,
+      "net_amount": 5883.02,
+      "vat_rate": 15,
+      "vat_amount": 882.45,
+      "gross_amount": 6765.47
+    },
+    {
+      "no": 5,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 24.62,
+      "net_amount": 49.24,
+      "vat_rate": 15,
+      "vat_amount": 7.39,
+      "gross_amount": 56.63
+    },
+    {
+      "no": 6,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1912.82,
+      "net_amount": 1912.82,
+      "vat_rate": 15,
+      "vat_amount": 286.92,
+      "gross_amount": 2199.74
+    }
+  ],
+  "qr_payload": "AU7Zhdiq2KzYsSDYp9mE2KzYstmK2LHYqSDZhNmE2KfYs9iq2LTYp9ix2KfYqiDYp9mE2YfZhtiv2LPZitipINin2YTZhdit2K/ZiNiv2KkCDzMzMjA0MzA5Nzc2ODg5MwMUMjAyNi0wNC0wOFQyMToxNjowOVoECDIxNDU4LjY1BQcyNzk4Ljk1",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 93
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0189.pdf",
+    "image": "images/inv_ar_0189.jpg"
+  }
+}

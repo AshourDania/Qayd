@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0163",
+  "layout": "ocr",
+  "invoice_number": "76669489",
+  "invoice_date": "2026-05-23",
+  "issue_time": "19:28:33",
+  "seller": "مؤسسة المستقبل للأجهزة الكهربائية",
+  "client": "متجر الواحة للتسويق الرقمي القابضة",
+  "seller_address": {
+    "building": "3159",
+    "street": "شارع التحلية",
+    "district": "حي الفيصلية",
+    "city": "الدمام",
+    "postal_code": "27918",
+    "additional": "4509"
+  },
+  "client_address": {
+    "building": "8115",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الياسمين",
+    "city": "الرياض",
+    "postal_code": "29275",
+    "additional": "4416"
+  },
+  "seller_tax_id": "354781506185383",
+  "client_tax_id": "300329633472723",
+  "iban": "SA8420064969357824347769",
+  "currency": "SAR",
+  "net_total": 7047.76,
+  "vat_total": 1057.16,
+  "gross_total": 8104.92,
+  "items": [
+    {
+      "no": 1,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 23.68,
+      "net_amount": 23.68,
+      "vat_rate": 15,
+      "vat_amount": 3.55,
+      "gross_amount": 27.23
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 5553.83,
+      "net_amount": 5553.83,
+      "vat_rate": 15,
+      "vat_amount": 833.07,
+      "gross_amount": 6386.9
+    },
+    {
+      "no": 3,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 940.99,
+      "net_amount": 940.99,
+      "vat_rate": 15,
+      "vat_amount": 141.15,
+      "gross_amount": 1082.14
+    },
+    {
+      "no": 4,
+      "description": "حبر طابعة أصلي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 176.42,
+      "net_amount": 529.26,
+      "vat_rate": 15,
+      "vat_amount": 79.39,
+      "gross_amount": 608.65
+    }
+  ],
+  "qr_payload": "AT/Zhdik2LPYs9ipINin2YTZhdiz2KrZgtio2YQg2YTZhNij2KzZh9iy2Kkg2KfZhNmD2YfYsdio2KfYptmK2KkCDzM1NDc4MTUwNjE4NTM4MwMUMjAyNi0wNS0yM1QxOToyODozM1oEBzgxMDQuOTIFBzEwNTcuMTY=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.07,
+    "blur_radius": 0.3,
+    "noise_sigma": 4.3,
+    "jpeg_quality": 90
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0163.pdf",
+    "image": "images/inv_ar_0163.jpg"
+  }
+}

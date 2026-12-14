@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0147",
+  "layout": "ocr",
+  "invoice_number": "86164433",
+  "invoice_date": "2024-08-08",
+  "issue_time": "17:24:27",
+  "seller": "مؤسسة الوفاء للمواد الغذائية المحدودة",
+  "client": "متجر الريادة للتسويق الرقمي",
+  "seller_address": {
+    "building": "4811",
+    "street": "شارع الأمير ماجد",
+    "district": "حي العقربية",
+    "city": "الخبر",
+    "postal_code": "23635",
+    "additional": "5646"
+  },
+  "client_address": {
+    "building": "4476",
+    "street": "شارع الأمير ماجد",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "14372",
+    "additional": "5555"
+  },
+  "seller_tax_id": "349856012562533",
+  "client_tax_id": "313552510505373",
+  "iban": "SA7380196655330770461172",
+  "currency": "SAR",
+  "net_total": 20084.86,
+  "vat_total": 3012.73,
+  "gross_total": 23097.59,
+  "items": [
+    {
+      "no": 1,
+      "description": "تصميم هوية بصرية",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 10042.43,
+      "net_amount": 20084.86,
+      "vat_rate": 15,
+      "vat_amount": 3012.73,
+      "gross_amount": 23097.59
+    }
+  ],
+  "qr_payload": "AUbZhdik2LPYs9ipINin2YTZiNmB2KfYoSDZhNmE2YXZiNin2K8g2KfZhNi62LDYp9im2YrYqSDYp9mE2YXYrdiv2YjYr9ipAg8zNDk4NTYwMTI1NjI1MzMDFDIwMjQtMDgtMDhUMTc6MjQ6MjdaBAgyMzA5Ny41OQUHMzAxMi43Mw==",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.31,
+    "blur_radius": 0.71,
+    "noise_sigma": 6.9,
+    "jpeg_quality": 74
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0147.pdf",
+    "image": "images/inv_ar_0147.jpg"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0064",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "23954",
+  "invoice_date": "2024-07-03",
+  "bill_to": "فهد مشعل العنزي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-941945-77277",
+  "currency": "SAR",
+  "subtotal": 108745.5,
+  "discount_rate": 5,
+  "discount": 5437.28,
+  "shipping": 56.13,
+  "total": 103364.35,
+  "balance_due": 103364.35,
+  "net_total": 108745.5,
+  "gross_total": 103364.35,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-5530",
+      "quantity": 6,
+      "rate": 51.27,
+      "amount": 307.62
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-4187",
+      "quantity": 4,
+      "rate": 726.05,
+      "amount": 2904.2
+    },
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-1076",
+      "quantity": 8,
+      "rate": 13191.71,
+      "amount": 105533.68
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -0.31,
+    "blur_radius": 1.19,
+    "noise_sigma": 12.2,
+    "jpeg_quality": 57
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0064.pdf",
+    "image": "images/inv_ar_0064.jpg"
+  }
+}

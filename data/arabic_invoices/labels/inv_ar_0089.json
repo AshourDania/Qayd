@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0089",
+  "layout": "ocr",
+  "invoice_number": "43105363",
+  "invoice_date": "2026-03-04",
+  "issue_time": "13:08:29",
+  "seller": "متجر المدار للطباعة والنشر المحدودة",
+  "client": "مجموعة المدار للمواد الغذائية",
+  "seller_address": {
+    "building": "6362",
+    "street": "شارع العروبة",
+    "district": "حي العوالي",
+    "city": "المدينة المنورة",
+    "postal_code": "30391",
+    "additional": "3440"
+  },
+  "client_address": {
+    "building": "1083",
+    "street": "شارع العروبة",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "12312",
+    "additional": "8711"
+  },
+  "seller_tax_id": "317762534929293",
+  "client_tax_id": "383168739774063",
+  "iban": "SA2360068671773180632543",
+  "currency": "SAR",
+  "net_total": 360.45,
+  "vat_total": 54.07,
+  "gross_total": 414.52,
+  "items": [
+    {
+      "no": 1,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 360.45,
+      "net_amount": 360.45,
+      "vat_rate": 15,
+      "vat_amount": 54.07,
+      "gross_amount": 414.52
+    }
+  ],
+  "qr_payload": "AULZhdiq2KzYsSDYp9mE2YXYr9in2LEg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixINin2YTZhdit2K/ZiNiv2KkCDzMxNzc2MjUzNDkyOTI5MwMUMjAyNi0wMy0wNFQxMzowODoyOVoEBjQxNC41MgUFNTQuMDc=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.47,
+    "blur_radius": 0.82,
+    "noise_sigma": 8.4,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0089.pdf",
+    "image": "images/inv_ar_0089.jpg"
+  }
+}

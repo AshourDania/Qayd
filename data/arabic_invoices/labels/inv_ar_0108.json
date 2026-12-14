@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0108",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "99417",
+  "invoice_date": "2026-04-29",
+  "bill_to": "هيفاء أحمد العمري",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-907562-11303",
+  "currency": "SAR",
+  "subtotal": 4497.71,
+  "discount_rate": 10,
+  "discount": 449.77,
+  "shipping": 238.68,
+  "total": 4286.62,
+  "balance_due": 4286.62,
+  "net_total": 4497.71,
+  "gross_total": 4286.62,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-3260",
+      "quantity": 7,
+      "rate": 99.79,
+      "amount": 698.53
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-7706",
+      "quantity": 7,
+      "rate": 542.74,
+      "amount": 3799.18
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.37,
+    "blur_radius": 0.89,
+    "noise_sigma": 8.9,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0108.pdf",
+    "image": "images/inv_ar_0108.jpg"
+  }
+}

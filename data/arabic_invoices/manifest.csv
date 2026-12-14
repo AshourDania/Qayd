@@ -1,0 +1,201 @@
+﻿id,layout,invoice_number,invoice_date,digits,font,scan_profile,total
+inv_ar_0001,ocr,94374605,2024-07-28,arabic,Noto Naskh Arabic,light,12939.67
+inv_ar_0002,superstore,88104,2026-10-07,arabic,Noto Kufi Arabic,medium,764.22
+inv_ar_0003,ocr,39557077,2026-01-13,mixed,Noto Naskh Arabic,heavy,5458.88
+inv_ar_0004,superstore,17665,2026-04-01,mixed,Noto Sans Arabic,medium,10616.59
+inv_ar_0005,ocr,75569635,2025-09-06,arabic,Amiri,heavy,16355.19
+inv_ar_0006,superstore,53404,2026-02-22,mixed,Noto Sans Arabic,clean,32363.97
+inv_ar_0007,ocr,22534217,2024-03-31,western,Noto Naskh Arabic,medium,45904.55
+inv_ar_0008,superstore,61049,2025-07-10,arabic,Amiri,medium,2066.53
+inv_ar_0009,ocr,63238057,2026-08-03,arabic,Noto Naskh Arabic,medium,11414.79
+inv_ar_0010,superstore,53357,2024-06-24,western,Amiri,light,23389.87
+inv_ar_0011,ocr,42194159,2026-10-02,western,Noto Naskh Arabic,medium,9632.72
+inv_ar_0012,superstore,52372,2025-07-23,arabic,Noto Sans Arabic,medium,11082.35
+inv_ar_0013,ocr,61818612,2024-11-11,western,Noto Naskh Arabic,light,25759.18
+inv_ar_0014,superstore,98815,2026-02-22,arabic,Noto Sans Arabic,medium,40025.39
+inv_ar_0015,ocr,62958901,2025-01-24,mixed,Amiri,light,1608.32
+inv_ar_0016,superstore,53064,2026-01-04,mixed,Noto Naskh Arabic,light,11372.75
+inv_ar_0017,ocr,73655158,2026-09-07,western,Amiri,light,13160.21
+inv_ar_0018,superstore,16522,2024-03-03,mixed,Noto Kufi Arabic,light,8321.54
+inv_ar_0019,ocr,96629889,2025-04-16,western,Noto Kufi Arabic,clean,19525.54
+inv_ar_0020,superstore,69050,2026-02-26,mixed,Noto Naskh Arabic,light,9000.45
+inv_ar_0021,ocr,93851247,2026-03-13,western,Noto Sans Arabic,medium,2653.64
+inv_ar_0022,superstore,28191,2024-02-27,arabic,Noto Sans Arabic,light,629.74
+inv_ar_0023,ocr,14915156,2026-05-03,western,Noto Kufi Arabic,light,11229.5
+inv_ar_0024,superstore,77861,2026-01-20,western,Noto Kufi Arabic,light,119757.5
+inv_ar_0025,ocr,56442431,2025-02-15,arabic,Noto Sans Arabic,medium,17010.24
+inv_ar_0026,superstore,77466,2026-08-13,western,Amiri,heavy,4221.62
+inv_ar_0027,ocr,65907088,2025-07-26,arabic,Noto Naskh Arabic,medium,4914.38
+inv_ar_0028,superstore,55237,2025-09-01,western,Noto Sans Arabic,light,8160.42
+inv_ar_0029,ocr,25119192,2024-11-19,arabic,Noto Sans Arabic,medium,917.65
+inv_ar_0030,superstore,67912,2026-02-04,arabic,Noto Sans Arabic,light,38105.14
+inv_ar_0031,ocr,14506531,2026-05-10,western,Noto Kufi Arabic,heavy,18858.8
+inv_ar_0032,superstore,49739,2025-06-06,arabic,Noto Kufi Arabic,heavy,3899.86
+inv_ar_0033,ocr,65208920,2026-05-05,arabic,Noto Naskh Arabic,medium,2474.3
+inv_ar_0034,superstore,20084,2025-07-28,western,Noto Kufi Arabic,medium,191.94
+inv_ar_0035,ocr,18491573,2026-02-17,arabic,Amiri,light,5416.0
+inv_ar_0036,superstore,65460,2026-06-16,mixed,Noto Naskh Arabic,medium,4934.22
+inv_ar_0037,ocr,33414716,2025-03-28,mixed,Noto Kufi Arabic,light,11510.72
+inv_ar_0038,superstore,69113,2026-03-06,western,Noto Naskh Arabic,heavy,34801.78
+inv_ar_0039,ocr,43511112,2024-03-26,arabic,Amiri,heavy,15245.11
+inv_ar_0040,superstore,78084,2024-07-10,mixed,Amiri,heavy,15744.4
+inv_ar_0041,ocr,83330690,2024-09-09,mixed,Noto Kufi Arabic,light,38096.33
+inv_ar_0042,superstore,31873,2025-06-14,western,Noto Naskh Arabic,medium,5412.38
+inv_ar_0043,ocr,21395409,2025-01-02,mixed,Amiri,light,9481.91
+inv_ar_0044,superstore,58790,2026-04-08,western,Amiri,heavy,3203.48
+inv_ar_0045,ocr,51480401,2024-06-28,arabic,Noto Kufi Arabic,light,23350.82
+inv_ar_0046,superstore,97821,2024-03-07,western,Noto Naskh Arabic,medium,24213.45
+inv_ar_0047,ocr,75645462,2024-08-02,mixed,Noto Naskh Arabic,light,12141.61
+inv_ar_0048,superstore,78116,2026-06-10,mixed,Noto Sans Arabic,light,71710.89
+inv_ar_0049,ocr,59439358,2025-07-04,western,Amiri,medium,495.43
+inv_ar_0050,superstore,88647,2026-02-05,western,Noto Kufi Arabic,medium,4109.63
+inv_ar_0051,ocr,46712288,2025-01-09,western,Noto Sans Arabic,light,4210.28
+inv_ar_0052,superstore,68237,2024-12-12,western,Noto Sans Arabic,light,4047.6
+inv_ar_0053,ocr,25174194,2025-03-01,arabic,Amiri,medium,22359.0
+inv_ar_0054,superstore,95638,2026-02-14,western,Amiri,medium,11283.0
+inv_ar_0055,ocr,87652255,2025-08-20,western,Noto Sans Arabic,medium,220.25
+inv_ar_0056,superstore,23432,2025-02-13,arabic,Noto Naskh Arabic,clean,3174.24
+inv_ar_0057,ocr,39522801,2026-06-26,western,Noto Naskh Arabic,light,8427.1
+inv_ar_0058,superstore,43901,2026-06-10,western,Noto Sans Arabic,clean,3679.2
+inv_ar_0059,ocr,36082023,2024-05-28,arabic,Noto Naskh Arabic,medium,6287.92
+inv_ar_0060,superstore,85877,2025-02-06,western,Noto Naskh Arabic,medium,192.82
+inv_ar_0061,ocr,35086055,2024-03-23,western,Noto Sans Arabic,light,3248.93
+inv_ar_0062,superstore,99701,2026-07-17,arabic,Amiri,heavy,785.23
+inv_ar_0063,ocr,23459168,2025-04-21,western,Noto Naskh Arabic,medium,21373.94
+inv_ar_0064,superstore,23954,2024-07-03,western,Noto Sans Arabic,heavy,103364.35
+inv_ar_0065,ocr,87110685,2025-06-23,mixed,Noto Kufi Arabic,medium,1525.29
+inv_ar_0066,superstore,49326,2024-11-02,mixed,Noto Kufi Arabic,clean,640.83
+inv_ar_0067,ocr,58743159,2025-06-11,western,Amiri,medium,7920.06
+inv_ar_0068,superstore,55073,2025-12-12,arabic,Noto Kufi Arabic,heavy,7607.55
+inv_ar_0069,ocr,61214452,2024-10-06,western,Amiri,medium,1876.85
+inv_ar_0070,superstore,81137,2026-09-26,western,Noto Sans Arabic,light,33553.39
+inv_ar_0071,ocr,19447334,2024-11-11,arabic,Noto Kufi Arabic,heavy,615.76
+inv_ar_0072,superstore,86304,2025-09-10,arabic,Amiri,light,4233.31
+inv_ar_0073,ocr,36589676,2024-01-24,western,Noto Naskh Arabic,light,50601.98
+inv_ar_0074,superstore,45557,2026-09-16,arabic,Noto Sans Arabic,medium,154.09
+inv_ar_0075,ocr,25889673,2024-02-07,western,Amiri,medium,51885.97
+inv_ar_0076,superstore,83098,2026-07-26,western,Noto Kufi Arabic,heavy,46713.83
+inv_ar_0077,ocr,90544341,2024-12-01,mixed,Noto Naskh Arabic,heavy,61881.13
+inv_ar_0078,superstore,10207,2025-08-11,arabic,Noto Naskh Arabic,medium,94428.08
+inv_ar_0079,ocr,15019076,2024-03-13,western,Amiri,light,15131.91
+inv_ar_0080,superstore,23884,2025-08-03,arabic,Amiri,medium,2509.86
+inv_ar_0081,ocr,18866414,2025-06-12,western,Noto Kufi Arabic,medium,557.18
+inv_ar_0082,superstore,63219,2026-04-07,arabic,Amiri,medium,12852.93
+inv_ar_0083,ocr,14741407,2026-07-10,mixed,Noto Kufi Arabic,heavy,19313.4
+inv_ar_0084,superstore,66981,2024-08-25,western,Amiri,heavy,21185.57
+inv_ar_0085,ocr,61378412,2026-04-22,western,Noto Naskh Arabic,heavy,861.97
+inv_ar_0086,superstore,34833,2024-07-04,western,Amiri,light,34051.08
+inv_ar_0087,ocr,84277128,2024-02-09,arabic,Noto Naskh Arabic,medium,2591.91
+inv_ar_0088,superstore,15677,2026-08-29,western,Noto Naskh Arabic,medium,377.01
+inv_ar_0089,ocr,43105363,2026-03-04,mixed,Noto Sans Arabic,medium,414.52
+inv_ar_0090,superstore,70994,2025-07-06,mixed,Amiri,medium,3777.34
+inv_ar_0091,ocr,79742280,2026-08-20,western,Noto Kufi Arabic,light,21122.28
+inv_ar_0092,superstore,54392,2026-07-27,western,Noto Naskh Arabic,light,12293.21
+inv_ar_0093,ocr,61240239,2026-05-25,arabic,Noto Naskh Arabic,light,636.06
+inv_ar_0094,superstore,28837,2024-07-12,western,Noto Naskh Arabic,light,32103.17
+inv_ar_0095,ocr,87812909,2025-12-01,arabic,Amiri,light,22986.71
+inv_ar_0096,superstore,87405,2026-09-01,mixed,Noto Kufi Arabic,light,11006.53
+inv_ar_0097,ocr,75965276,2024-10-02,arabic,Noto Naskh Arabic,clean,6559.28
+inv_ar_0098,superstore,70412,2026-01-01,arabic,Amiri,medium,3185.46
+inv_ar_0099,ocr,18647316,2025-04-07,western,Noto Naskh Arabic,medium,21050.86
+inv_ar_0100,superstore,28993,2025-10-03,arabic,Noto Naskh Arabic,clean,1982.45
+inv_ar_0101,ocr,13670974,2025-06-02,arabic,Noto Naskh Arabic,clean,164.57
+inv_ar_0102,superstore,98291,2025-04-13,mixed,Noto Sans Arabic,light,3651.52
+inv_ar_0103,ocr,47973618,2025-03-10,western,Noto Sans Arabic,light,2731.85
+inv_ar_0104,superstore,52587,2024-09-06,arabic,Noto Naskh Arabic,medium,11705.51
+inv_ar_0105,ocr,25292162,2026-03-05,western,Noto Naskh Arabic,medium,17478.07
+inv_ar_0106,superstore,84636,2025-01-25,western,Noto Sans Arabic,heavy,8888.3
+inv_ar_0107,ocr,77575794,2025-12-11,mixed,Noto Kufi Arabic,light,10616.12
+inv_ar_0108,superstore,99417,2026-04-29,western,Noto Sans Arabic,medium,4286.62
+inv_ar_0109,ocr,70820382,2024-01-17,mixed,Amiri,clean,3517.02
+inv_ar_0110,superstore,24461,2026-06-20,arabic,Noto Kufi Arabic,light,4379.95
+inv_ar_0111,ocr,53007542,2024-09-28,arabic,Noto Kufi Arabic,medium,10527.82
+inv_ar_0112,superstore,20998,2025-07-05,arabic,Noto Kufi Arabic,medium,1463.44
+inv_ar_0113,ocr,35704262,2024-10-13,western,Noto Naskh Arabic,light,5400.97
+inv_ar_0114,superstore,61361,2026-10-11,mixed,Noto Kufi Arabic,heavy,207.71
+inv_ar_0115,ocr,19065665,2024-06-24,mixed,Noto Kufi Arabic,light,1588.09
+inv_ar_0116,superstore,37936,2024-08-02,arabic,Amiri,light,16660.46
+inv_ar_0117,ocr,88394188,2024-07-26,western,Noto Sans Arabic,light,6191.7
+inv_ar_0118,superstore,22898,2024-06-04,western,Noto Naskh Arabic,light,7390.48
+inv_ar_0119,ocr,35278389,2024-11-01,mixed,Noto Naskh Arabic,light,8368.12
+inv_ar_0120,superstore,66633,2026-07-01,arabic,Noto Kufi Arabic,clean,91424.94
+inv_ar_0121,ocr,81760022,2025-03-20,western,Amiri,clean,54231.72
+inv_ar_0122,superstore,91877,2024-12-09,mixed,Noto Naskh Arabic,light,4842.91
+inv_ar_0123,ocr,17257686,2024-09-29,mixed,Amiri,light,13588.26
+inv_ar_0124,superstore,35652,2024-11-08,mixed,Noto Kufi Arabic,medium,15959.19
+inv_ar_0125,ocr,75997979,2026-05-18,arabic,Amiri,medium,11114.12
+inv_ar_0126,superstore,28201,2025-06-28,arabic,Noto Naskh Arabic,light,110928.45
+inv_ar_0127,ocr,68648080,2026-02-27,western,Noto Kufi Arabic,medium,33245.35
+inv_ar_0128,superstore,55653,2026-02-10,mixed,Noto Kufi Arabic,medium,1661.63
+inv_ar_0129,ocr,50045650,2026-02-10,arabic,Noto Naskh Arabic,medium,7279.95
+inv_ar_0130,superstore,88924,2025-03-05,arabic,Amiri,light,263.25
+inv_ar_0131,ocr,74003316,2025-05-21,mixed,Amiri,light,780.0
+inv_ar_0132,superstore,27474,2025-12-07,western,Noto Sans Arabic,light,108803.6
+inv_ar_0133,ocr,74329883,2025-11-03,mixed,Noto Kufi Arabic,medium,35989.51
+inv_ar_0134,superstore,93009,2024-10-26,western,Noto Kufi Arabic,medium,12875.45
+inv_ar_0135,ocr,70194264,2024-09-23,western,Noto Naskh Arabic,light,1040.78
+inv_ar_0136,superstore,44608,2025-03-06,mixed,Amiri,medium,7153.97
+inv_ar_0137,ocr,82795691,2026-03-20,western,Amiri,light,9272.42
+inv_ar_0138,superstore,29369,2026-05-20,arabic,Noto Sans Arabic,light,21442.19
+inv_ar_0139,ocr,59022249,2025-03-25,arabic,Noto Sans Arabic,medium,386.61
+inv_ar_0140,superstore,34607,2026-05-18,arabic,Noto Kufi Arabic,medium,1748.45
+inv_ar_0141,ocr,69330327,2025-08-17,western,Noto Kufi Arabic,light,32021.36
+inv_ar_0142,superstore,14105,2025-07-24,mixed,Noto Kufi Arabic,clean,2745.5
+inv_ar_0143,ocr,29795314,2025-07-14,western,Amiri,light,219.56
+inv_ar_0144,superstore,81399,2024-07-22,western,Noto Kufi Arabic,heavy,400.38
+inv_ar_0145,ocr,20572666,2026-04-29,western,Noto Kufi Arabic,heavy,28776.92
+inv_ar_0146,superstore,20937,2024-01-11,western,Amiri,light,24829.04
+inv_ar_0147,ocr,86164433,2024-08-08,mixed,Noto Kufi Arabic,medium,23097.59
+inv_ar_0148,superstore,59008,2026-10-08,western,Amiri,light,7587.46
+inv_ar_0149,ocr,78978156,2026-08-01,arabic,Noto Kufi Arabic,heavy,4303.49
+inv_ar_0150,superstore,61368,2025-05-24,arabic,Noto Kufi Arabic,light,2675.63
+inv_ar_0151,ocr,76817911,2024-06-06,arabic,Amiri,heavy,8070.03
+inv_ar_0152,superstore,30321,2025-12-22,mixed,Noto Naskh Arabic,heavy,2185.49
+inv_ar_0153,ocr,74621527,2025-01-10,western,Noto Naskh Arabic,medium,5624.12
+inv_ar_0154,superstore,68258,2024-07-23,arabic,Noto Sans Arabic,light,37779.35
+inv_ar_0155,ocr,84687900,2025-01-04,western,Noto Kufi Arabic,heavy,2199.46
+inv_ar_0156,superstore,81557,2024-11-19,mixed,Amiri,light,3758.87
+inv_ar_0157,ocr,41142999,2024-03-26,arabic,Noto Naskh Arabic,medium,164.47
+inv_ar_0158,superstore,17827,2025-03-07,western,Noto Sans Arabic,light,3981.07
+inv_ar_0159,ocr,20676603,2025-08-11,mixed,Noto Naskh Arabic,medium,6572.42
+inv_ar_0160,superstore,86216,2025-08-18,arabic,Amiri,light,1301.23
+inv_ar_0161,ocr,45349744,2026-01-11,mixed,Amiri,medium,54285.19
+inv_ar_0162,superstore,66431,2024-07-17,western,Noto Sans Arabic,light,73407.25
+inv_ar_0163,ocr,76669489,2026-05-23,arabic,Noto Naskh Arabic,light,8104.92
+inv_ar_0164,superstore,65731,2025-03-16,mixed,Noto Kufi Arabic,light,2258.98
+inv_ar_0165,ocr,71593272,2025-02-10,mixed,Noto Naskh Arabic,light,16490.43
+inv_ar_0166,superstore,59241,2026-04-12,western,Amiri,light,7126.07
+inv_ar_0167,ocr,45290889,2026-01-30,arabic,Noto Sans Arabic,light,10172.68
+inv_ar_0168,superstore,83373,2025-12-14,arabic,Amiri,light,39140.54
+inv_ar_0169,ocr,46980400,2024-07-31,mixed,Noto Kufi Arabic,medium,2260.67
+inv_ar_0170,superstore,37190,2025-12-28,mixed,Amiri,medium,43103.7
+inv_ar_0171,ocr,63149397,2024-02-14,mixed,Amiri,medium,1672.51
+inv_ar_0172,superstore,60700,2024-06-07,western,Noto Naskh Arabic,light,2061.0
+inv_ar_0173,ocr,14914026,2026-10-25,western,Noto Naskh Arabic,heavy,15944.53
+inv_ar_0174,superstore,12453,2025-01-15,western,Noto Kufi Arabic,medium,86214.02
+inv_ar_0175,ocr,58744480,2026-03-09,arabic,Noto Kufi Arabic,light,23579.85
+inv_ar_0176,superstore,75564,2025-02-13,western,Noto Sans Arabic,clean,2139.13
+inv_ar_0177,ocr,70448464,2024-09-04,mixed,Noto Kufi Arabic,light,2496.76
+inv_ar_0178,superstore,78697,2025-04-05,arabic,Noto Kufi Arabic,clean,1096.8
+inv_ar_0179,ocr,46338537,2025-05-16,mixed,Noto Naskh Arabic,light,14112.97
+inv_ar_0180,superstore,61582,2026-05-03,arabic,Noto Sans Arabic,medium,26066.59
+inv_ar_0181,ocr,49113647,2026-08-20,western,Noto Sans Arabic,heavy,2546.1
+inv_ar_0182,superstore,65987,2025-07-21,arabic,Noto Sans Arabic,medium,4831.91
+inv_ar_0183,ocr,18765169,2025-04-22,arabic,Noto Sans Arabic,heavy,2554.51
+inv_ar_0184,superstore,72349,2024-12-13,arabic,Noto Sans Arabic,heavy,9134.44
+inv_ar_0185,ocr,44263695,2025-09-08,western,Noto Naskh Arabic,light,3389.64
+inv_ar_0186,superstore,87854,2024-11-07,western,Noto Sans Arabic,heavy,14573.24
+inv_ar_0187,ocr,75169251,2024-07-29,mixed,Noto Naskh Arabic,medium,8300.34
+inv_ar_0188,superstore,39828,2026-07-02,western,Amiri,light,10371.58
+inv_ar_0189,ocr,58924311,2026-04-08,arabic,Noto Naskh Arabic,clean,21458.65
+inv_ar_0190,superstore,27479,2024-05-10,arabic,Noto Naskh Arabic,medium,458.41
+inv_ar_0191,ocr,13711597,2025-01-06,arabic,Noto Sans Arabic,medium,4574.14
+inv_ar_0192,superstore,78376,2026-09-10,mixed,Noto Naskh Arabic,medium,1551.91
+inv_ar_0193,ocr,64922351,2024-02-27,mixed,Noto Sans Arabic,light,21089.42
+inv_ar_0194,superstore,94428,2024-03-25,western,Amiri,clean,37598.43
+inv_ar_0195,ocr,29382033,2025-08-12,arabic,Noto Naskh Arabic,light,7763.91
+inv_ar_0196,superstore,73790,2024-11-16,mixed,Noto Kufi Arabic,clean,34906.59
+inv_ar_0197,ocr,33788142,2024-11-04,western,Noto Naskh Arabic,light,47879.25
+inv_ar_0198,superstore,76688,2026-04-13,western,Amiri,light,21751.22
+inv_ar_0199,ocr,93194239,2024-07-06,arabic,Noto Sans Arabic,medium,28352.51
+inv_ar_0200,superstore,56316,2024-07-13,mixed,Noto Sans Arabic,light,31807.32

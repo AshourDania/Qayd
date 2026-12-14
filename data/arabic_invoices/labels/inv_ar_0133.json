@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0133",
+  "layout": "ocr",
+  "invoice_number": "74329883",
+  "invoice_date": "2025-11-03",
+  "issue_time": "12:22:06",
+  "seller": "شركة القمة للتجارة والتوزيع",
+  "client": "مصنع القمة للتجارة",
+  "seller_address": {
+    "building": "2946",
+    "street": "شارع العروبة",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "29026",
+    "additional": "9119"
+  },
+  "client_address": {
+    "building": "6322",
+    "street": "شارع العروبة",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "15306",
+    "additional": "2797"
+  },
+  "seller_tax_id": "356284177225603",
+  "client_tax_id": "353134026650233",
+  "iban": "SA2515022580305690674471",
+  "currency": "SAR",
+  "net_total": 31295.22,
+  "vat_total": 4694.29,
+  "gross_total": 35989.51,
+  "items": [
+    {
+      "no": 1,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 384.82,
+      "net_amount": 384.82,
+      "vat_rate": 15,
+      "vat_amount": 57.72,
+      "gross_amount": 442.54
+    },
+    {
+      "no": 2,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 387.39,
+      "net_amount": 1162.17,
+      "vat_rate": 15,
+      "vat_amount": 174.33,
+      "gross_amount": 1336.5
+    },
+    {
+      "no": 3,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 3636.55,
+      "net_amount": 7273.1,
+      "vat_rate": 15,
+      "vat_amount": 1090.97,
+      "gross_amount": 8364.07
+    },
+    {
+      "no": 4,
+      "description": "تصميم هوية بصرية",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 7491.71,
+      "net_amount": 22475.13,
+      "vat_rate": 15,
+      "vat_amount": 3371.27,
+      "gross_amount": 25846.4
+    }
+  ],
+  "qr_payload": "ATPYtNix2YPYqSDYp9mE2YLZhdipINmE2YTYqtis2KfYsdipINmI2KfZhNiq2YjYstmK2LkCDzM1NjI4NDE3NzIyNTYwMwMUMjAyNS0xMS0wM1QxMjoyMjowNloECDM1OTg5LjUxBQc0Njk0LjI5",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.03,
+    "blur_radius": 0.82,
+    "noise_sigma": 9.0,
+    "jpeg_quality": 72
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0133.pdf",
+    "image": "images/inv_ar_0133.jpg"
+  }
+}

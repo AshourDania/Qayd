@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0180",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "61582",
+  "invoice_date": "2026-05-03",
+  "bill_to": "دانة محمد البلوي",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-528645-56348",
+  "currency": "SAR",
+  "subtotal": 28865.79,
+  "discount_rate": 10,
+  "discount": 2886.58,
+  "shipping": 87.38,
+  "total": 26066.59,
+  "balance_due": 26066.59,
+  "net_total": 28865.79,
+  "gross_total": 26066.59,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-6017",
+      "quantity": 5,
+      "rate": 844.95,
+      "amount": 4224.75
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-6166",
+      "quantity": 6,
+      "rate": 4106.84,
+      "amount": 24641.04
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.59,
+    "blur_radius": 0.72,
+    "noise_sigma": 6.8,
+    "jpeg_quality": 68
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0180.pdf",
+    "image": "images/inv_ar_0180.jpg"
+  }
+}

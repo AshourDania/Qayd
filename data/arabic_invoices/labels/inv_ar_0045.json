@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0045",
+  "layout": "ocr",
+  "invoice_number": "51480401",
+  "invoice_date": "2024-06-28",
+  "issue_time": "12:24:08",
+  "seller": "مصنع المدار للطباعة والنشر وشركاه",
+  "client": "مؤسسة الدانة للتجارة القابضة",
+  "seller_address": {
+    "building": "9035",
+    "street": "طريق الملك فهد",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "12840",
+    "additional": "4811"
+  },
+  "client_address": {
+    "building": "4584",
+    "street": "طريق الملك فهد",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "26662",
+    "additional": "1011"
+  },
+  "seller_tax_id": "313348039652233",
+  "client_tax_id": "395590599293783",
+  "iban": "SA2445932525002921851569",
+  "currency": "SAR",
+  "net_total": 20305.07,
+  "vat_total": 3045.75,
+  "gross_total": 23350.82,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 3,
+      "unit": "كرتون",
+      "unit_price": 91.07,
+      "net_amount": 273.21,
+      "vat_rate": 15,
+      "vat_amount": 40.98,
+      "gross_amount": 314.19
+    },
+    {
+      "no": 2,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 211.73,
+      "net_amount": 211.73,
+      "vat_rate": 15,
+      "vat_amount": 31.76,
+      "gross_amount": 243.49
+    },
+    {
+      "no": 3,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 3012.81,
+      "net_amount": 3012.81,
+      "vat_rate": 15,
+      "vat_amount": 451.92,
+      "gross_amount": 3464.73
+    },
+    {
+      "no": 4,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 283.28,
+      "net_amount": 566.56,
+      "vat_rate": 15,
+      "vat_amount": 84.98,
+      "gross_amount": 651.54
+    },
+    {
+      "no": 5,
+      "description": "حبر طابعة أصلي",
+      "quantity": 5,
+      "unit": "حبة",
+      "unit_price": 310.6,
+      "net_amount": 1553.0,
+      "vat_rate": 15,
+      "vat_amount": 232.95,
+      "gross_amount": 1785.95
+    },
+    {
+      "no": 6,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 14687.76,
+      "net_amount": 14687.76,
+      "vat_rate": 15,
+      "vat_amount": 2203.16,
+      "gross_amount": 16890.92
+    }
+  ],
+  "qr_payload": "AT7Zhdi12YbYuSDYp9mE2YXYr9in2LEg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixINmI2LTYsdmD2KfZhwIPMzEzMzQ4MDM5NjUyMjMzAxQyMDI0LTA2LTI4VDEyOjI0OjA4WgQIMjMzNTAuODIFBzMwNDUuNzU=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.86,
+    "blur_radius": 0.44,
+    "noise_sigma": 2.9,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0045.pdf",
+    "image": "images/inv_ar_0045.jpg"
+  }
+}

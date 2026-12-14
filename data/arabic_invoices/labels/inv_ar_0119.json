@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0119",
+  "layout": "ocr",
+  "invoice_number": "35278389",
+  "invoice_date": "2024-11-01",
+  "issue_time": "21:25:14",
+  "seller": "مؤسسة المدار للتسويق الرقمي",
+  "client": "مكتب الوفاء للاستشارات الهندسية القابضة",
+  "seller_address": {
+    "building": "2779",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "25795",
+    "additional": "5991"
+  },
+  "client_address": {
+    "building": "3808",
+    "street": "شارع الأمير سلطان",
+    "district": "حي السلامة",
+    "city": "جدة",
+    "postal_code": "29117",
+    "additional": "3910"
+  },
+  "seller_tax_id": "353666845909023",
+  "client_tax_id": "325999966361863",
+  "iban": "SA6910970231643348170580",
+  "currency": "SAR",
+  "net_total": 7276.63,
+  "vat_total": 1091.49,
+  "gross_total": 8368.12,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 4,
+      "unit": "علبة",
+      "unit_price": 60.72,
+      "net_amount": 242.88,
+      "vat_rate": 15,
+      "vat_amount": 36.43,
+      "gross_amount": 279.31
+    },
+    {
+      "no": 2,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 5,
+      "unit": "علبة",
+      "unit_price": 41.03,
+      "net_amount": 205.15,
+      "vat_rate": 15,
+      "vat_amount": 30.77,
+      "gross_amount": 235.92
+    },
+    {
+      "no": 3,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 4186.39,
+      "net_amount": 4186.39,
+      "vat_rate": 15,
+      "vat_amount": 627.96,
+      "gross_amount": 4814.35
+    },
+    {
+      "no": 4,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 550.02,
+      "net_amount": 550.02,
+      "vat_rate": 15,
+      "vat_amount": 82.5,
+      "gross_amount": 632.52
+    },
+    {
+      "no": 5,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 914.79,
+      "net_amount": 914.79,
+      "vat_rate": 15,
+      "vat_amount": 137.22,
+      "gross_amount": 1052.01
+    },
+    {
+      "no": 6,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 20,
+      "unit": "حبة",
+      "unit_price": 58.87,
+      "net_amount": 1177.4,
+      "vat_rate": 15,
+      "vat_amount": 176.61,
+      "gross_amount": 1354.01
+    }
+  ],
+  "qr_payload": "ATPZhdik2LPYs9ipINin2YTZhdiv2KfYsSDZhNmE2KrYs9mI2YrZgiDYp9mE2LHZgtmF2YoCDzM1MzY2Njg0NTkwOTAyMwMUMjAyNC0xMS0wMVQyMToyNToxNFoEBzgzNjguMTIFBzEwOTEuNDk=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.59,
+    "blur_radius": 0.33,
+    "noise_sigma": 4.8,
+    "jpeg_quality": 86
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0119.pdf",
+    "image": "images/inv_ar_0119.jpg"
+  }
+}

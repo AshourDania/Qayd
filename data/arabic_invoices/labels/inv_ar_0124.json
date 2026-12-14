@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0124",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "35652",
+  "invoice_date": "2024-11-08",
+  "bill_to": "سعود عمر الحربي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-625021-59054",
+  "currency": "SAR",
+  "subtotal": 15865.88,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 93.31,
+  "total": 15959.19,
+  "balance_due": 15959.19,
+  "net_total": 15865.88,
+  "gross_total": 15959.19,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-5640",
+      "quantity": 8,
+      "rate": 767.02,
+      "amount": 6136.16
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-8878",
+      "quantity": 7,
+      "rate": 1389.96,
+      "amount": 9729.72
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.58,
+    "blur_radius": 0.73,
+    "noise_sigma": 8.7,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0124.pdf",
+    "image": "images/inv_ar_0124.jpg"
+  }
+}

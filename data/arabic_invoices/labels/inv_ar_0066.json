@@ -1,0 +1,45 @@
+{
+  "id": "inv_ar_0066",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "49326",
+  "invoice_date": "2024-11-02",
+  "bill_to": "راكان عبدالرحمن البلوي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-824087-31409",
+  "currency": "SAR",
+  "subtotal": 507.22,
+  "discount_rate": 10,
+  "discount": 50.72,
+  "shipping": 184.33,
+  "total": 640.83,
+  "balance_due": 640.83,
+  "net_total": 507.22,
+  "gross_total": 640.83,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-9470",
+      "quantity": 7,
+      "rate": 72.46,
+      "amount": 507.22
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 95
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0066.pdf",
+    "image": "images/inv_ar_0066.jpg"
+  }
+}

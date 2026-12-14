@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reports · Qayd</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <header class="letterhead">
+    <a class="brand" href="/">
+      <img src="/static/logo.svg" alt="" />
+      <span class="brand-name">Qayd<span class="ar">قيد</span>
+        <span class="brand-tag">Invoice desk · <span class="ar">مكتب الفواتير</span></span></span>
+    </a>
+    <div class="doc-meta">
+      <strong>RAW → BRONZE → SILVER → GOLD</strong>
+      <span id="today"></span>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <a href="/">Upload<span class="ar">رفع فاتورة</span></a>
+    <a href="/browse">Ledger<span class="ar">سجل الفواتير</span></a>
+    <a href="/reports" class="active">Reports<span class="ar">التقارير</span></a>
+  </nav>
+
+  <main class="folder">
+    <div class="page-title">
+      <h1>Management report <span class="ar">تقرير الإدارة</span></h1>
+      <p>Business numbers from the gold layer, built by dbt in the warehouse. New uploads appear here after the warehouse is refreshed.</p>
+    </div>
+
+    <div class="report-meta" id="meta"></div>
+    <div id="report"><p class="empty">Loading the report… <span class="ar">جاري تحميل التقرير</span></p></div>
+  </main>
+
+  <footer class="site">QAYD · RUSTFS · PARQUET · MOTHERDUCK · DBT</footer>
+
+  <script src="/static/app.js"></script>
+  <script src="/static/reports.js"></script>
+</body>
+</html>

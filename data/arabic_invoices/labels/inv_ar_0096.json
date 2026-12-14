@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0096",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "87405",
+  "invoice_date": "2026-09-01",
+  "bill_to": "سلطان نايف القحطاني",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-308757-54385",
+  "currency": "SAR",
+  "subtotal": 10957.84,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 48.69,
+  "total": 11006.53,
+  "balance_due": 11006.53,
+  "net_total": 10957.84,
+  "gross_total": 11006.53,
+  "items": [
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-7494",
+      "quantity": 8,
+      "rate": 1308.14,
+      "amount": 10465.12
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-2392",
+      "quantity": 8,
+      "rate": 61.59,
+      "amount": 492.72
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.89,
+    "blur_radius": 0.31,
+    "noise_sigma": 3.5,
+    "jpeg_quality": 90
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0096.pdf",
+    "image": "images/inv_ar_0096.jpg"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0182",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "65987",
+  "invoice_date": "2025-07-21",
+  "bill_to": "سعود راكان المطيري",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-658224-69998",
+  "currency": "SAR",
+  "subtotal": 4814.9,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 17.01,
+  "total": 4831.91,
+  "balance_due": 4831.91,
+  "net_total": 4814.9,
+  "gross_total": 4831.91,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-6567",
+      "quantity": 3,
+      "rate": 78.31,
+      "amount": 234.93
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-8084",
+      "quantity": 8,
+      "rate": 75.13,
+      "amount": 601.04
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-5813",
+      "quantity": 1,
+      "rate": 3708.06,
+      "amount": 3708.06
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-7388",
+      "quantity": 1,
+      "rate": 270.87,
+      "amount": 270.87
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.17,
+    "blur_radius": 0.88,
+    "noise_sigma": 5.3,
+    "jpeg_quality": 72
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0182.pdf",
+    "image": "images/inv_ar_0182.jpg"
+  }
+}

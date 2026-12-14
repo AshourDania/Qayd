@@ -1,0 +1,69 @@
+{
+  "id": "inv_ar_0100",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "28993",
+  "invoice_date": "2025-10-03",
+  "bill_to": "هيفاء رغد الفيفي",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-961264-50392",
+  "currency": "SAR",
+  "subtotal": 2007.79,
+  "discount_rate": 10,
+  "discount": 200.78,
+  "shipping": 175.44,
+  "total": 1982.45,
+  "balance_due": 1982.45,
+  "net_total": 2007.79,
+  "gross_total": 1982.45,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-4507",
+      "quantity": 3,
+      "rate": 29.61,
+      "amount": 88.83
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-5166",
+      "quantity": 5,
+      "rate": 113.5,
+      "amount": 567.5
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-7139",
+      "quantity": 1,
+      "rate": 1257.16,
+      "amount": 1257.16
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-7943",
+      "quantity": 2,
+      "rate": 47.15,
+      "amount": 94.3
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 95
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0100.pdf",
+    "image": "images/inv_ar_0100.jpg"
+  }
+}

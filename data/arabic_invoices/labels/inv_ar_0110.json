@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0110",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "24461",
+  "invoice_date": "2026-06-20",
+  "bill_to": "تركي هيفاء الأحمدي",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-142238-78521",
+  "currency": "SAR",
+  "subtotal": 4223.57,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 156.38,
+  "total": 4379.95,
+  "balance_due": 4379.95,
+  "net_total": 4223.57,
+  "gross_total": 4379.95,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-3119",
+      "quantity": 8,
+      "rate": 92.56,
+      "amount": 740.48
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-2934",
+      "quantity": 9,
+      "rate": 97.69,
+      "amount": 879.21
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-1534",
+      "quantity": 4,
+      "rate": 582.66,
+      "amount": 2330.64
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-7051",
+      "quantity": 3,
+      "rate": 91.08,
+      "amount": 273.24
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.57,
+    "blur_radius": 0.45,
+    "noise_sigma": 4.6,
+    "jpeg_quality": 85
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0110.pdf",
+    "image": "images/inv_ar_0110.jpg"
+  }
+}

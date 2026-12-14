@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0132",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "27474",
+  "invoice_date": "2025-12-07",
+  "bill_to": "ريم عبدالرحمن الجهني",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2025-497509-32345",
+  "currency": "SAR",
+  "subtotal": 108747.52,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 56.08,
+  "total": 108803.6,
+  "balance_due": 108803.6,
+  "net_total": 108747.52,
+  "gross_total": 108803.6,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-9577",
+      "quantity": 8,
+      "rate": 13593.44,
+      "amount": 108747.52
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.14,
+    "blur_radius": 0.27,
+    "noise_sigma": 4.5,
+    "jpeg_quality": 85
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0132.pdf",
+    "image": "images/inv_ar_0132.jpg"
+  }
+}

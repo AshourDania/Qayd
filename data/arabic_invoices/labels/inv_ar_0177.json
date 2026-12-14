@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0177",
+  "layout": "ocr",
+  "invoice_number": "70448464",
+  "invoice_date": "2024-09-04",
+  "issue_time": "19:49:38",
+  "seller": "متجر الدانة للتجارة والتوزيع",
+  "client": "مصنع التميز للتجارة والتوزيع",
+  "seller_address": {
+    "building": "5510",
+    "street": "طريق المدينة",
+    "district": "حي الفيصلية",
+    "city": "الدمام",
+    "postal_code": "15588",
+    "additional": "3425"
+  },
+  "client_address": {
+    "building": "5725",
+    "street": "طريق الملك فهد",
+    "district": "حي الريان",
+    "city": "بريدة",
+    "postal_code": "23152",
+    "additional": "6942"
+  },
+  "seller_tax_id": "311249125652373",
+  "client_tax_id": "334151773454753",
+  "iban": "SA3940429477422294643039",
+  "currency": "SAR",
+  "net_total": 2171.09,
+  "vat_total": 325.67,
+  "gross_total": 2496.76,
+  "items": [
+    {
+      "no": 1,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 4,
+      "unit": "كيس",
+      "unit_price": 94.41,
+      "net_amount": 377.64,
+      "vat_rate": 15,
+      "vat_amount": 56.65,
+      "gross_amount": 434.29
+    },
+    {
+      "no": 2,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 10,
+      "unit": "كرتون",
+      "unit_price": 132.2,
+      "net_amount": 1322.0,
+      "vat_rate": 15,
+      "vat_amount": 198.3,
+      "gross_amount": 1520.3
+    },
+    {
+      "no": 3,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 5,
+      "unit": "كرتون",
+      "unit_price": 94.29,
+      "net_amount": 471.45,
+      "vat_rate": 15,
+      "vat_amount": 70.72,
+      "gross_amount": 542.17
+    }
+  ],
+  "qr_payload": "ATXZhdiq2KzYsSDYp9mE2K/Yp9mG2Kkg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuQIPMzExMjQ5MTI1NjUyMzczAxQyMDI0LTA5LTA0VDE5OjQ5OjM4WgQHMjQ5Ni43NgUGMzI1LjY3",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.71,
+    "blur_radius": 0.29,
+    "noise_sigma": 2.5,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0177.pdf",
+    "image": "images/inv_ar_0177.jpg"
+  }
+}

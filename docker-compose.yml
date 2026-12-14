@@ -1,0 +1,24 @@
+# Local infrastructure for the invoice ETL pipeline.
+#
+# Step 1: object storage for the original invoice files.
+# RustFS is an open-source, S3-compatible server (a drop-in for MinIO,
+# whose community edition is no longer maintained). Any code that talks
+# to it uses the standard S3 API, so the same code works on AWS S3,
+# Cloudflare R2 or Google Cloud Storage later.
+services:
+  object-storage:
+    image: rustfs/rustfs:1.0.7
+    container_name: invoice-etl-storage
+    ports:
+      - "9000:9000"   # S3 API (what Python talks to)
+      - "9001:9001"   # Web console (what you open in the browser)
+    environment:
+      RUSTFS_ACCESS_KEY: ${S3_ACCESS_KEY:-invoiceadmin}
+      RUSTFS_SECRET_KEY: ${S3_SECRET_KEY:-invoiceadmin123}
+      RUSTFS_CONSOLE_ENABLE: "true"
+    volumes:
+      - storage-data:/data
+    restart: unless-stopped
+
+volumes:
+  storage-data:

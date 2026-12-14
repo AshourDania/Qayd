@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0050",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "88647",
+  "invoice_date": "2026-02-05",
+  "bill_to": "منيرة نورة العسيري",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-856320-13336",
+  "currency": "SAR",
+  "subtotal": 5047.7,
+  "discount_rate": 20,
+  "discount": 1009.54,
+  "shipping": 71.47,
+  "total": 4109.63,
+  "balance_due": 4109.63,
+  "net_total": 5047.7,
+  "gross_total": 4109.63,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-5529",
+      "quantity": 8,
+      "rate": 476.6,
+      "amount": 3812.8
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-5278",
+      "quantity": 6,
+      "rate": 85.3,
+      "amount": 511.8
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-9475",
+      "quantity": 5,
+      "rate": 144.62,
+      "amount": 723.1
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.17,
+    "blur_radius": 0.81,
+    "noise_sigma": 8.4,
+    "jpeg_quality": 74
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0050.pdf",
+    "image": "images/inv_ar_0050.jpg"
+  }
+}

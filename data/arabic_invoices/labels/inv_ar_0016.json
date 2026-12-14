@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0016",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "53064",
+  "invoice_date": "2026-01-04",
+  "bill_to": "سعود محمد السبيعي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-236306-80807",
+  "currency": "SAR",
+  "subtotal": 12563.33,
+  "discount_rate": 10,
+  "discount": 1256.33,
+  "shipping": 65.75,
+  "total": 11372.75,
+  "balance_due": 11372.75,
+  "net_total": 12563.33,
+  "gross_total": 11372.75,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-1349",
+      "quantity": 2,
+      "rate": 1195.32,
+      "amount": 2390.64
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-4990",
+      "quantity": 1,
+      "rate": 179.49,
+      "amount": 179.49
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-4362",
+      "quantity": 3,
+      "rate": 318.22,
+      "amount": 954.66
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-4394",
+      "quantity": 2,
+      "rate": 4519.27,
+      "amount": 9038.54
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.05,
+    "blur_radius": 0.42,
+    "noise_sigma": 2.3,
+    "jpeg_quality": 87
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0016.pdf",
+    "image": "images/inv_ar_0016.jpg"
+  }
+}

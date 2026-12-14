@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0061",
+  "layout": "ocr",
+  "invoice_number": "35086055",
+  "invoice_date": "2024-03-23",
+  "issue_time": "11:48:31",
+  "seller": "مؤسسة الريادة للأجهزة الكهربائية المحدودة",
+  "client": "مؤسسة النخبة للطباعة والنشر",
+  "seller_address": {
+    "building": "6934",
+    "street": "طريق المدينة",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "32663",
+    "additional": "4773"
+  },
+  "client_address": {
+    "building": "6410",
+    "street": "شارع الثلاثين",
+    "district": "حي المنسك",
+    "city": "أبها",
+    "postal_code": "26778",
+    "additional": "8844"
+  },
+  "seller_tax_id": "365918463865573",
+  "client_tax_id": "379082723184323",
+  "iban": "SA6855392603029922809202",
+  "currency": "SAR",
+  "net_total": 2825.15,
+  "vat_total": 423.78,
+  "gross_total": 3248.93,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 138.45,
+      "net_amount": 138.45,
+      "vat_rate": 15,
+      "vat_amount": 20.77,
+      "gross_amount": 159.22
+    },
+    {
+      "no": 2,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 3,
+      "unit": "كيس",
+      "unit_price": 60.68,
+      "net_amount": 182.04,
+      "vat_rate": 15,
+      "vat_amount": 27.31,
+      "gross_amount": 209.35
+    },
+    {
+      "no": 3,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 2,
+      "unit": "ساعة",
+      "unit_price": 575.69,
+      "net_amount": 1151.38,
+      "vat_rate": 15,
+      "vat_amount": 172.71,
+      "gross_amount": 1324.09
+    },
+    {
+      "no": 4,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 88.4,
+      "net_amount": 176.8,
+      "vat_rate": 15,
+      "vat_amount": 26.52,
+      "gross_amount": 203.32
+    },
+    {
+      "no": 5,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 12,
+      "unit": "كرتون",
+      "unit_price": 98.04,
+      "net_amount": 1176.48,
+      "vat_rate": 15,
+      "vat_amount": 176.47,
+      "gross_amount": 1352.95
+    }
+  ],
+  "qr_payload": "AU7Zhdik2LPYs9ipINin2YTYsdmK2KfYr9ipINmE2YTYo9is2YfYstipINin2YTZg9mH2LHYqNin2KbZitipINin2YTZhdit2K/ZiNiv2KkCDzM2NTkxODQ2Mzg2NTU3MwMUMjAyNC0wMy0yM1QxMTo0ODozMVoEBzMyNDguOTMFBjQyMy43OA==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.99,
+    "blur_radius": 0.46,
+    "noise_sigma": 4.4,
+    "jpeg_quality": 87
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0061.pdf",
+    "image": "images/inv_ar_0061.jpg"
+  }
+}

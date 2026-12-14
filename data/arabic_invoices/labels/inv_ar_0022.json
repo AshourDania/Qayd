@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0022",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "28191",
+  "invoice_date": "2024-02-27",
+  "bill_to": "رغد لمى اليامي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-183074-12490",
+  "currency": "SAR",
+  "subtotal": 547.32,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 82.42,
+  "total": 629.74,
+  "balance_due": 629.74,
+  "net_total": 547.32,
+  "gross_total": 629.74,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-3254",
+      "quantity": 6,
+      "rate": 91.22,
+      "amount": 547.32
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.09,
+    "blur_radius": 0.23,
+    "noise_sigma": 3.5,
+    "jpeg_quality": 89
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0022.pdf",
+    "image": "images/inv_ar_0022.jpg"
+  }
+}

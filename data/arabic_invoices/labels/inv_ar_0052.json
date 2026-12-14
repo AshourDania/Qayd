@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0052",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "68237",
+  "invoice_date": "2024-12-12",
+  "bill_to": "لطيفة تركي المالكي",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-597440-30070",
+  "currency": "SAR",
+  "subtotal": 3870.51,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 177.09,
+  "total": 4047.6,
+  "balance_due": 4047.6,
+  "net_total": 3870.51,
+  "gross_total": 4047.6,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-5190",
+      "quantity": 7,
+      "rate": 98.89,
+      "amount": 692.23
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-1785",
+      "quantity": 9,
+      "rate": 68.62,
+      "amount": 617.58
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-1323",
+      "quantity": 2,
+      "rate": 1280.35,
+      "amount": 2560.7
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.24,
+    "blur_radius": 0.28,
+    "noise_sigma": 4.3,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0052.pdf",
+    "image": "images/inv_ar_0052.jpg"
+  }
+}

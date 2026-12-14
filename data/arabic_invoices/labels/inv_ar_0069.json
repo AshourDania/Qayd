@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0069",
+  "layout": "ocr",
+  "invoice_number": "61214452",
+  "invoice_date": "2024-10-06",
+  "issue_time": "12:07:40",
+  "seller": "مصنع النماء للتسويق الرقمي المحدودة",
+  "client": "متجر النماء للتسويق الرقمي",
+  "seller_address": {
+    "building": "2998",
+    "street": "شارع الثلاثين",
+    "district": "حي الملقا",
+    "city": "الرياض",
+    "postal_code": "23609",
+    "additional": "8257"
+  },
+  "client_address": {
+    "building": "1549",
+    "street": "شارع التحلية",
+    "district": "حي السيح",
+    "city": "المدينة المنورة",
+    "postal_code": "14078",
+    "additional": "9538"
+  },
+  "seller_tax_id": "303120735647573",
+  "client_tax_id": "305120461872343",
+  "iban": "SA2530764520881474350313",
+  "currency": "SAR",
+  "net_total": 1632.04,
+  "vat_total": 244.81,
+  "gross_total": 1876.85,
+  "items": [
+    {
+      "no": 1,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 975.39,
+      "net_amount": 975.39,
+      "vat_rate": 15,
+      "vat_amount": 146.31,
+      "gross_amount": 1121.7
+    },
+    {
+      "no": 2,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 518.01,
+      "net_amount": 518.01,
+      "vat_rate": 15,
+      "vat_amount": 77.7,
+      "gross_amount": 595.71
+    },
+    {
+      "no": 3,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 138.64,
+      "net_amount": 138.64,
+      "vat_rate": 15,
+      "vat_amount": 20.8,
+      "gross_amount": 159.44
+    }
+  ],
+  "qr_payload": "AULZhdi12YbYuSDYp9mE2YbZhdin2KEg2YTZhNiq2LPZiNmK2YIg2KfZhNix2YLZhdmKINin2YTZhdit2K/ZiNiv2KkCDzMwMzEyMDczNTY0NzU3MwMUMjAyNC0xMC0wNlQxMjowNzo0MFoEBzE4NzYuODUFBjI0NC44MQ==",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.64,
+    "blur_radius": 0.54,
+    "noise_sigma": 8.7,
+    "jpeg_quality": 66
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0069.pdf",
+    "image": "images/inv_ar_0069.jpg"
+  }
+}
