@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0103",
+  "layout": "ocr",
+  "invoice_number": "47973618",
+  "invoice_date": "2025-03-10",
+  "issue_time": "19:24:45",
+  "seller": "مصنع النماء للأجهزة الكهربائية",
+  "client": "شركة الدانة للتجارة",
+  "seller_address": {
+    "building": "5321",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الريان",
+    "city": "الدمام",
+    "postal_code": "25279",
+    "additional": "3703"
+  },
+  "client_address": {
+    "building": "9049",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "12743",
+    "additional": "4095"
+  },
+  "seller_tax_id": "328092428757213",
+  "client_tax_id": "358624150274563",
+  "iban": "SA2720032074276170758777",
+  "currency": "SAR",
+  "net_total": 2375.52,
+  "vat_total": 356.33,
+  "gross_total": 2731.85,
+  "items": [
+    {
+      "no": 1,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 912.33,
+      "net_amount": 912.33,
+      "vat_rate": 15,
+      "vat_amount": 136.85,
+      "gross_amount": 1049.18
+    },
+    {
+      "no": 2,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 3,
+      "unit": "ساعة",
+      "unit_price": 336.13,
+      "net_amount": 1008.39,
+      "vat_rate": 15,
+      "vat_amount": 151.26,
+      "gross_amount": 1159.65
+    },
+    {
+      "no": 3,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 4,
+      "unit": "كرتون",
+      "unit_price": 113.7,
+      "net_amount": 454.8,
+      "vat_rate": 15,
+      "vat_amount": 68.22,
+      "gross_amount": 523.02
+    }
+  ],
+  "qr_payload": "ATnZhdi12YbYuSDYp9mE2YbZhdin2KEg2YTZhNij2KzZh9iy2Kkg2KfZhNmD2YfYsdio2KfYptmK2KkCDzMyODA5MjQyODc1NzIxMwMUMjAyNS0wMy0xMFQxOToyNDo0NVoEBzI3MzEuODUFBjM1Ni4zMw==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.58,
+    "blur_radius": 0.5,
+    "noise_sigma": 4.8,
+    "jpeg_quality": 90
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0103.pdf",
+    "image": "images/inv_ar_0103.jpg"
+  }
+}

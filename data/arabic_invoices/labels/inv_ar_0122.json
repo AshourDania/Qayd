@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0122",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "91877",
+  "invoice_date": "2024-12-09",
+  "bill_to": "يوسف منيرة الجهني",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-343697-38020",
+  "currency": "SAR",
+  "subtotal": 4942.98,
+  "discount_rate": 5,
+  "discount": 247.15,
+  "shipping": 147.08,
+  "total": 4842.91,
+  "balance_due": 4842.91,
+  "net_total": 4942.98,
+  "gross_total": 4842.91,
+  "items": [
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-6359",
+      "quantity": 9,
+      "rate": 549.22,
+      "amount": 4942.98
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.77,
+    "blur_radius": 0.32,
+    "noise_sigma": 4.1,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0122.pdf",
+    "image": "images/inv_ar_0122.jpg"
+  }
+}

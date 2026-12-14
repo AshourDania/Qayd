@@ -1,0 +1,76 @@
+{
+  "id": "inv_ar_0005",
+  "layout": "ocr",
+  "invoice_number": "75569635",
+  "invoice_date": "2025-09-06",
+  "issue_time": "15:20:59",
+  "seller": "شركة الأفق للتسويق الرقمي وشركاه",
+  "client": "مكتب الواحة للمقاولات العامة وشركاه",
+  "seller_address": {
+    "building": "1832",
+    "street": "شارع الأمير سلطان",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "20066",
+    "additional": "1722"
+  },
+  "client_address": {
+    "building": "6464",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "19583",
+    "additional": "3647"
+  },
+  "seller_tax_id": "354278498084123",
+  "client_tax_id": "341182449353483",
+  "iban": "SA5955868011280598262045",
+  "currency": "SAR",
+  "net_total": 14221.9,
+  "vat_total": 2133.29,
+  "gross_total": 16355.19,
+  "items": [
+    {
+      "no": 1,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 14199.11,
+      "net_amount": 14199.11,
+      "vat_rate": 15,
+      "vat_amount": 2129.87,
+      "gross_amount": 16328.98
+    },
+    {
+      "no": 2,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 22.79,
+      "net_amount": 22.79,
+      "vat_rate": 15,
+      "vat_amount": 3.42,
+      "gross_amount": 26.21
+    }
+  ],
+  "qr_payload": "ATzYtNix2YPYqSDYp9mE2KPZgdmCINmE2YTYqtiz2YjZitmCINin2YTYsdmC2YXZiiDZiNi02LHZg9in2YcCDzM1NDI3ODQ5ODA4NDEyMwMUMjAyNS0wOS0wNlQxNToyMDo1OVoECDE2MzU1LjE5BQcyMTMzLjI5",
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -2.76,
+    "blur_radius": 1.36,
+    "noise_sigma": 13.4,
+    "resample_factor": 0.73,
+    "jpeg_quality": 63
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0005.pdf",
+    "image": "images/inv_ar_0005.jpg"
+  }
+}

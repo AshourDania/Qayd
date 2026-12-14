@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0018",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "16522",
+  "invoice_date": "2024-03-03",
+  "bill_to": "خالد بندر العمري",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2024-609253-89570",
+  "currency": "SAR",
+  "subtotal": 8269.98,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 51.56,
+  "total": 8321.54,
+  "balance_due": 8321.54,
+  "net_total": 8269.98,
+  "gross_total": 8321.54,
+  "items": [
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-7062",
+      "quantity": 8,
+      "rate": 980.66,
+      "amount": 7845.28
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-2391",
+      "quantity": 5,
+      "rate": 84.94,
+      "amount": 424.7
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.2,
+    "blur_radius": 0.2,
+    "noise_sigma": 2.8,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0018.pdf",
+    "image": "images/inv_ar_0018.jpg"
+  }
+}

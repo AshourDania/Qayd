@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0023",
+  "layout": "ocr",
+  "invoice_number": "14915156",
+  "invoice_date": "2026-05-03",
+  "issue_time": "10:42:42",
+  "seller": "شركة الشروق للمواد الغذائية",
+  "client": "مكتب الدانة للاستشارات الهندسية وشركاه",
+  "seller_address": {
+    "building": "5687",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي قباء",
+    "city": "المدينة المنورة",
+    "postal_code": "32487",
+    "additional": "6438"
+  },
+  "client_address": {
+    "building": "3039",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "24107",
+    "additional": "8204"
+  },
+  "seller_tax_id": "352058527722173",
+  "client_tax_id": "304303054868743",
+  "iban": "SA9650527758416169284511",
+  "currency": "SAR",
+  "net_total": 9764.78,
+  "vat_total": 1464.72,
+  "gross_total": 11229.5,
+  "items": [
+    {
+      "no": 1,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 2366.82,
+      "net_amount": 7100.46,
+      "vat_rate": 15,
+      "vat_amount": 1065.07,
+      "gross_amount": 8165.53
+    },
+    {
+      "no": 2,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 2,
+      "unit": "كيس",
+      "unit_price": 96.1,
+      "net_amount": 192.2,
+      "vat_rate": 15,
+      "vat_amount": 28.83,
+      "gross_amount": 221.03
+    },
+    {
+      "no": 3,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 2,
+      "unit": "ساعة",
+      "unit_price": 554.83,
+      "net_amount": 1109.66,
+      "vat_rate": 15,
+      "vat_amount": 166.45,
+      "gross_amount": 1276.11
+    },
+    {
+      "no": 4,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 3,
+      "unit": "كرتون",
+      "unit_price": 103.08,
+      "net_amount": 309.24,
+      "vat_rate": 15,
+      "vat_amount": 46.39,
+      "gross_amount": 355.63
+    },
+    {
+      "no": 5,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1053.22,
+      "net_amount": 1053.22,
+      "vat_rate": 15,
+      "vat_amount": 157.98,
+      "gross_amount": 1211.2
+    }
+  ],
+  "qr_payload": "ATPYtNix2YPYqSDYp9mE2LTYsdmI2YIg2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2KkCDzM1MjA1ODUyNzcyMjE3MwMUMjAyNi0wNS0wM1QxMDo0Mjo0MloECDExMjI5LjUwBQcxNDY0Ljcy",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.28,
+    "blur_radius": 0.44,
+    "noise_sigma": 3.5,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0023.pdf",
+    "image": "images/inv_ar_0023.jpg"
+  }
+}

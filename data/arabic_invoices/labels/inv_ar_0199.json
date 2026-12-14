@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0199",
+  "layout": "ocr",
+  "invoice_number": "93194239",
+  "invoice_date": "2024-07-06",
+  "issue_time": "08:27:50",
+  "seller": "متجر الإتقان للخدمات اللوجستية",
+  "client": "متجر الريادة للأثاث المكتبي المحدودة",
+  "seller_address": {
+    "building": "2309",
+    "street": "شارع صاري",
+    "district": "حي النميص",
+    "city": "أبها",
+    "postal_code": "25612",
+    "additional": "1196"
+  },
+  "client_address": {
+    "building": "6216",
+    "street": "طريق المدينة",
+    "district": "حي الصفا",
+    "city": "جدة",
+    "postal_code": "33874",
+    "additional": "2079"
+  },
+  "seller_tax_id": "353269496843643",
+  "client_tax_id": "353804421017503",
+  "iban": "SA3380457575747583392056",
+  "currency": "SAR",
+  "net_total": 24654.36,
+  "vat_total": 3698.15,
+  "gross_total": 28352.51,
+  "items": [
+    {
+      "no": 1,
+      "description": "تصميم هوية بصرية",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 6456.76,
+      "net_amount": 19370.28,
+      "vat_rate": 15,
+      "vat_amount": 2905.54,
+      "gross_amount": 22275.82
+    },
+    {
+      "no": 2,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 853.49,
+      "net_amount": 853.49,
+      "vat_rate": 15,
+      "vat_amount": 128.02,
+      "gross_amount": 981.51
+    },
+    {
+      "no": 3,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 235.8,
+      "net_amount": 235.8,
+      "vat_rate": 15,
+      "vat_amount": 35.37,
+      "gross_amount": 271.17
+    },
+    {
+      "no": 4,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 504.32,
+      "net_amount": 504.32,
+      "vat_rate": 15,
+      "vat_amount": 75.65,
+      "gross_amount": 579.97
+    },
+    {
+      "no": 5,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 778.98,
+      "net_amount": 778.98,
+      "vat_rate": 15,
+      "vat_amount": 116.85,
+      "gross_amount": 895.83
+    },
+    {
+      "no": 6,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 2911.49,
+      "net_amount": 2911.49,
+      "vat_rate": 15,
+      "vat_amount": 436.72,
+      "gross_amount": 3348.21
+    }
+  ],
+  "qr_payload": "ATnZhdiq2KzYsSDYp9mE2KXYqtmC2KfZhiDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2KkCDzM1MzI2OTQ5Njg0MzY0MwMUMjAyNC0wNy0wNlQwODoyNzo1MFoECDI4MzUyLjUxBQczNjk4LjE1",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.38,
+    "blur_radius": 0.56,
+    "noise_sigma": 6.6,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0199.pdf",
+    "image": "images/inv_ar_0199.jpg"
+  }
+}

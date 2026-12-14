@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Qayd">
+  <!-- a round ink seal, like the stamp on a paid invoice -->
+  <g fill="none" stroke="#136a4b">
+    <circle cx="32" cy="32" r="29" stroke-width="3"/>
+    <circle cx="32" cy="32" r="24.5" stroke-width="1.2" stroke-dasharray="2 2.2"/>
+  </g>
+  <path d="M23 18h13l6 6v20a2 2 0 0 1-2 2H23a2 2 0 0 1-2-2V20a2 2 0 0 1 2-2z" fill="#136a4b"/>
+  <path d="M36 18v6h6z" fill="#8fc2ac"/>
+  <g stroke="#fffdf6" stroke-width="2" stroke-linecap="round">
+    <path d="M25 29h12"/>
+    <path d="M25 34h9"/>
+  </g>
+  <path d="M25 40h6" stroke="#b8861b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M33.5 39.5l2 2 4-4.5" fill="none" stroke="#b8861b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

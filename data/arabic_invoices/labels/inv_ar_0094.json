@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0094",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "28837",
+  "invoice_date": "2024-07-12",
+  "bill_to": "محمد فيصل الخالدي",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-491133-73556",
+  "currency": "SAR",
+  "subtotal": 31962.58,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 140.59,
+  "total": 32103.17,
+  "balance_due": 32103.17,
+  "net_total": 31962.58,
+  "gross_total": 32103.17,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-5932",
+      "quantity": 6,
+      "rate": 935.48,
+      "amount": 5612.88
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-6939",
+      "quantity": 5,
+      "rate": 5269.94,
+      "amount": 26349.7
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.43,
+    "blur_radius": 0.41,
+    "noise_sigma": 2.3,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0094.pdf",
+    "image": "images/inv_ar_0094.jpg"
+  }
+}

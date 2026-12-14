@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0099",
+  "layout": "ocr",
+  "invoice_number": "18647316",
+  "invoice_date": "2025-04-07",
+  "issue_time": "17:47:05",
+  "seller": "متجر الوفاء للمقاولات العامة وشركاه",
+  "client": "مجموعة السنابل للمقاولات العامة وشركاه",
+  "seller_address": {
+    "building": "7757",
+    "street": "شارع الستين",
+    "district": "حي الدفاع",
+    "city": "المدينة المنورة",
+    "postal_code": "32169",
+    "additional": "3631"
+  },
+  "client_address": {
+    "building": "4868",
+    "street": "شارع العروبة",
+    "district": "حي الشاطئ",
+    "city": "الدمام",
+    "postal_code": "14721",
+    "additional": "3456"
+  },
+  "seller_tax_id": "382082973748963",
+  "client_tax_id": "390835723246653",
+  "iban": "SA3230034778660324204482",
+  "currency": "SAR",
+  "net_total": 18305.09,
+  "vat_total": 2745.77,
+  "gross_total": 21050.86,
+  "items": [
+    {
+      "no": 1,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 2,
+      "unit": "ساعة",
+      "unit_price": 427.09,
+      "net_amount": 854.18,
+      "vat_rate": 15,
+      "vat_amount": 128.13,
+      "gross_amount": 982.31
+    },
+    {
+      "no": 2,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 44.02,
+      "net_amount": 88.04,
+      "vat_rate": 15,
+      "vat_amount": 13.21,
+      "gross_amount": 101.25
+    },
+    {
+      "no": 3,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 594.08,
+      "net_amount": 1188.16,
+      "vat_rate": 15,
+      "vat_amount": 178.22,
+      "gross_amount": 1366.38
+    },
+    {
+      "no": 4,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 4,
+      "unit": "كرتون",
+      "unit_price": 80.1,
+      "net_amount": 320.4,
+      "vat_rate": 15,
+      "vat_amount": 48.06,
+      "gross_amount": 368.46
+    },
+    {
+      "no": 5,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 5284.77,
+      "net_amount": 15854.31,
+      "vat_rate": 15,
+      "vat_amount": 2378.15,
+      "gross_amount": 18232.46
+    }
+  ],
+  "qr_payload": "AULZhdiq2KzYsSDYp9mE2YjZgdin2KEg2YTZhNmF2YLYp9mI2YTYp9iqINin2YTYudin2YXYqSDZiNi02LHZg9in2YcCDzM4MjA4Mjk3Mzc0ODk2MwMUMjAyNS0wNC0wN1QxNzo0NzowNVoECDIxMDUwLjg2BQcyNzQ1Ljc3",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.86,
+    "blur_radius": 0.85,
+    "noise_sigma": 5.9,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0099.pdf",
+    "image": "images/inv_ar_0099.jpg"
+  }
+}

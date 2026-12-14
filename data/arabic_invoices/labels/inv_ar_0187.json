@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0187",
+  "layout": "ocr",
+  "invoice_number": "75169251",
+  "invoice_date": "2024-07-29",
+  "issue_time": "20:40:38",
+  "seller": "مصنع الإتقان للطباعة والنشر القابضة",
+  "client": "مجموعة الواحة للاستشارات الهندسية وشركاه",
+  "seller_address": {
+    "building": "9109",
+    "street": "شارع التحلية",
+    "district": "حي السيح",
+    "city": "المدينة المنورة",
+    "postal_code": "32811",
+    "additional": "5354"
+  },
+  "client_address": {
+    "building": "8993",
+    "street": "شارع الأمير ماجد",
+    "district": "حي النعيم",
+    "city": "جدة",
+    "postal_code": "29534",
+    "additional": "7157"
+  },
+  "seller_tax_id": "374381199537663",
+  "client_tax_id": "301444856451013",
+  "iban": "SA1680860919191135996605",
+  "currency": "SAR",
+  "net_total": 7217.69,
+  "vat_total": 1082.65,
+  "gross_total": 8300.34,
+  "items": [
+    {
+      "no": 1,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 612.43,
+      "net_amount": 612.43,
+      "vat_rate": 15,
+      "vat_amount": 91.86,
+      "gross_amount": 704.29
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 3217.5,
+      "net_amount": 6435.0,
+      "vat_rate": 15,
+      "vat_amount": 965.25,
+      "gross_amount": 7400.25
+    },
+    {
+      "no": 3,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 5,
+      "unit": "علبة",
+      "unit_price": 29.5,
+      "net_amount": 147.5,
+      "vat_rate": 15,
+      "vat_amount": 22.13,
+      "gross_amount": 169.63
+    },
+    {
+      "no": 4,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 22.76,
+      "net_amount": 22.76,
+      "vat_rate": 15,
+      "vat_amount": 3.41,
+      "gross_amount": 26.17
+    }
+  ],
+  "qr_payload": "AULZhdi12YbYuSDYp9mE2KXYqtmC2KfZhiDZhNmE2LfYqNin2LnYqSDZiNin2YTZhti02LEg2KfZhNmC2KfYqNi22KkCDzM3NDM4MTE5OTUzNzY2MwMUMjAyNC0wNy0yOVQyMDo0MDozOFoEBzgzMDAuMzQFBzEwODIuNjU=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.6,
+    "blur_radius": 0.75,
+    "noise_sigma": 5.1,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0187.pdf",
+    "image": "images/inv_ar_0187.jpg"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0129",
+  "layout": "ocr",
+  "invoice_number": "50045650",
+  "invoice_date": "2026-02-10",
+  "issue_time": "14:43:53",
+  "seller": "مؤسسة النخبة للمقاولات العامة المحدودة",
+  "client": "مصنع البيان للتجارة",
+  "seller_address": {
+    "building": "3051",
+    "street": "شارع الأمير سلطان",
+    "district": "حي المنتزه",
+    "city": "حائل",
+    "postal_code": "13080",
+    "additional": "9806"
+  },
+  "client_address": {
+    "building": "7640",
+    "street": "شارع الثلاثين",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "23903",
+    "additional": "9788"
+  },
+  "seller_tax_id": "317647501111783",
+  "client_tax_id": "330999741926763",
+  "iban": "SA0560718981312920875102",
+  "currency": "SAR",
+  "net_total": 6330.38,
+  "vat_total": 949.57,
+  "gross_total": 7279.95,
+  "items": [
+    {
+      "no": 1,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 484.6,
+      "net_amount": 1453.8,
+      "vat_rate": 15,
+      "vat_amount": 218.07,
+      "gross_amount": 1671.87
+    },
+    {
+      "no": 2,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 24.5,
+      "net_amount": 24.5,
+      "vat_rate": 15,
+      "vat_amount": 3.68,
+      "gross_amount": 28.18
+    },
+    {
+      "no": 3,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 3,
+      "unit": "رحلة",
+      "unit_price": 377.02,
+      "net_amount": 1131.06,
+      "vat_rate": 15,
+      "vat_amount": 169.66,
+      "gross_amount": 1300.72
+    },
+    {
+      "no": 4,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 12,
+      "unit": "حبة",
+      "unit_price": 63.32,
+      "net_amount": 759.84,
+      "vat_rate": 15,
+      "vat_amount": 113.98,
+      "gross_amount": 873.82
+    },
+    {
+      "no": 5,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 987.06,
+      "net_amount": 2961.18,
+      "vat_rate": 15,
+      "vat_amount": 444.18,
+      "gross_amount": 3405.36
+    }
+  ],
+  "qr_payload": "AUjZhdik2LPYs9ipINin2YTZhtiu2KjYqSDZhNmE2YXZgtin2YjZhNin2Kog2KfZhNi52KfZhdipINin2YTZhdit2K/ZiNiv2KkCDzMxNzY0NzUwMTExMTc4MwMUMjAyNi0wMi0xMFQxNDo0Mzo1M1oEBzcyNzkuOTUFBjk0OS41Nw==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.79,
+    "blur_radius": 0.6,
+    "noise_sigma": 6.2,
+    "jpeg_quality": 69
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0129.pdf",
+    "image": "images/inv_ar_0129.jpg"
+  }
+}

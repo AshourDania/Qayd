@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0020",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "69050",
+  "invoice_date": "2026-02-26",
+  "bill_to": "سلطان سارة الفيفي",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-629057-94689",
+  "currency": "SAR",
+  "subtotal": 9944.44,
+  "discount_rate": 10,
+  "discount": 994.44,
+  "shipping": 50.45,
+  "total": 9000.45,
+  "balance_due": 9000.45,
+  "net_total": 9944.44,
+  "gross_total": 9000.45,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-8792",
+      "quantity": 4,
+      "rate": 2486.11,
+      "amount": 9944.44
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.58,
+    "blur_radius": 0.39,
+    "noise_sigma": 2.9,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0020.pdf",
+    "image": "images/inv_ar_0020.jpg"
+  }
+}

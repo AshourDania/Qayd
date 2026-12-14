@@ -1,0 +1,53 @@
+{
+  "id": "inv_ar_0194",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "94428",
+  "invoice_date": "2024-03-25",
+  "bill_to": "عبدالرحمن منيرة البلوي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2024-405980-76269",
+  "currency": "SAR",
+  "subtotal": 37501.15,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 97.28,
+  "total": 37598.43,
+  "balance_due": 37598.43,
+  "net_total": 37501.15,
+  "gross_total": 37598.43,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-3502",
+      "quantity": 1,
+      "rate": 138.07,
+      "amount": 138.07
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-5109",
+      "quantity": 6,
+      "rate": 6227.18,
+      "amount": 37363.08
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 95
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0194.pdf",
+    "image": "images/inv_ar_0194.jpg"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0111",
+  "layout": "ocr",
+  "invoice_number": "53007542",
+  "invoice_date": "2024-09-28",
+  "issue_time": "20:08:32",
+  "seller": "متجر المستقبل للتسويق الرقمي القابضة",
+  "client": "مؤسسة الجزيرة للمقاولات العامة وشركاه",
+  "seller_address": {
+    "building": "1737",
+    "street": "شارع الخليج",
+    "district": "حي المنسك",
+    "city": "أبها",
+    "postal_code": "22139",
+    "additional": "8160"
+  },
+  "client_address": {
+    "building": "7798",
+    "street": "طريق الملك فهد",
+    "district": "حي النسيم",
+    "city": "مكة المكرمة",
+    "postal_code": "23517",
+    "additional": "5213"
+  },
+  "seller_tax_id": "318139890983783",
+  "client_tax_id": "301820433971893",
+  "iban": "SA7915118242241246209520",
+  "currency": "SAR",
+  "net_total": 9154.62,
+  "vat_total": 1373.2,
+  "gross_total": 10527.82,
+  "items": [
+    {
+      "no": 1,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 926.11,
+      "net_amount": 926.11,
+      "vat_rate": 15,
+      "vat_amount": 138.92,
+      "gross_amount": 1065.03
+    },
+    {
+      "no": 2,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 5,
+      "unit": "حبة",
+      "unit_price": 55.23,
+      "net_amount": 276.15,
+      "vat_rate": 15,
+      "vat_amount": 41.42,
+      "gross_amount": 317.57
+    },
+    {
+      "no": 3,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 20,
+      "unit": "كيس",
+      "unit_price": 59.87,
+      "net_amount": 1197.4,
+      "vat_rate": 15,
+      "vat_amount": 179.61,
+      "gross_amount": 1377.01
+    },
+    {
+      "no": 4,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 2526.58,
+      "net_amount": 2526.58,
+      "vat_rate": 15,
+      "vat_amount": 378.99,
+      "gross_amount": 2905.57
+    },
+    {
+      "no": 5,
+      "description": "حبر طابعة أصلي",
+      "quantity": 12,
+      "unit": "حبة",
+      "unit_price": 346.84,
+      "net_amount": 4162.08,
+      "vat_rate": 15,
+      "vat_amount": 624.31,
+      "gross_amount": 4786.39
+    },
+    {
+      "no": 6,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 33.15,
+      "net_amount": 66.3,
+      "vat_rate": 15,
+      "vat_amount": 9.95,
+      "gross_amount": 76.25
+    }
+  ],
+  "qr_payload": "AUTZhdiq2KzYsSDYp9mE2YXYs9iq2YLYqNmEINmE2YTYqtiz2YjZitmCINin2YTYsdmC2YXZiiDYp9mE2YLYp9io2LbYqQIPMzE4MTM5ODkwOTgzNzgzAxQyMDI0LTA5LTI4VDIwOjA4OjMyWgQIMTA1MjcuODIFBzEzNzMuMjA=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.32,
+    "blur_radius": 0.7,
+    "noise_sigma": 6.3,
+    "jpeg_quality": 67
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0111.pdf",
+    "image": "images/inv_ar_0111.jpg"
+  }
+}

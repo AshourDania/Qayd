@@ -1,0 +1,98 @@
+{
+  "id": "inv_ar_0183",
+  "layout": "ocr",
+  "invoice_number": "18765169",
+  "invoice_date": "2025-04-22",
+  "issue_time": "11:49:22",
+  "seller": "شركة الصفوة للتسويق الرقمي",
+  "client": "مصنع الأفق للتسويق الرقمي",
+  "seller_address": {
+    "building": "5926",
+    "street": "شارع التحلية",
+    "district": "حي النميص",
+    "city": "أبها",
+    "postal_code": "13767",
+    "additional": "7384"
+  },
+  "client_address": {
+    "building": "1259",
+    "street": "شارع الستين",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "32212",
+    "additional": "6296"
+  },
+  "seller_tax_id": "331795563318573",
+  "client_tax_id": "348170066615543",
+  "iban": "SA3310232902822700934596",
+  "currency": "SAR",
+  "net_total": 2221.31,
+  "vat_total": 333.2,
+  "gross_total": 2554.51,
+  "items": [
+    {
+      "no": 1,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 2,
+      "unit": "كرتون",
+      "unit_price": 142.82,
+      "net_amount": 285.64,
+      "vat_rate": 15,
+      "vat_amount": 42.85,
+      "gross_amount": 328.49
+    },
+    {
+      "no": 2,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 12,
+      "unit": "علبة",
+      "unit_price": 106.09,
+      "net_amount": 1273.08,
+      "vat_rate": 15,
+      "vat_amount": 190.96,
+      "gross_amount": 1464.04
+    },
+    {
+      "no": 3,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 108.31,
+      "net_amount": 108.31,
+      "vat_rate": 15,
+      "vat_amount": 16.25,
+      "gross_amount": 124.56
+    },
+    {
+      "no": 4,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 554.28,
+      "net_amount": 554.28,
+      "vat_rate": 15,
+      "vat_amount": 83.14,
+      "gross_amount": 637.42
+    }
+  ],
+  "qr_payload": "ATHYtNix2YPYqSDYp9mE2LXZgdmI2Kkg2YTZhNiq2LPZiNmK2YIg2KfZhNix2YLZhdmKAg8zMzE3OTU1NjMzMTg1NzMDFDIwMjUtMDQtMjJUMTE6NDk6MjJaBAcyNTU0LjUxBQYzMzMuMjA=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -2.37,
+    "blur_radius": 1.1,
+    "noise_sigma": 9.1,
+    "resample_factor": 0.73,
+    "jpeg_quality": 51
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0183.pdf",
+    "image": "images/inv_ar_0183.jpg"
+  }
+}

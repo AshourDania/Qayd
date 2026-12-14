@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0150",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "61368",
+  "invoice_date": "2025-05-24",
+  "bill_to": "منيرة سلطان المطيري",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-619225-36962",
+  "currency": "SAR",
+  "subtotal": 2453.22,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 222.41,
+  "total": 2675.63,
+  "balance_due": 2675.63,
+  "net_total": 2453.22,
+  "gross_total": 2675.63,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-4911",
+      "quantity": 1,
+      "rate": 256.82,
+      "amount": 256.82
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-5513",
+      "quantity": 2,
+      "rate": 1098.2,
+      "amount": 2196.4
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.38,
+    "blur_radius": 0.25,
+    "noise_sigma": 3.4,
+    "jpeg_quality": 88
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0150.pdf",
+    "image": "images/inv_ar_0150.jpg"
+  }
+}

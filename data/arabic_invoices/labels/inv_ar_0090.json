@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0090",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "70994",
+  "invoice_date": "2025-07-06",
+  "bill_to": "عبدالله هيفاء الرشيدي",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-779658-83241",
+  "currency": "SAR",
+  "subtotal": 3736.26,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 41.08,
+  "total": 3777.34,
+  "balance_due": 3777.34,
+  "net_total": 3736.26,
+  "gross_total": 3777.34,
+  "items": [
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-1898",
+      "quantity": 6,
+      "rate": 76.5,
+      "amount": 459.0
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-6963",
+      "quantity": 9,
+      "rate": 364.14,
+      "amount": 3277.26
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.27,
+    "blur_radius": 0.8,
+    "noise_sigma": 6.7,
+    "jpeg_quality": 67
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0090.pdf",
+    "image": "images/inv_ar_0090.jpg"
+  }
+}

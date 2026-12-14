@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0072",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "86304",
+  "invoice_date": "2025-09-10",
+  "bill_to": "سلمان إبراهيم السبيعي",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-196369-84774",
+  "currency": "SAR",
+  "subtotal": 4185.78,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 47.53,
+  "total": 4233.31,
+  "balance_due": 4233.31,
+  "net_total": 4185.78,
+  "gross_total": 4233.31,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-5521",
+      "quantity": 1,
+      "rate": 176.59,
+      "amount": 176.59
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-3534",
+      "quantity": 9,
+      "rate": 66.01,
+      "amount": 594.09
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-6827",
+      "quantity": 2,
+      "rate": 1707.55,
+      "amount": 3415.1
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.4,
+    "blur_radius": 0.42,
+    "noise_sigma": 4.3,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0072.pdf",
+    "image": "images/inv_ar_0072.jpg"
+  }
+}

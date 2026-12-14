@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0073",
+  "layout": "ocr",
+  "invoice_number": "36589676",
+  "invoice_date": "2024-01-24",
+  "issue_time": "18:49:40",
+  "seller": "مصنع النخبة للأجهزة الكهربائية وشركاه",
+  "client": "شركة الجزيرة للاستشارات الهندسية وشركاه",
+  "seller_address": {
+    "building": "7476",
+    "street": "شارع صاري",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "17425",
+    "additional": "9589"
+  },
+  "client_address": {
+    "building": "4970",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الدفاع",
+    "city": "المدينة المنورة",
+    "postal_code": "25092",
+    "additional": "6298"
+  },
+  "seller_tax_id": "399813646225173",
+  "client_tax_id": "390864168622783",
+  "iban": "SA3680116655355904259792",
+  "currency": "SAR",
+  "net_total": 44001.72,
+  "vat_total": 6600.26,
+  "gross_total": 50601.98,
+  "items": [
+    {
+      "no": 1,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 22.14,
+      "net_amount": 44.28,
+      "vat_rate": 15,
+      "vat_amount": 6.64,
+      "gross_amount": 50.92
+    },
+    {
+      "no": 2,
+      "description": "تصميم هوية بصرية",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 14652.48,
+      "net_amount": 43957.44,
+      "vat_rate": 15,
+      "vat_amount": 6593.62,
+      "gross_amount": 50551.06
+    }
+  ],
+  "qr_payload": "AUbZhdi12YbYuSDYp9mE2YbYrtio2Kkg2YTZhNij2KzZh9iy2Kkg2KfZhNmD2YfYsdio2KfYptmK2Kkg2YjYtNix2YPYp9mHAg8zOTk4MTM2NDYyMjUxNzMDFDIwMjQtMDEtMjRUMTg6NDk6NDBaBAg1MDYwMS45OAUHNjYwMC4yNg==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.66,
+    "blur_radius": 0.29,
+    "noise_sigma": 3.4,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0073.pdf",
+    "image": "images/inv_ar_0073.jpg"
+  }
+}

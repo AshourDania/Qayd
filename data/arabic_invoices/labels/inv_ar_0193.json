@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0193",
+  "layout": "ocr",
+  "invoice_number": "64922351",
+  "invoice_date": "2024-02-27",
+  "issue_time": "08:19:24",
+  "seller": "مؤسسة القمة للاستشارات الهندسية",
+  "client": "متجر الأصالة للتجارة والتوزيع وشركاه",
+  "seller_address": {
+    "building": "7813",
+    "street": "شارع العروبة",
+    "district": "حي الياسمين",
+    "city": "الرياض",
+    "postal_code": "20112",
+    "additional": "4104"
+  },
+  "client_address": {
+    "building": "5152",
+    "street": "طريق المدينة",
+    "district": "حي المروج",
+    "city": "تبوك",
+    "postal_code": "31530",
+    "additional": "7479"
+  },
+  "seller_tax_id": "300631403526353",
+  "client_tax_id": "360229394694343",
+  "iban": "SA7910723111271285246484",
+  "currency": "SAR",
+  "net_total": 18338.63,
+  "vat_total": 2750.79,
+  "gross_total": 21089.42,
+  "items": [
+    {
+      "no": 1,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 2239.88,
+      "net_amount": 2239.88,
+      "vat_rate": 15,
+      "vat_amount": 335.98,
+      "gross_amount": 2575.86
+    },
+    {
+      "no": 2,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 13708.27,
+      "net_amount": 13708.27,
+      "vat_rate": 15,
+      "vat_amount": 2056.24,
+      "gross_amount": 15764.51
+    },
+    {
+      "no": 3,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 3,
+      "unit": "كرتون",
+      "unit_price": 65.84,
+      "net_amount": 197.52,
+      "vat_rate": 15,
+      "vat_amount": 29.63,
+      "gross_amount": 227.15
+    },
+    {
+      "no": 4,
+      "description": "حبر طابعة أصلي",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 298.3,
+      "net_amount": 596.6,
+      "vat_rate": 15,
+      "vat_amount": 89.49,
+      "gross_amount": 686.09
+    },
+    {
+      "no": 5,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 12,
+      "unit": "كرتون",
+      "unit_price": 133.03,
+      "net_amount": 1596.36,
+      "vat_rate": 15,
+      "vat_amount": 239.45,
+      "gross_amount": 1835.81
+    }
+  ],
+  "qr_payload": "ATvZhdik2LPYs9ipINin2YTZgtmF2Kkg2YTZhNin2LPYqti02KfYsdin2Kog2KfZhNmH2YbYr9iz2YrYqQIPMzAwNjMxNDAzNTI2MzUzAxQyMDI0LTAyLTI3VDA4OjE5OjI0WgQIMjEwODkuNDIFBzI3NTAuNzk=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.06,
+    "blur_radius": 0.23,
+    "noise_sigma": 4.3,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0193.pdf",
+    "image": "images/inv_ar_0193.jpg"
+  }
+}

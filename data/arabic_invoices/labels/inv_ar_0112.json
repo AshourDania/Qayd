@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0112",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "20998",
+  "invoice_date": "2025-07-05",
+  "bill_to": "يوسف سعود الرشيدي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-920011-42133",
+  "currency": "SAR",
+  "subtotal": 1384.11,
+  "discount_rate": 5,
+  "discount": 69.21,
+  "shipping": 148.54,
+  "total": 1463.44,
+  "balance_due": 1463.44,
+  "net_total": 1384.11,
+  "gross_total": 1463.44,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-3057",
+      "quantity": 9,
+      "rate": 153.79,
+      "amount": 1384.11
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.09,
+    "blur_radius": 0.74,
+    "noise_sigma": 7.5,
+    "jpeg_quality": 66
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0112.pdf",
+    "image": "images/inv_ar_0112.jpg"
+  }
+}

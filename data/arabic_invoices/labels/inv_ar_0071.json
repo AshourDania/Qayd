@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0071",
+  "layout": "ocr",
+  "invoice_number": "19447334",
+  "invoice_date": "2024-11-11",
+  "issue_time": "17:18:20",
+  "seller": "مصنع الجزيرة للمقاولات العامة",
+  "client": "مكتب الريادة للتجارة",
+  "seller_address": {
+    "building": "2276",
+    "street": "شارع التحلية",
+    "district": "حي الفيصلية",
+    "city": "الدمام",
+    "postal_code": "14316",
+    "additional": "4784"
+  },
+  "client_address": {
+    "building": "7313",
+    "street": "شارع التحلية",
+    "district": "حي الريان",
+    "city": "بريدة",
+    "postal_code": "28242",
+    "additional": "5075"
+  },
+  "seller_tax_id": "367899405391033",
+  "client_tax_id": "371705865094803",
+  "iban": "SA5480288619576122868528",
+  "currency": "SAR",
+  "net_total": 535.44,
+  "vat_total": 80.32,
+  "gross_total": 615.76,
+  "items": [
+    {
+      "no": 1,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 121.4,
+      "net_amount": 121.4,
+      "vat_rate": 15,
+      "vat_amount": 18.21,
+      "gross_amount": 139.61
+    },
+    {
+      "no": 2,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 414.04,
+      "net_amount": 414.04,
+      "vat_rate": 15,
+      "vat_amount": 62.11,
+      "gross_amount": 476.15
+    }
+  ],
+  "qr_payload": "ATfZhdi12YbYuSDYp9mE2KzYstmK2LHYqSDZhNmE2YXZgtin2YjZhNin2Kog2KfZhNi52KfZhdipAg8zNjc4OTk0MDUzOTEwMzMDFDIwMjQtMTEtMTFUMTc6MTg6MjBaBAY2MTUuNzYFBTgwLjMy",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 0.51,
+    "blur_radius": 1.01,
+    "noise_sigma": 13.8,
+    "jpeg_quality": 50
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0071.pdf",
+    "image": "images/inv_ar_0071.jpg"
+  }
+}

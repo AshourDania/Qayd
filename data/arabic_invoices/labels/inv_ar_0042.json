@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0042",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "31873",
+  "invoice_date": "2025-06-14",
+  "bill_to": "هيفاء نايف السبيعي",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-701790-98358",
+  "currency": "SAR",
+  "subtotal": 5667.74,
+  "discount_rate": 5,
+  "discount": 283.39,
+  "shipping": 28.03,
+  "total": 5412.38,
+  "balance_due": 5412.38,
+  "net_total": 5667.74,
+  "gross_total": 5412.38,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-8034",
+      "quantity": 1,
+      "rate": 56.83,
+      "amount": 56.83
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-5308",
+      "quantity": 5,
+      "rate": 1028.63,
+      "amount": 5143.15
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-9368",
+      "quantity": 2,
+      "rate": 233.88,
+      "amount": 467.76
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.26,
+    "blur_radius": 0.87,
+    "noise_sigma": 6.7,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0042.pdf",
+    "image": "images/inv_ar_0042.jpg"
+  }
+}

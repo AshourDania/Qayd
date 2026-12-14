@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0136",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "44608",
+  "invoice_date": "2025-03-06",
+  "bill_to": "فيصل دانة اليامي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-440404-17505",
+  "currency": "SAR",
+  "subtotal": 7494.12,
+  "discount_rate": 5,
+  "discount": 374.71,
+  "shipping": 34.56,
+  "total": 7153.97,
+  "balance_due": 7153.97,
+  "net_total": 7494.12,
+  "gross_total": 7153.97,
+  "items": [
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-7047",
+      "quantity": 6,
+      "rate": 1249.02,
+      "amount": 7494.12
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.11,
+    "blur_radius": 0.78,
+    "noise_sigma": 7.4,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0136.pdf",
+    "image": "images/inv_ar_0136.jpg"
+  }
+}

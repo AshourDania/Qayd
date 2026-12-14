@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0007",
+  "layout": "ocr",
+  "invoice_number": "22534217",
+  "invoice_date": "2024-03-31",
+  "issue_time": "19:27:00",
+  "seller": "مكتب الدانة للطباعة والنشر",
+  "client": "مجموعة الأصالة للمقاولات العامة المحدودة",
+  "seller_address": {
+    "building": "6085",
+    "street": "شارع التحلية",
+    "district": "حي العوالي",
+    "city": "المدينة المنورة",
+    "postal_code": "15828",
+    "additional": "1400"
+  },
+  "client_address": {
+    "building": "5011",
+    "street": "شارع الخليج",
+    "district": "حي السليمانية",
+    "city": "الرياض",
+    "postal_code": "13386",
+    "additional": "8461"
+  },
+  "seller_tax_id": "329946804436993",
+  "client_tax_id": "357773872148953",
+  "iban": "SA9450936763201632870831",
+  "currency": "SAR",
+  "net_total": 39917.0,
+  "vat_total": 5987.55,
+  "gross_total": 45904.55,
+  "items": [
+    {
+      "no": 1,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 36.01,
+      "net_amount": 72.02,
+      "vat_rate": 15,
+      "vat_amount": 10.8,
+      "gross_amount": 82.82
+    },
+    {
+      "no": 2,
+      "description": "حبر طابعة أصلي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 264.86,
+      "net_amount": 794.58,
+      "vat_rate": 15,
+      "vat_amount": 119.19,
+      "gross_amount": 913.77
+    },
+    {
+      "no": 3,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1365.29,
+      "net_amount": 2730.58,
+      "vat_rate": 15,
+      "vat_amount": 409.59,
+      "gross_amount": 3140.17
+    },
+    {
+      "no": 4,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 1,
+      "unit": "طن",
+      "unit_price": 2936.36,
+      "net_amount": 2936.36,
+      "vat_rate": 15,
+      "vat_amount": 440.45,
+      "gross_amount": 3376.81
+    },
+    {
+      "no": 5,
+      "description": "تصميم هوية بصرية",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 11127.82,
+      "net_amount": 33383.46,
+      "vat_rate": 15,
+      "vat_amount": 5007.52,
+      "gross_amount": 38390.98
+    }
+  ],
+  "qr_payload": "ATHZhdmD2KrYqCDYp9mE2K/Yp9mG2Kkg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixAg8zMjk5NDY4MDQ0MzY5OTMDFDIwMjQtMDMtMzFUMTk6Mjc6MDBaBAg0NTkwNC41NQUHNTk4Ny41NQ==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.24,
+    "blur_radius": 0.86,
+    "noise_sigma": 6.0,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0007.pdf",
+    "image": "images/inv_ar_0007.jpg"
+  }
+}

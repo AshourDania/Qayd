@@ -1,0 +1,65 @@
+{
+  "id": "inv_ar_0040",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "78084",
+  "invoice_date": "2024-07-10",
+  "bill_to": "لمى محمد الحربي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-956800-25806",
+  "currency": "SAR",
+  "subtotal": 15698.22,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 46.18,
+  "total": 15744.4,
+  "balance_due": 15744.4,
+  "net_total": 15698.22,
+  "gross_total": 15744.4,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-6005",
+      "quantity": 1,
+      "rate": 204.94,
+      "amount": 204.94
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-2494",
+      "quantity": 4,
+      "rate": 3860.77,
+      "amount": 15443.08
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-8812",
+      "quantity": 2,
+      "rate": 25.1,
+      "amount": 50.2
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 2.03,
+    "blur_radius": 0.97,
+    "noise_sigma": 9.0,
+    "resample_factor": 0.69,
+    "jpeg_quality": 54
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0040.pdf",
+    "image": "images/inv_ar_0040.jpg"
+  }
+}

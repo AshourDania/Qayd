@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0065",
+  "layout": "ocr",
+  "invoice_number": "87110685",
+  "invoice_date": "2025-06-23",
+  "issue_time": "11:18:05",
+  "seller": "مصنع الجزيرة للمقاولات العامة وشركاه",
+  "client": "مؤسسة التميز للمواد الغذائية المحدودة",
+  "seller_address": {
+    "building": "9041",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الريان",
+    "city": "الدمام",
+    "postal_code": "24037",
+    "additional": "4638"
+  },
+  "client_address": {
+    "building": "3101",
+    "street": "طريق الملك فهد",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "24866",
+    "additional": "8836"
+  },
+  "seller_tax_id": "337333433339523",
+  "client_tax_id": "311179080759573",
+  "iban": "SA7460085627187500369155",
+  "currency": "SAR",
+  "net_total": 1326.34,
+  "vat_total": 198.95,
+  "gross_total": 1525.29,
+  "items": [
+    {
+      "no": 1,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 860.34,
+      "net_amount": 860.34,
+      "vat_rate": 15,
+      "vat_amount": 129.05,
+      "gross_amount": 989.39
+    },
+    {
+      "no": 2,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 20,
+      "unit": "كيس",
+      "unit_price": 23.3,
+      "net_amount": 466.0,
+      "vat_rate": 15,
+      "vat_amount": 69.9,
+      "gross_amount": 535.9
+    }
+  ],
+  "qr_payload": "AUTZhdi12YbYuSDYp9mE2KzYstmK2LHYqSDZhNmE2YXZgtin2YjZhNin2Kog2KfZhNi52KfZhdipINmI2LTYsdmD2KfZhwIPMzM3MzMzNDMzMzM5NTIzAxQyMDI1LTA2LTIzVDExOjE4OjA1WgQHMTUyNS4yOQUGMTk4Ljk1",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.77,
+    "blur_radius": 0.61,
+    "noise_sigma": 5.9,
+    "jpeg_quality": 73
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0065.pdf",
+    "image": "images/inv_ar_0065.jpg"
+  }
+}

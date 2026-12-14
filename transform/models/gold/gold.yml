@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: gold_monthly_vat
+    description: VAT totals per month and currency, from tax invoices.
+    columns:
+      - name: month
+        data_tests: [not_null]
+      - name: vat_amount
+        data_tests: [not_null]
+
+  - name: gold_top_suppliers
+    description: Suppliers ranked by total spend, per currency.
+    columns:
+      - name: supplier
+        data_tests: [not_null]
+
+  - name: gold_extraction_quality
+    description: Share of files the pipeline read correctly, by language and file type.
+    columns:
+      - name: success_rate_pct
+        data_tests: [not_null]

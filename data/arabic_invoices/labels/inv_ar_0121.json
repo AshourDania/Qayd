@@ -1,0 +1,94 @@
+{
+  "id": "inv_ar_0121",
+  "layout": "ocr",
+  "invoice_number": "81760022",
+  "invoice_date": "2025-03-20",
+  "issue_time": "15:26:48",
+  "seller": "مكتب الواحة للمواد الغذائية",
+  "client": "شركة الشروق للمواد الغذائية القابضة",
+  "seller_address": {
+    "building": "3759",
+    "street": "شارع الأمير سلطان",
+    "district": "حي النميص",
+    "city": "أبها",
+    "postal_code": "11367",
+    "additional": "5476"
+  },
+  "client_address": {
+    "building": "8219",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي الشوقية",
+    "city": "مكة المكرمة",
+    "postal_code": "18099",
+    "additional": "1564"
+  },
+  "seller_tax_id": "360041257771183",
+  "client_tax_id": "337274220912413",
+  "iban": "SA2760370816470900633533",
+  "currency": "SAR",
+  "net_total": 47158.01,
+  "vat_total": 7073.71,
+  "gross_total": 54231.72,
+  "items": [
+    {
+      "no": 1,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 4966.26,
+      "net_amount": 4966.26,
+      "vat_rate": 15,
+      "vat_amount": 744.94,
+      "gross_amount": 5711.2
+    },
+    {
+      "no": 2,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 20.39,
+      "net_amount": 20.39,
+      "vat_rate": 15,
+      "vat_amount": 3.06,
+      "gross_amount": 23.45
+    },
+    {
+      "no": 3,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 787.84,
+      "net_amount": 2363.52,
+      "vat_rate": 15,
+      "vat_amount": 354.53,
+      "gross_amount": 2718.05
+    },
+    {
+      "no": 4,
+      "description": "تصميم هوية بصرية",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 13269.28,
+      "net_amount": 39807.84,
+      "vat_rate": 15,
+      "vat_amount": 5971.18,
+      "gross_amount": 45779.02
+    }
+  ],
+  "qr_payload": "ATPZhdmD2KrYqCDYp9mE2YjYp9it2Kkg2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2KkCDzM2MDA0MTI1Nzc3MTE4MwMUMjAyNS0wMy0yMFQxNToyNjo0OFoECDU0MjMxLjcyBQc3MDczLjcx",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 92
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0121.pdf",
+    "image": "images/inv_ar_0121.jpg"
+  }
+}

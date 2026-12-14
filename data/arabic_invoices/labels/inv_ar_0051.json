@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0051",
+  "layout": "ocr",
+  "invoice_number": "46712288",
+  "invoice_date": "2025-01-09",
+  "issue_time": "18:57:21",
+  "seller": "متجر الريادة للخدمات اللوجستية المحدودة",
+  "client": "مؤسسة الرواد للأثاث المكتبي المحدودة",
+  "seller_address": {
+    "building": "3762",
+    "street": "طريق المدينة",
+    "district": "حي العوالي",
+    "city": "المدينة المنورة",
+    "postal_code": "27042",
+    "additional": "2442"
+  },
+  "client_address": {
+    "building": "8105",
+    "street": "شارع صاري",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "24218",
+    "additional": "8029"
+  },
+  "seller_tax_id": "338168460223563",
+  "client_tax_id": "397252175250073",
+  "iban": "SA8055600835058300335421",
+  "currency": "SAR",
+  "net_total": 3661.11,
+  "vat_total": 549.17,
+  "gross_total": 4210.28,
+  "items": [
+    {
+      "no": 1,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 5,
+      "unit": "كيس",
+      "unit_price": 22.51,
+      "net_amount": 112.55,
+      "vat_rate": 15,
+      "vat_amount": 16.88,
+      "gross_amount": 129.43
+    },
+    {
+      "no": 2,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 3,
+      "unit": "رحلة",
+      "unit_price": 190.26,
+      "net_amount": 570.78,
+      "vat_rate": 15,
+      "vat_amount": 85.62,
+      "gross_amount": 656.4
+    },
+    {
+      "no": 3,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 1,
+      "unit": "طن",
+      "unit_price": 2977.78,
+      "net_amount": 2977.78,
+      "vat_rate": 15,
+      "vat_amount": 446.67,
+      "gross_amount": 3424.45
+    }
+  ],
+  "qr_payload": "AUrZhdiq2KzYsSDYp9mE2LHZitin2K/YqSDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2Kkg2KfZhNmF2K3Yr9mI2K/YqQIPMzM4MTY4NDYwMjIzNTYzAxQyMDI1LTAxLTA5VDE4OjU3OjIxWgQHNDIxMC4yOAUGNTQ5LjE3",
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.31,
+    "blur_radius": 0.47,
+    "noise_sigma": 4.8,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0051.pdf",
+    "image": "images/inv_ar_0051.jpg"
+  }
+}

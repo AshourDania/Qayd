@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0143",
+  "layout": "ocr",
+  "invoice_number": "29795314",
+  "invoice_date": "2025-07-14",
+  "issue_time": "14:05:19",
+  "seller": "متجر المستقبل للأثاث المكتبي وشركاه",
+  "client": "مؤسسة السنابل للتقنية",
+  "seller_address": {
+    "building": "6184",
+    "street": "شارع الأمير سلطان",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "24316",
+    "additional": "5305"
+  },
+  "client_address": {
+    "building": "1060",
+    "street": "شارع الخليج",
+    "district": "حي الريان",
+    "city": "بريدة",
+    "postal_code": "31784",
+    "additional": "8361"
+  },
+  "seller_tax_id": "342356778265963",
+  "client_tax_id": "308931992550273",
+  "iban": "SA3680103368296353390550",
+  "currency": "SAR",
+  "net_total": 190.92,
+  "vat_total": 28.64,
+  "gross_total": 219.56,
+  "items": [
+    {
+      "no": 1,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 63.64,
+      "net_amount": 190.92,
+      "vat_rate": 15,
+      "vat_amount": 28.64,
+      "gross_amount": 219.56
+    }
+  ],
+  "qr_payload": "AULZhdiq2KzYsSDYp9mE2YXYs9iq2YLYqNmEINmE2YTYo9ir2KfYqyDYp9mE2YXZg9iq2KjZiiDZiNi02LHZg9in2YcCDzM0MjM1Njc3ODI2NTk2MwMUMjAyNS0wNy0xNFQxNDowNToxOVoEBjIxOS41NgUFMjguNjQ=",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.33,
+    "blur_radius": 0.48,
+    "noise_sigma": 2.5,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0143.pdf",
+    "image": "images/inv_ar_0143.jpg"
+  }
+}

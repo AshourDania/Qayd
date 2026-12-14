@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0104",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "52587",
+  "invoice_date": "2024-09-06",
+  "bill_to": "فيصل يوسف العتيبي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-438869-17279",
+  "currency": "SAR",
+  "subtotal": 13581.47,
+  "discount_rate": 15,
+  "discount": 2037.22,
+  "shipping": 161.26,
+  "total": 11705.51,
+  "balance_due": 11705.51,
+  "net_total": 13581.47,
+  "gross_total": 11705.51,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-8540",
+      "quantity": 3,
+      "rate": 2832.06,
+      "amount": 8496.18
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-5412",
+      "quantity": 8,
+      "rate": 221.68,
+      "amount": 1773.44
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-1718",
+      "quantity": 1,
+      "rate": 3311.85,
+      "amount": 3311.85
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.49,
+    "blur_radius": 0.76,
+    "noise_sigma": 8.2,
+    "jpeg_quality": 69
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0104.pdf",
+    "image": "images/inv_ar_0104.jpg"
+  }
+}

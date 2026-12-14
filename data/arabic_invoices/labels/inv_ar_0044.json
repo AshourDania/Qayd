@@ -1,0 +1,57 @@
+{
+  "id": "inv_ar_0044",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "58790",
+  "invoice_date": "2026-04-08",
+  "bill_to": "خالد راكان القحطاني",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-167603-35919",
+  "currency": "SAR",
+  "subtotal": 3141.92,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 61.56,
+  "total": 3203.48,
+  "balance_due": 3203.48,
+  "net_total": 3141.92,
+  "gross_total": 3203.48,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-3290",
+      "quantity": 2,
+      "rate": 323.13,
+      "amount": 646.26
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-4641",
+      "quantity": 2,
+      "rate": 1247.83,
+      "amount": 2495.66
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -0.84,
+    "blur_radius": 0.91,
+    "noise_sigma": 9.9,
+    "resample_factor": 0.58,
+    "jpeg_quality": 57
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0044.pdf",
+    "image": "images/inv_ar_0044.jpg"
+  }
+}

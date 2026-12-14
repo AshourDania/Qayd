@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0057",
+  "layout": "ocr",
+  "invoice_number": "39522801",
+  "invoice_date": "2026-06-26",
+  "issue_time": "21:14:58",
+  "seller": "متجر القمة للمستلزمات الطبية وشركاه",
+  "client": "متجر النماء للخدمات اللوجستية",
+  "seller_address": {
+    "building": "9529",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الشوقية",
+    "city": "مكة المكرمة",
+    "postal_code": "24629",
+    "additional": "9897"
+  },
+  "client_address": {
+    "building": "7609",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الإسكان",
+    "city": "بريدة",
+    "postal_code": "18248",
+    "additional": "4495"
+  },
+  "seller_tax_id": "364842294057203",
+  "client_tax_id": "325909479851583",
+  "iban": "SA3145554398780157399305",
+  "currency": "SAR",
+  "net_total": 7327.91,
+  "vat_total": 1099.19,
+  "gross_total": 8427.1,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 59.02,
+      "net_amount": 59.02,
+      "vat_rate": 15,
+      "vat_amount": 8.85,
+      "gross_amount": 67.87
+    },
+    {
+      "no": 2,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 7013.1,
+      "net_amount": 7013.1,
+      "vat_rate": 15,
+      "vat_amount": 1051.97,
+      "gross_amount": 8065.07
+    },
+    {
+      "no": 3,
+      "description": "حبر طابعة أصلي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 255.79,
+      "net_amount": 255.79,
+      "vat_rate": 15,
+      "vat_amount": 38.37,
+      "gross_amount": 294.16
+    }
+  ],
+  "qr_payload": "AULZhdiq2KzYsSDYp9mE2YLZhdipINmE2YTZhdiz2KrZhNiy2YXYp9iqINin2YTYt9io2YrYqSDZiNi02LHZg9in2YcCDzM2NDg0MjI5NDA1NzIwMwMUMjAyNi0wNi0yNlQyMToxNDo1OFoEBzg0MjcuMTAFBzEwOTkuMTk=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.41,
+    "blur_radius": 0.4,
+    "noise_sigma": 4.9,
+    "jpeg_quality": 88
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0057.pdf",
+    "image": "images/inv_ar_0057.jpg"
+  }
+}

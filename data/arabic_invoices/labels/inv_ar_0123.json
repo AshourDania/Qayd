@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0123",
+  "layout": "ocr",
+  "invoice_number": "17257686",
+  "invoice_date": "2024-09-29",
+  "issue_time": "13:11:40",
+  "seller": "متجر الجزيرة للطباعة والنشر القابضة",
+  "client": "شركة الجزيرة للتجارة وشركاه",
+  "seller_address": {
+    "building": "4644",
+    "street": "طريق المدينة",
+    "district": "حي السيح",
+    "city": "المدينة المنورة",
+    "postal_code": "28087",
+    "additional": "6269"
+  },
+  "client_address": {
+    "building": "8247",
+    "street": "شارع صاري",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "13117",
+    "additional": "9055"
+  },
+  "seller_tax_id": "357432630397523",
+  "client_tax_id": "345086403553383",
+  "iban": "SA4315302321298338167423",
+  "currency": "SAR",
+  "net_total": 11815.88,
+  "vat_total": 1772.38,
+  "gross_total": 13588.26,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 10,
+      "unit": "علبة",
+      "unit_price": 89.06,
+      "net_amount": 890.6,
+      "vat_rate": 15,
+      "vat_amount": 133.59,
+      "gross_amount": 1024.19
+    },
+    {
+      "no": 2,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 67.79,
+      "net_amount": 67.79,
+      "vat_rate": 15,
+      "vat_amount": 10.17,
+      "gross_amount": 77.96
+    },
+    {
+      "no": 3,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 6706.18,
+      "net_amount": 6706.18,
+      "vat_rate": 15,
+      "vat_amount": 1005.93,
+      "gross_amount": 7712.11
+    },
+    {
+      "no": 4,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 1037.83,
+      "net_amount": 3113.49,
+      "vat_rate": 15,
+      "vat_amount": 467.02,
+      "gross_amount": 3580.51
+    },
+    {
+      "no": 5,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1037.82,
+      "net_amount": 1037.82,
+      "vat_rate": 15,
+      "vat_amount": 155.67,
+      "gross_amount": 1193.49
+    }
+  ],
+  "qr_payload": "AULZhdiq2KzYsSDYp9mE2KzYstmK2LHYqSDZhNmE2LfYqNin2LnYqSDZiNin2YTZhti02LEg2KfZhNmC2KfYqNi22KkCDzM1NzQzMjYzMDM5NzUyMwMUMjAyNC0wOS0yOVQxMzoxMTo0MFoECDEzNTg4LjI2BQcxNzcyLjM4",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.66,
+    "blur_radius": 0.33,
+    "noise_sigma": 4.5,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0123.pdf",
+    "image": "images/inv_ar_0123.jpg"
+  }
+}

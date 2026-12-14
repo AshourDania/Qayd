@@ -1,0 +1,53 @@
+{
+  "id": "inv_ar_0056",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "23432",
+  "invoice_date": "2025-02-13",
+  "bill_to": "إبراهيم لطيفة المطيري",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-826596-97096",
+  "currency": "SAR",
+  "subtotal": 3074.95,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 99.29,
+  "total": 3174.24,
+  "balance_due": 3174.24,
+  "net_total": 3074.95,
+  "gross_total": 3174.24,
+  "items": [
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-2016",
+      "quantity": 5,
+      "rate": 575.71,
+      "amount": 2878.55
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-9866",
+      "quantity": 5,
+      "rate": 39.28,
+      "amount": 196.4
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 95
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0056.pdf",
+    "image": "images/inv_ar_0056.jpg"
+  }
+}

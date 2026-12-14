@@ -1,0 +1,65 @@
+{
+  "id": "inv_ar_0003",
+  "layout": "ocr",
+  "invoice_number": "39557077",
+  "invoice_date": "2026-01-13",
+  "issue_time": "21:51:19",
+  "seller": "مؤسسة النخبة للخدمات اللوجستية وشركاه",
+  "client": "شركة الريادة للتجارة والتوزيع القابضة",
+  "seller_address": {
+    "building": "2163",
+    "street": "شارع الثلاثين",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "12929",
+    "additional": "4750"
+  },
+  "client_address": {
+    "building": "1514",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي الروضة",
+    "city": "جدة",
+    "postal_code": "27847",
+    "additional": "4899"
+  },
+  "seller_tax_id": "378248963834653",
+  "client_tax_id": "378713315098393",
+  "iban": "SA1540738299737631165667",
+  "currency": "SAR",
+  "net_total": 4746.85,
+  "vat_total": 712.03,
+  "gross_total": 5458.88,
+  "items": [
+    {
+      "no": 1,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 4746.85,
+      "net_amount": 4746.85,
+      "vat_rate": 15,
+      "vat_amount": 712.03,
+      "gross_amount": 5458.88
+    }
+  ],
+  "qr_payload": "AUbZhdik2LPYs9ipINin2YTZhtiu2KjYqSDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2Kkg2YjYtNix2YPYp9mHAg8zNzgyNDg5NjM4MzQ2NTMDFDIwMjYtMDEtMTNUMjE6NTE6MTlaBAc1NDU4Ljg4BQY3MTIuMDM=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -2.53,
+    "blur_radius": 1.13,
+    "noise_sigma": 13.3,
+    "resample_factor": 0.75,
+    "jpeg_quality": 50
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0003.pdf",
+    "image": "images/inv_ar_0003.jpg"
+  }
+}

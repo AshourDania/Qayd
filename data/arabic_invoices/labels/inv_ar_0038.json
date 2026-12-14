@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0038",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "69113",
+  "invoice_date": "2026-03-06",
+  "bill_to": "عبدالرحمن ريم الحربي",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2026-243167-35575",
+  "currency": "SAR",
+  "subtotal": 36582.96,
+  "discount_rate": 5,
+  "discount": 1829.15,
+  "shipping": 47.97,
+  "total": 34801.78,
+  "balance_due": 34801.78,
+  "net_total": 36582.96,
+  "gross_total": 34801.78,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-9804",
+      "quantity": 7,
+      "rate": 4636.17,
+      "amount": 32453.19
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-9022",
+      "quantity": 3,
+      "rate": 1376.59,
+      "amount": 4129.77
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -1.66,
+    "blur_radius": 1.04,
+    "noise_sigma": 12.7,
+    "jpeg_quality": 53
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0038.pdf",
+    "image": "images/inv_ar_0038.jpg"
+  }
+}

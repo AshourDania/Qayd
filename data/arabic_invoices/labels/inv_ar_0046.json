@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0046",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "97821",
+  "invoice_date": "2024-03-07",
+  "bill_to": "سارة لمى الحربي",
+  "ship_to": "جدة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-319869-42707",
+  "currency": "SAR",
+  "subtotal": 28224.0,
+  "discount_rate": 15,
+  "discount": 4233.6,
+  "shipping": 223.05,
+  "total": 24213.45,
+  "balance_due": 24213.45,
+  "net_total": 28224.0,
+  "gross_total": 24213.45,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-3304",
+      "quantity": 2,
+      "rate": 13271.91,
+      "amount": 26543.82
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-4899",
+      "quantity": 6,
+      "rate": 171.62,
+      "amount": 1029.72
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-3750",
+      "quantity": 6,
+      "rate": 108.41,
+      "amount": 650.46
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.62,
+    "blur_radius": 0.83,
+    "noise_sigma": 5.9,
+    "jpeg_quality": 67
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0046.pdf",
+    "image": "images/inv_ar_0046.jpg"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0037",
+  "layout": "ocr",
+  "invoice_number": "33414716",
+  "invoice_date": "2025-03-28",
+  "issue_time": "15:23:25",
+  "seller": "مصنع الوفاء للتجارة والتوزيع وشركاه",
+  "client": "مؤسسة القمة للتجارة القابضة",
+  "seller_address": {
+    "building": "3623",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي الصفراء",
+    "city": "بريدة",
+    "postal_code": "24971",
+    "additional": "8570"
+  },
+  "client_address": {
+    "building": "7636",
+    "street": "شارع صاري",
+    "district": "حي العوالي",
+    "city": "المدينة المنورة",
+    "postal_code": "17107",
+    "additional": "8080"
+  },
+  "seller_tax_id": "311254573875713",
+  "client_tax_id": "377514010512383",
+  "iban": "SA9050093796603341918255",
+  "currency": "SAR",
+  "net_total": 10009.32,
+  "vat_total": 1501.4,
+  "gross_total": 11510.72,
+  "items": [
+    {
+      "no": 1,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 3,
+      "unit": "طن",
+      "unit_price": 3336.44,
+      "net_amount": 10009.32,
+      "vat_rate": 15,
+      "vat_amount": 1501.4,
+      "gross_amount": 11510.72
+    }
+  ],
+  "qr_payload": "AULZhdi12YbYuSDYp9mE2YjZgdin2KEg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuSDZiNi02LHZg9in2YcCDzMxMTI1NDU3Mzg3NTcxMwMUMjAyNS0wMy0yOFQxNToyMzoyNVoECDExNTEwLjcyBQcxNTAxLjQw",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.65,
+    "blur_radius": 0.4,
+    "noise_sigma": 4.0,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0037.pdf",
+    "image": "images/inv_ar_0037.jpg"
+  }
+}

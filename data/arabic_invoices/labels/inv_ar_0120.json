@@ -1,0 +1,69 @@
+{
+  "id": "inv_ar_0120",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "66633",
+  "invoice_date": "2026-07-01",
+  "bill_to": "شهد لطيفة العسيري",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-832453-84529",
+  "currency": "SAR",
+  "subtotal": 101501.55,
+  "discount_rate": 10,
+  "discount": 10150.16,
+  "shipping": 73.55,
+  "total": 91424.94,
+  "balance_due": 91424.94,
+  "net_total": 101501.55,
+  "gross_total": 91424.94,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-1640",
+      "quantity": 8,
+      "rate": 7792.35,
+      "amount": 62338.8
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-8476",
+      "quantity": 2,
+      "rate": 84.7,
+      "amount": 169.4
+    },
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-5873",
+      "quantity": 6,
+      "rate": 815.3,
+      "amount": 4891.8
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-3869",
+      "quantity": 7,
+      "rate": 4871.65,
+      "amount": 34101.55
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 91
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0120.pdf",
+    "image": "images/inv_ar_0120.jpg"
+  }
+}

@@ -1,0 +1,17 @@
+# dbt project: turns the bronze table into clean (silver) and
+# business-ready (gold) tables inside the warehouse.
+name: invoice_etl
+version: "1.0.0"
+profile: invoice_etl
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  invoice_etl:
+    silver:
+      +schema: silver
+      +materialized: table
+    gold:
+      +schema: gold
+      +materialized: table

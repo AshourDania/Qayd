@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0169",
+  "layout": "ocr",
+  "invoice_number": "46980400",
+  "invoice_date": "2024-07-31",
+  "issue_time": "08:23:01",
+  "seller": "مكتب الصفوة للتجارة والتوزيع",
+  "client": "مؤسسة الريادة للأثاث المكتبي",
+  "seller_address": {
+    "building": "4255",
+    "street": "شارع الثلاثين",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "24410",
+    "additional": "3833"
+  },
+  "client_address": {
+    "building": "6098",
+    "street": "شارع الستين",
+    "district": "حي السليمانية",
+    "city": "الرياض",
+    "postal_code": "22491",
+    "additional": "2928"
+  },
+  "seller_tax_id": "351843905529583",
+  "client_tax_id": "306601382412703",
+  "iban": "SA2045791971112125902035",
+  "currency": "SAR",
+  "net_total": 1965.8,
+  "vat_total": 294.87,
+  "gross_total": 2260.67,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 20,
+      "unit": "علبة",
+      "unit_price": 98.29,
+      "net_amount": 1965.8,
+      "vat_rate": 15,
+      "vat_amount": 294.87,
+      "gross_amount": 2260.67
+    }
+  ],
+  "qr_payload": "ATXZhdmD2KrYqCDYp9mE2LXZgdmI2Kkg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuQIPMzUxODQzOTA1NTI5NTgzAxQyMDI0LTA3LTMxVDA4OjIzOjAxWgQHMjI2MC42NwUGMjk0Ljg3",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.06,
+    "blur_radius": 0.61,
+    "noise_sigma": 6.1,
+    "jpeg_quality": 70
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0169.pdf",
+    "image": "images/inv_ar_0169.jpg"
+  }
+}

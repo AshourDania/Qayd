@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0159",
+  "layout": "ocr",
+  "invoice_number": "20676603",
+  "invoice_date": "2025-08-11",
+  "issue_time": "21:34:29",
+  "seller": "مصنع الوفاء للتجارة والتوزيع وشركاه",
+  "client": "مكتب السنابل للتقنية القابضة",
+  "seller_address": {
+    "building": "6145",
+    "street": "شارع الأمير سلطان",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "16891",
+    "additional": "5227"
+  },
+  "client_address": {
+    "building": "5252",
+    "street": "شارع الخليج",
+    "district": "حي الشاطئ",
+    "city": "الدمام",
+    "postal_code": "18452",
+    "additional": "3858"
+  },
+  "seller_tax_id": "345449014954273",
+  "client_tax_id": "370707057836093",
+  "iban": "SA3420903102879508304405",
+  "currency": "SAR",
+  "net_total": 5715.15,
+  "vat_total": 857.27,
+  "gross_total": 6572.42,
+  "items": [
+    {
+      "no": 1,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1096.73,
+      "net_amount": 2193.46,
+      "vat_rate": 15,
+      "vat_amount": 329.02,
+      "gross_amount": 2522.48
+    },
+    {
+      "no": 2,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 982.77,
+      "net_amount": 982.77,
+      "vat_rate": 15,
+      "vat_amount": 147.42,
+      "gross_amount": 1130.19
+    },
+    {
+      "no": 3,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1240.68,
+      "net_amount": 2481.36,
+      "vat_rate": 15,
+      "vat_amount": 372.2,
+      "gross_amount": 2853.56
+    },
+    {
+      "no": 4,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 4,
+      "unit": "كيس",
+      "unit_price": 14.39,
+      "net_amount": 57.56,
+      "vat_rate": 15,
+      "vat_amount": 8.63,
+      "gross_amount": 66.19
+    }
+  ],
+  "qr_payload": "AULZhdi12YbYuSDYp9mE2YjZgdin2KEg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuSDZiNi02LHZg9in2YcCDzM0NTQ0OTAxNDk1NDI3MwMUMjAyNS0wOC0xMVQyMTozNDoyOVoEBzY1NzIuNDIFBjg1Ny4yNw==",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.14,
+    "blur_radius": 0.67,
+    "noise_sigma": 6.4,
+    "jpeg_quality": 76
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0159.pdf",
+    "image": "images/inv_ar_0159.jpg"
+  }
+}

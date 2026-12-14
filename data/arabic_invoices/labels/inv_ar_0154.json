@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0154",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "68258",
+  "invoice_date": "2024-07-23",
+  "bill_to": "عبدالله ريم الزهراني",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2024-858188-70076",
+  "currency": "SAR",
+  "subtotal": 41881.33,
+  "discount_rate": 10,
+  "discount": 4188.13,
+  "shipping": 86.15,
+  "total": 37779.35,
+  "balance_due": 37779.35,
+  "net_total": 41881.33,
+  "gross_total": 37779.35,
+  "items": [
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-2758",
+      "quantity": 7,
+      "rate": 5337.09,
+      "amount": 37359.63
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-7960",
+      "quantity": 8,
+      "rate": 54.18,
+      "amount": 433.44
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-8488",
+      "quantity": 3,
+      "rate": 433.56,
+      "amount": 1300.68
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-1180",
+      "quantity": 2,
+      "rate": 1393.79,
+      "amount": 2787.58
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.44,
+    "blur_radius": 0.3,
+    "noise_sigma": 4.3,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0154.pdf",
+    "image": "images/inv_ar_0154.jpg"
+  }
+}

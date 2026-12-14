@@ -1,0 +1,73 @@
+{
+  "id": "inv_ar_0186",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "87854",
+  "invoice_date": "2024-11-07",
+  "bill_to": "فهد عبدالرحمن الجهني",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2024-250776-73036",
+  "currency": "SAR",
+  "subtotal": 14341.32,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 231.92,
+  "total": 14573.24,
+  "balance_due": 14573.24,
+  "net_total": 14341.32,
+  "gross_total": 14573.24,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-9548",
+      "quantity": 5,
+      "rate": 104.06,
+      "amount": 520.3
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-8667",
+      "quantity": 7,
+      "rate": 1472.49,
+      "amount": 10307.43
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-5915",
+      "quantity": 6,
+      "rate": 504.18,
+      "amount": 3025.08
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-6105",
+      "quantity": 1,
+      "rate": 488.51,
+      "amount": 488.51
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 3.71,
+    "blur_radius": 1.04,
+    "noise_sigma": 13.7,
+    "resample_factor": 0.58,
+    "jpeg_quality": 58
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0186.pdf",
+    "image": "images/inv_ar_0186.jpg"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0128",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "55653",
+  "invoice_date": "2026-02-10",
+  "bill_to": "منيرة منيرة القحطاني",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-396080-35571",
+  "currency": "SAR",
+  "subtotal": 1741.49,
+  "discount_rate": 10,
+  "discount": 174.15,
+  "shipping": 94.29,
+  "total": 1661.63,
+  "balance_due": 1661.63,
+  "net_total": 1741.49,
+  "gross_total": 1661.63,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-3933",
+      "quantity": 1,
+      "rate": 112.7,
+      "amount": 112.7
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-5900",
+      "quantity": 8,
+      "rate": 168.21,
+      "amount": 1345.68
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-9977",
+      "quantity": 3,
+      "rate": 94.37,
+      "amount": 283.11
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.29,
+    "blur_radius": 0.69,
+    "noise_sigma": 5.8,
+    "jpeg_quality": 76
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0128.pdf",
+    "image": "images/inv_ar_0128.jpg"
+  }
+}

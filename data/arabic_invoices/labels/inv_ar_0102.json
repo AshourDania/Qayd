@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0102",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "98291",
+  "invoice_date": "2025-04-13",
+  "bill_to": "أمل تركي المطيري",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-299800-44891",
+  "currency": "SAR",
+  "subtotal": 4275.4,
+  "discount_rate": 20,
+  "discount": 855.08,
+  "shipping": 231.2,
+  "total": 3651.52,
+  "balance_due": 3651.52,
+  "net_total": 4275.4,
+  "gross_total": 3651.52,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-5262",
+      "quantity": 7,
+      "rate": 147.42,
+      "amount": 1031.94
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-7028",
+      "quantity": 3,
+      "rate": 506.87,
+      "amount": 1520.61
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-2922",
+      "quantity": 3,
+      "rate": 114.99,
+      "amount": 344.97
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-8129",
+      "quantity": 1,
+      "rate": 1377.88,
+      "amount": 1377.88
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.42,
+    "blur_radius": 0.28,
+    "noise_sigma": 4.1,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0102.pdf",
+    "image": "images/inv_ar_0102.jpg"
+  }
+}

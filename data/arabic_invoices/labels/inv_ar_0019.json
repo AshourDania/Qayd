@@ -1,0 +1,94 @@
+{
+  "id": "inv_ar_0019",
+  "layout": "ocr",
+  "invoice_number": "96629889",
+  "invoice_date": "2025-04-16",
+  "issue_time": "16:35:53",
+  "seller": "متجر القمة للمقاولات العامة القابضة",
+  "client": "متجر النخبة للأثاث المكتبي",
+  "seller_address": {
+    "building": "4871",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الشوقية",
+    "city": "مكة المكرمة",
+    "postal_code": "19387",
+    "additional": "4232"
+  },
+  "client_address": {
+    "building": "3504",
+    "street": "شارع صاري",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "16804",
+    "additional": "9095"
+  },
+  "seller_tax_id": "397516136968163",
+  "client_tax_id": "345352181883553",
+  "iban": "SA1955997995527177449058",
+  "currency": "SAR",
+  "net_total": 16978.73,
+  "vat_total": 2546.81,
+  "gross_total": 19525.54,
+  "items": [
+    {
+      "no": 1,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 5425.15,
+      "net_amount": 16275.45,
+      "vat_rate": 15,
+      "vat_amount": 2441.32,
+      "gross_amount": 18716.77
+    },
+    {
+      "no": 2,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 4,
+      "unit": "علبة",
+      "unit_price": 25.82,
+      "net_amount": 103.28,
+      "vat_rate": 15,
+      "vat_amount": 15.49,
+      "gross_amount": 118.77
+    },
+    {
+      "no": 3,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 3,
+      "unit": "رحلة",
+      "unit_price": 165.64,
+      "net_amount": 496.92,
+      "vat_rate": 15,
+      "vat_amount": 74.54,
+      "gross_amount": 571.46
+    },
+    {
+      "no": 4,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 34.36,
+      "net_amount": 103.08,
+      "vat_rate": 15,
+      "vat_amount": 15.46,
+      "gross_amount": 118.54
+    }
+  ],
+  "qr_payload": "AULZhdiq2KzYsSDYp9mE2YLZhdipINmE2YTZhdmC2KfZiNmE2KfYqiDYp9mE2LnYp9mF2Kkg2KfZhNmC2KfYqNi22KkCDzM5NzUxNjEzNjk2ODE2MwMUMjAyNS0wNC0xNlQxNjozNTo1M1oECDE5NTI1LjU0BQcyNTQ2Ljgx",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 92
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0019.pdf",
+    "image": "images/inv_ar_0019.jpg"
+  }
+}

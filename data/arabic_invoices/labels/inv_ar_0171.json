@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0171",
+  "layout": "ocr",
+  "invoice_number": "63149397",
+  "invoice_date": "2024-02-14",
+  "issue_time": "15:51:39",
+  "seller": "مصنع الوفاء للمستلزمات الطبية القابضة",
+  "client": "متجر الفجر للتسويق الرقمي",
+  "seller_address": {
+    "building": "8546",
+    "street": "طريق الملك فهد",
+    "district": "حي الشوقية",
+    "city": "مكة المكرمة",
+    "postal_code": "17566",
+    "additional": "3819"
+  },
+  "client_address": {
+    "building": "6038",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الشاطئ",
+    "city": "الدمام",
+    "postal_code": "18739",
+    "additional": "4331"
+  },
+  "seller_tax_id": "381664969028243",
+  "client_tax_id": "398392250142573",
+  "iban": "SA4350132850725178637673",
+  "currency": "SAR",
+  "net_total": 1454.36,
+  "vat_total": 218.15,
+  "gross_total": 1672.51,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 5,
+      "unit": "كرتون",
+      "unit_price": 114.28,
+      "net_amount": 571.4,
+      "vat_rate": 15,
+      "vat_amount": 85.71,
+      "gross_amount": 657.11
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 2,
+      "unit": "لفة",
+      "unit_price": 402.87,
+      "net_amount": 805.74,
+      "vat_rate": 15,
+      "vat_amount": 120.86,
+      "gross_amount": 926.6
+    },
+    {
+      "no": 3,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 2,
+      "unit": "علبة",
+      "unit_price": 38.61,
+      "net_amount": 77.22,
+      "vat_rate": 15,
+      "vat_amount": 11.58,
+      "gross_amount": 88.8
+    }
+  ],
+  "qr_payload": "AUbZhdi12YbYuSDYp9mE2YjZgdin2KEg2YTZhNmF2LPYqtmE2LLZhdin2Kog2KfZhNi32KjZitipINin2YTZgtin2KjYttipAg8zODE2NjQ5NjkwMjgyNDMDFDIwMjQtMDItMTRUMTU6NTE6MzlaBAcxNjcyLjUxBQYyMTguMTU=",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.14,
+    "blur_radius": 0.7,
+    "noise_sigma": 7.4,
+    "jpeg_quality": 76
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0171.pdf",
+    "image": "images/inv_ar_0171.jpg"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0107",
+  "layout": "ocr",
+  "invoice_number": "77575794",
+  "invoice_date": "2025-12-11",
+  "issue_time": "15:44:27",
+  "seller": "شركة البيان للأجهزة الكهربائية",
+  "client": "مصنع القمة للتسويق الرقمي",
+  "seller_address": {
+    "building": "2043",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي الياسمين",
+    "city": "الرياض",
+    "postal_code": "14734",
+    "additional": "4714"
+  },
+  "client_address": {
+    "building": "4671",
+    "street": "شارع الخليج",
+    "district": "حي الصفا",
+    "city": "جدة",
+    "postal_code": "22151",
+    "additional": "6820"
+  },
+  "seller_tax_id": "329341722329713",
+  "client_tax_id": "367433800545223",
+  "iban": "SA7510842891077119918081",
+  "currency": "SAR",
+  "net_total": 9231.4,
+  "vat_total": 1384.72,
+  "gross_total": 10616.12,
+  "items": [
+    {
+      "no": 1,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 1201.66,
+      "net_amount": 3604.98,
+      "vat_rate": 15,
+      "vat_amount": 540.75,
+      "gross_amount": 4145.73
+    },
+    {
+      "no": 2,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 2,
+      "unit": "رحلة",
+      "unit_price": 692.25,
+      "net_amount": 1384.5,
+      "vat_rate": 15,
+      "vat_amount": 207.68,
+      "gross_amount": 1592.18
+    },
+    {
+      "no": 3,
+      "description": "حبر طابعة أصلي",
+      "quantity": 4,
+      "unit": "حبة",
+      "unit_price": 465.53,
+      "net_amount": 1862.12,
+      "vat_rate": 15,
+      "vat_amount": 279.32,
+      "gross_amount": 2141.44
+    },
+    {
+      "no": 4,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 20,
+      "unit": "علبة",
+      "unit_price": 35.62,
+      "net_amount": 712.4,
+      "vat_rate": 15,
+      "vat_amount": 106.86,
+      "gross_amount": 819.26
+    },
+    {
+      "no": 5,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 2,
+      "unit": "لفة",
+      "unit_price": 833.7,
+      "net_amount": 1667.4,
+      "vat_rate": 15,
+      "vat_amount": 250.11,
+      "gross_amount": 1917.51
+    }
+  ],
+  "qr_payload": "ATnYtNix2YPYqSDYp9mE2KjZitin2YYg2YTZhNij2KzZh9iy2Kkg2KfZhNmD2YfYsdio2KfYptmK2KkCDzMyOTM0MTcyMjMyOTcxMwMUMjAyNS0xMi0xMVQxNTo0NDoyN1oECDEwNjE2LjEyBQcxMzg0Ljcy",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.64,
+    "blur_radius": 0.24,
+    "noise_sigma": 2.0,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0107.pdf",
+    "image": "images/inv_ar_0107.jpg"
+  }
+}

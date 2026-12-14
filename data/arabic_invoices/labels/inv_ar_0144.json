@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0144",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "81399",
+  "invoice_date": "2024-07-22",
+  "bill_to": "سلطان لمى الخالدي",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-800144-47998",
+  "currency": "SAR",
+  "subtotal": 268.72,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 131.66,
+  "total": 400.38,
+  "balance_due": 400.38,
+  "net_total": 268.72,
+  "gross_total": 400.38,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-7738",
+      "quantity": 1,
+      "rate": 268.72,
+      "amount": 268.72
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 1.16,
+    "blur_radius": 1.29,
+    "noise_sigma": 11.5,
+    "jpeg_quality": 58
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0144.pdf",
+    "image": "images/inv_ar_0144.jpg"
+  }
+}

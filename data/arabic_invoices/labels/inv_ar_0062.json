@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0062",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "99701",
+  "invoice_date": "2026-07-17",
+  "bill_to": "دانة سعود اليامي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-286040-72373",
+  "currency": "SAR",
+  "subtotal": 722.68,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 62.55,
+  "total": 785.23,
+  "balance_due": 785.23,
+  "net_total": 722.68,
+  "gross_total": 785.23,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-2778",
+      "quantity": 7,
+      "rate": 103.24,
+      "amount": 722.68
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 1.43,
+    "blur_radius": 1.12,
+    "noise_sigma": 11.1,
+    "jpeg_quality": 62
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0062.pdf",
+    "image": "images/inv_ar_0062.jpg"
+  }
+}

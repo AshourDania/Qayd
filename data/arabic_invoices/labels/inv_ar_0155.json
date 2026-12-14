@@ -1,0 +1,87 @@
+{
+  "id": "inv_ar_0155",
+  "layout": "ocr",
+  "invoice_number": "84687900",
+  "invoice_date": "2025-01-04",
+  "issue_time": "17:45:59",
+  "seller": "مكتب الشروق للأجهزة الكهربائية",
+  "client": "متجر الجزيرة للمستلزمات الطبية وشركاه",
+  "seller_address": {
+    "building": "4206",
+    "street": "شارع الستين",
+    "district": "حي السيح",
+    "city": "المدينة المنورة",
+    "postal_code": "25336",
+    "additional": "5687"
+  },
+  "client_address": {
+    "building": "4296",
+    "street": "شارع الثلاثين",
+    "district": "حي العوالي",
+    "city": "المدينة المنورة",
+    "postal_code": "25223",
+    "additional": "9659"
+  },
+  "seller_tax_id": "375331266109413",
+  "client_tax_id": "301759025176293",
+  "iban": "SA5430190130205698152873",
+  "currency": "SAR",
+  "net_total": 1912.57,
+  "vat_total": 286.89,
+  "gross_total": 2199.46,
+  "items": [
+    {
+      "no": 1,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 183.7,
+      "net_amount": 183.7,
+      "vat_rate": 15,
+      "vat_amount": 27.56,
+      "gross_amount": 211.26
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 512.07,
+      "net_amount": 512.07,
+      "vat_rate": 15,
+      "vat_amount": 76.81,
+      "gross_amount": 588.88
+    },
+    {
+      "no": 3,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 20,
+      "unit": "كيس",
+      "unit_price": 60.84,
+      "net_amount": 1216.8,
+      "vat_rate": 15,
+      "vat_amount": 182.52,
+      "gross_amount": 1399.32
+    }
+  ],
+  "qr_payload": "ATnZhdmD2KrYqCDYp9mE2LTYsdmI2YIg2YTZhNij2KzZh9iy2Kkg2KfZhNmD2YfYsdio2KfYptmK2KkCDzM3NTMzMTI2NjEwOTQxMwMUMjAyNS0wMS0wNFQxNzo0NTo1OVoEBzIxOTkuNDYFBjI4Ni44OQ==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": -3.37,
+    "blur_radius": 1.29,
+    "noise_sigma": 12.0,
+    "resample_factor": 0.71,
+    "jpeg_quality": 59
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0155.pdf",
+    "image": "images/inv_ar_0155.jpg"
+  }
+}

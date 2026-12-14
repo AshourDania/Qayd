@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0015",
+  "layout": "ocr",
+  "invoice_number": "62958901",
+  "invoice_date": "2025-01-24",
+  "issue_time": "17:16:43",
+  "seller": "متجر الصفوة للطباعة والنشر",
+  "client": "متجر النخبة للأجهزة الكهربائية القابضة",
+  "seller_address": {
+    "building": "5332",
+    "street": "شارع الأمير ماجد",
+    "district": "حي العليا",
+    "city": "الرياض",
+    "postal_code": "25902",
+    "additional": "7038"
+  },
+  "client_address": {
+    "building": "7242",
+    "street": "شارع صاري",
+    "district": "حي الريان",
+    "city": "الدمام",
+    "postal_code": "14550",
+    "additional": "4830"
+  },
+  "seller_tax_id": "314562328588423",
+  "client_tax_id": "347451712368513",
+  "iban": "SA4555098593174612004711",
+  "currency": "SAR",
+  "net_total": 1398.54,
+  "vat_total": 209.78,
+  "gross_total": 1608.32,
+  "items": [
+    {
+      "no": 1,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 2,
+      "unit": "رحلة",
+      "unit_price": 699.27,
+      "net_amount": 1398.54,
+      "vat_rate": 15,
+      "vat_amount": 209.78,
+      "gross_amount": 1608.32
+    }
+  ],
+  "qr_payload": "ATHZhdiq2KzYsSDYp9mE2LXZgdmI2Kkg2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixAg8zMTQ1NjIzMjg1ODg0MjMDFDIwMjUtMDEtMjRUMTc6MTY6NDNaBAcxNjA4LjMyBQYyMDkuNzg=",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.67,
+    "blur_radius": 0.38,
+    "noise_sigma": 2.7,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0015.pdf",
+    "image": "images/inv_ar_0015.jpg"
+  }
+}

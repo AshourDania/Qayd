@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0106",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "84636",
+  "invoice_date": "2025-01-25",
+  "bill_to": "منيرة عبدالرحمن العنزي",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-207650-92629",
+  "currency": "SAR",
+  "subtotal": 9795.87,
+  "discount_rate": 10,
+  "discount": 979.59,
+  "shipping": 72.02,
+  "total": 8888.3,
+  "balance_due": 8888.3,
+  "net_total": 9795.87,
+  "gross_total": 8888.3,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-3721",
+      "quantity": 7,
+      "rate": 1287.27,
+      "amount": 9010.89
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-8295",
+      "quantity": 3,
+      "rate": 95.18,
+      "amount": 285.54
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-8364",
+      "quantity": 8,
+      "rate": 62.43,
+      "amount": 499.44
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 3.48,
+    "blur_radius": 1.35,
+    "noise_sigma": 9.1,
+    "jpeg_quality": 58
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0106.pdf",
+    "image": "images/inv_ar_0106.jpg"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0041",
+  "layout": "ocr",
+  "invoice_number": "83330690",
+  "invoice_date": "2024-09-09",
+  "issue_time": "17:46:24",
+  "seller": "مجموعة الأصالة للمواد الغذائية",
+  "client": "مؤسسة السنابل للطباعة والنشر",
+  "seller_address": {
+    "building": "8717",
+    "street": "شارع الأمير سلطان",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "30246",
+    "additional": "2106"
+  },
+  "client_address": {
+    "building": "5295",
+    "street": "شارع التحلية",
+    "district": "حي العليا",
+    "city": "الرياض",
+    "postal_code": "12981",
+    "additional": "7520"
+  },
+  "seller_tax_id": "343898364037613",
+  "client_tax_id": "337918055269653",
+  "iban": "SA2360486661889241418328",
+  "currency": "SAR",
+  "net_total": 33127.24,
+  "vat_total": 4969.09,
+  "gross_total": 38096.33,
+  "items": [
+    {
+      "no": 1,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 16131.97,
+      "net_amount": 32263.94,
+      "vat_rate": 15,
+      "vat_amount": 4839.59,
+      "gross_amount": 37103.53
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 1,
+      "unit": "لفة",
+      "unit_price": 863.3,
+      "net_amount": 863.3,
+      "vat_rate": 15,
+      "vat_amount": 129.5,
+      "gross_amount": 992.8
+    }
+  ],
+  "qr_payload": "ATnZhdis2YXZiNi52Kkg2KfZhNij2LXYp9mE2Kkg2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2KkCDzM0Mzg5ODM2NDAzNzYxMwMUMjAyNC0wOS0wOVQxNzo0NjoyNFoECDM4MDk2LjMzBQc0OTY5LjA5",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.77,
+    "blur_radius": 0.38,
+    "noise_sigma": 2.5,
+    "jpeg_quality": 89
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0041.pdf",
+    "image": "images/inv_ar_0041.jpg"
+  }
+}

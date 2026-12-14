@@ -1,0 +1,119 @@
+{
+  "id": "inv_ar_0141",
+  "layout": "ocr",
+  "invoice_number": "69330327",
+  "invoice_date": "2025-08-17",
+  "issue_time": "10:09:43",
+  "seller": "مصنع الريادة للطباعة والنشر",
+  "client": "متجر الإتقان للخدمات اللوجستية",
+  "seller_address": {
+    "building": "3031",
+    "street": "طريق المدينة",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "12297",
+    "additional": "6955"
+  },
+  "client_address": {
+    "building": "7568",
+    "street": "شارع العروبة",
+    "district": "حي الشاطئ",
+    "city": "الدمام",
+    "postal_code": "25445",
+    "additional": "7008"
+  },
+  "seller_tax_id": "371024817175243",
+  "client_tax_id": "321495511274743",
+  "iban": "SA9160955168740903802146",
+  "currency": "SAR",
+  "net_total": 27844.66,
+  "vat_total": 4176.7,
+  "gross_total": 32021.36,
+  "items": [
+    {
+      "no": 1,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 1,
+      "unit": "اشتراك",
+      "unit_price": 4042.66,
+      "net_amount": 4042.66,
+      "vat_rate": 15,
+      "vat_amount": 606.4,
+      "gross_amount": 4649.06
+    },
+    {
+      "no": 2,
+      "description": "تصميم هوية بصرية",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 10481.65,
+      "net_amount": 20963.3,
+      "vat_rate": 15,
+      "vat_amount": 3144.5,
+      "gross_amount": 24107.8
+    },
+    {
+      "no": 3,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 263.21,
+      "net_amount": 789.63,
+      "vat_rate": 15,
+      "vat_amount": 118.44,
+      "gross_amount": 908.07
+    },
+    {
+      "no": 4,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 3,
+      "unit": "لفة",
+      "unit_price": 516.29,
+      "net_amount": 1548.87,
+      "vat_rate": 15,
+      "vat_amount": 232.33,
+      "gross_amount": 1781.2
+    },
+    {
+      "no": 5,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 12,
+      "unit": "علبة",
+      "unit_price": 34.39,
+      "net_amount": 412.68,
+      "vat_rate": 15,
+      "vat_amount": 61.9,
+      "gross_amount": 474.58
+    },
+    {
+      "no": 6,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 87.52,
+      "net_amount": 87.52,
+      "vat_rate": 15,
+      "vat_amount": 13.13,
+      "gross_amount": 100.65
+    }
+  ],
+  "qr_payload": "ATPZhdi12YbYuSDYp9mE2LHZitin2K/YqSDZhNmE2LfYqNin2LnYqSDZiNin2YTZhti02LECDzM3MTAyNDgxNzE3NTI0MwMUMjAyNS0wOC0xN1QxMDowOTo0M1oECDMyMDIxLjM2BQc0MTc2Ljcw",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.46,
+    "blur_radius": 0.48,
+    "noise_sigma": 3.0,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0141.pdf",
+    "image": "images/inv_ar_0141.jpg"
+  }
+}

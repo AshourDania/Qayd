@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0028",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "55237",
+  "invoice_date": "2025-09-01",
+  "bill_to": "سعود مشعل العتيبي",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-848831-20358",
+  "currency": "SAR",
+  "subtotal": 8816.58,
+  "discount_rate": 10,
+  "discount": 881.66,
+  "shipping": 225.5,
+  "total": 8160.42,
+  "balance_due": 8160.42,
+  "net_total": 8816.58,
+  "gross_total": 8160.42,
+  "items": [
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-5480",
+      "quantity": 6,
+      "rate": 63.18,
+      "amount": 379.08
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-9899",
+      "quantity": 5,
+      "rate": 1687.5,
+      "amount": 8437.5
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.52,
+    "blur_radius": 0.4,
+    "noise_sigma": 3.2,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0028.pdf",
+    "image": "images/inv_ar_0028.jpg"
+  }
+}

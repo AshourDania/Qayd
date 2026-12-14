@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0001",
+  "layout": "ocr",
+  "invoice_number": "94374605",
+  "invoice_date": "2024-07-28",
+  "issue_time": "18:47:57",
+  "seller": "مكتب الريادة للمستلزمات الطبية القابضة",
+  "client": "شركة الأفق للمقاولات العامة",
+  "seller_address": {
+    "building": "6925",
+    "street": "طريق المدينة",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "34087",
+    "additional": "2139"
+  },
+  "client_address": {
+    "building": "4733",
+    "street": "شارع الستين",
+    "district": "حي العليا",
+    "city": "الرياض",
+    "postal_code": "18628",
+    "additional": "2654"
+  },
+  "seller_tax_id": "394026542351163",
+  "client_tax_id": "315594078161843",
+  "iban": "SA1950475255341928327648",
+  "currency": "SAR",
+  "net_total": 11251.89,
+  "vat_total": 1687.78,
+  "gross_total": 12939.67,
+  "items": [
+    {
+      "no": 1,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 9734.94,
+      "net_amount": 9734.94,
+      "vat_rate": 15,
+      "vat_amount": 1460.24,
+      "gross_amount": 11195.18
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 3,
+      "unit": "لفة",
+      "unit_price": 505.65,
+      "net_amount": 1516.95,
+      "vat_rate": 15,
+      "vat_amount": 227.54,
+      "gross_amount": 1744.49
+    }
+  ],
+  "qr_payload": "AUjZhdmD2KrYqCDYp9mE2LHZitin2K/YqSDZhNmE2YXYs9iq2YTYstmF2KfYqiDYp9mE2LfYqNmK2Kkg2KfZhNmC2KfYqNi22KkCDzM5NDAyNjU0MjM1MTE2MwMUMjAyNC0wNy0yOFQxODo0Nzo1N1oECDEyOTM5LjY3BQcxNjg3Ljc4",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.57,
+    "blur_radius": 0.35,
+    "noise_sigma": 2.4,
+    "jpeg_quality": 89
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0001.pdf",
+    "image": "images/inv_ar_0001.jpg"
+  }
+}

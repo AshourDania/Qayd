@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0185",
+  "layout": "ocr",
+  "invoice_number": "44263695",
+  "invoice_date": "2025-09-08",
+  "issue_time": "13:45:29",
+  "seller": "متجر الوفاء للاستشارات الهندسية وشركاه",
+  "client": "مكتب السنابل للتقنية المحدودة",
+  "seller_address": {
+    "building": "8984",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "32733",
+    "additional": "2581"
+  },
+  "client_address": {
+    "building": "9504",
+    "street": "شارع الستين",
+    "district": "حي العقربية",
+    "city": "الخبر",
+    "postal_code": "22974",
+    "additional": "7988"
+  },
+  "seller_tax_id": "303265097753963",
+  "client_tax_id": "373794871485523",
+  "iban": "SA1610821371184254768182",
+  "currency": "SAR",
+  "net_total": 2947.52,
+  "vat_total": 442.12,
+  "gross_total": 3389.64,
+  "items": [
+    {
+      "no": 1,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 119.83,
+      "net_amount": 119.83,
+      "vat_rate": 15,
+      "vat_amount": 17.97,
+      "gross_amount": 137.8
+    },
+    {
+      "no": 2,
+      "description": "حبر طابعة أصلي",
+      "quantity": 4,
+      "unit": "حبة",
+      "unit_price": 347.48,
+      "net_amount": 1389.92,
+      "vat_rate": 15,
+      "vat_amount": 208.49,
+      "gross_amount": 1598.41
+    },
+    {
+      "no": 3,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 1180.55,
+      "net_amount": 1180.55,
+      "vat_rate": 15,
+      "vat_amount": 177.08,
+      "gross_amount": 1357.63
+    },
+    {
+      "no": 4,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 257.22,
+      "net_amount": 257.22,
+      "vat_rate": 15,
+      "vat_amount": 38.58,
+      "gross_amount": 295.8
+    }
+  ],
+  "qr_payload": "AUjZhdiq2KzYsSDYp9mE2YjZgdin2KEg2YTZhNin2LPYqti02KfYsdin2Kog2KfZhNmH2YbYr9iz2YrYqSDZiNi02LHZg9in2YcCDzMwMzI2NTA5Nzc1Mzk2MwMUMjAyNS0wOS0wOFQxMzo0NToyOVoEBzMzODkuNjQFBjQ0Mi4xMg==",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.72,
+    "blur_radius": 0.36,
+    "noise_sigma": 4.8,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0185.pdf",
+    "image": "images/inv_ar_0185.jpg"
+  }
+}

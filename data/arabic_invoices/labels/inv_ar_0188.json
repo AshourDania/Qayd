@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0188",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "39828",
+  "invoice_date": "2026-07-02",
+  "bill_to": "نورة ياسر الغامدي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-770513-63223",
+  "currency": "SAR",
+  "subtotal": 10814.64,
+  "discount_rate": 5,
+  "discount": 540.73,
+  "shipping": 97.67,
+  "total": 10371.58,
+  "balance_due": 10371.58,
+  "net_total": 10814.64,
+  "gross_total": 10371.58,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-9966",
+      "quantity": 3,
+      "rate": 2037.52,
+      "amount": 6112.56
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-6710",
+      "quantity": 6,
+      "rate": 76.85,
+      "amount": 461.1
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-2456",
+      "quantity": 3,
+      "rate": 1413.66,
+      "amount": 4240.98
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.35,
+    "blur_radius": 0.23,
+    "noise_sigma": 3.7,
+    "jpeg_quality": 84
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0188.pdf",
+    "image": "images/inv_ar_0188.jpg"
+  }
+}

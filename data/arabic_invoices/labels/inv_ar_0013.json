@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0013",
+  "layout": "ocr",
+  "invoice_number": "61818612",
+  "invoice_date": "2024-11-11",
+  "issue_time": "15:59:45",
+  "seller": "مجموعة الشروق للتجارة والتوزيع المحدودة",
+  "client": "مصنع التميز للتسويق الرقمي",
+  "seller_address": {
+    "building": "9115",
+    "street": "طريق الملك فهد",
+    "district": "حي الشوقية",
+    "city": "مكة المكرمة",
+    "postal_code": "27459",
+    "additional": "6439"
+  },
+  "client_address": {
+    "building": "8213",
+    "street": "شارع الأمير سلطان",
+    "district": "حي النعيم",
+    "city": "جدة",
+    "postal_code": "25972",
+    "additional": "1251"
+  },
+  "seller_tax_id": "344997278755883",
+  "client_tax_id": "367533963605763",
+  "iban": "SA7420621745961586578091",
+  "currency": "SAR",
+  "net_total": 22399.29,
+  "vat_total": 3359.89,
+  "gross_total": 25759.18,
+  "items": [
+    {
+      "no": 1,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 17620.47,
+      "net_amount": 17620.47,
+      "vat_rate": 15,
+      "vat_amount": 2643.07,
+      "gross_amount": 20263.54
+    },
+    {
+      "no": 2,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 984.04,
+      "net_amount": 1968.08,
+      "vat_rate": 15,
+      "vat_amount": 295.21,
+      "gross_amount": 2263.29
+    },
+    {
+      "no": 3,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 4,
+      "unit": "كيس",
+      "unit_price": 73.69,
+      "net_amount": 294.76,
+      "vat_rate": 15,
+      "vat_amount": 44.21,
+      "gross_amount": 338.97
+    },
+    {
+      "no": 4,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1257.99,
+      "net_amount": 2515.98,
+      "vat_rate": 15,
+      "vat_amount": 377.4,
+      "gross_amount": 2893.38
+    }
+  ],
+  "qr_payload": "AUrZhdis2YXZiNi52Kkg2KfZhNi02LHZiNmCINmE2YTYqtis2KfYsdipINmI2KfZhNiq2YjYstmK2Lkg2KfZhNmF2K3Yr9mI2K/YqQIPMzQ0OTk3Mjc4NzU1ODgzAxQyMDI0LTExLTExVDE1OjU5OjQ1WgQIMjU3NTkuMTgFBzMzNTkuODk=",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.94,
+    "blur_radius": 0.3,
+    "noise_sigma": 2.7,
+    "jpeg_quality": 87
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0013.pdf",
+    "image": "images/inv_ar_0013.jpg"
+  }
+}

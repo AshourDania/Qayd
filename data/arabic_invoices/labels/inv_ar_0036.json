@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0036",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "65460",
+  "invoice_date": "2026-06-16",
+  "bill_to": "لطيفة فهد العمري",
+  "ship_to": "مكة المكرمة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2026-710527-62534",
+  "currency": "SAR",
+  "subtotal": 4859.84,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 74.38,
+  "total": 4934.22,
+  "balance_due": 4934.22,
+  "net_total": 4859.84,
+  "gross_total": 4934.22,
+  "items": [
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-5961",
+      "quantity": 8,
+      "rate": 607.48,
+      "amount": 4859.84
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.26,
+    "blur_radius": 0.77,
+    "noise_sigma": 7.6,
+    "jpeg_quality": 75
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0036.pdf",
+    "image": "images/inv_ar_0036.jpg"
+  }
+}

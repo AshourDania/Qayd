@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0024",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "77861",
+  "invoice_date": "2026-01-20",
+  "bill_to": "لطيفة تركي السبيعي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-838237-68493",
+  "currency": "SAR",
+  "subtotal": 119569.62,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 187.88,
+  "total": 119757.5,
+  "balance_due": 119757.5,
+  "net_total": 119569.62,
+  "gross_total": 119757.5,
+  "items": [
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-7095",
+      "quantity": 8,
+      "rate": 13411.47,
+      "amount": 107291.76
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-3255",
+      "quantity": 8,
+      "rate": 1444.63,
+      "amount": 11557.04
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-6150",
+      "quantity": 9,
+      "rate": 53.03,
+      "amount": 477.27
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-2858",
+      "quantity": 5,
+      "rate": 48.71,
+      "amount": 243.55
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.94,
+    "blur_radius": 0.5,
+    "noise_sigma": 2.9,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0024.pdf",
+    "image": "images/inv_ar_0024.jpg"
+  }
+}

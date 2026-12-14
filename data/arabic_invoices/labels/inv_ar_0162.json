@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0162",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "66431",
+  "invoice_date": "2024-07-17",
+  "bill_to": "بندر نورة الغامدي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2024-398624-31704",
+  "currency": "SAR",
+  "subtotal": 73200.96,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 206.29,
+  "total": 73407.25,
+  "balance_due": 73407.25,
+  "net_total": 73200.96,
+  "gross_total": 73407.25,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-9326",
+      "quantity": 9,
+      "rate": 4789.21,
+      "amount": 43102.89
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-7292",
+      "quantity": 7,
+      "rate": 3068.91,
+      "amount": 21482.37
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-3346",
+      "quantity": 6,
+      "rate": 1435.95,
+      "amount": 8615.7
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.59,
+    "blur_radius": 0.45,
+    "noise_sigma": 4.9,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0162.pdf",
+    "image": "images/inv_ar_0162.jpg"
+  }
+}

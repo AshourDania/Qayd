@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0014",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "98815",
+  "invoice_date": "2026-02-22",
+  "bill_to": "نايف فهد العمري",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-716113-49210",
+  "currency": "SAR",
+  "subtotal": 49876.33,
+  "discount_rate": 20,
+  "discount": 9975.27,
+  "shipping": 124.33,
+  "total": 40025.39,
+  "balance_due": 40025.39,
+  "net_total": 49876.33,
+  "gross_total": 40025.39,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-5161",
+      "quantity": 3,
+      "rate": 2128.75,
+      "amount": 6386.25
+    },
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-1153",
+      "quantity": 8,
+      "rate": 5436.26,
+      "amount": 43490.08
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.02,
+    "blur_radius": 0.89,
+    "noise_sigma": 7.7,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0014.pdf",
+    "image": "images/inv_ar_0014.jpg"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "inv_ar_0178",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "78697",
+  "invoice_date": "2025-04-05",
+  "bill_to": "إبراهيم عمر الرشيدي",
+  "ship_to": "الرياض، منطقة الرياض، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-517848-92103",
+  "currency": "SAR",
+  "subtotal": 963.68,
+  "discount_rate": 10,
+  "discount": 96.37,
+  "shipping": 229.49,
+  "total": 1096.8,
+  "balance_due": 1096.8,
+  "net_total": 963.68,
+  "gross_total": 1096.8,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-2959",
+      "quantity": 5,
+      "rate": 145.64,
+      "amount": 728.2
+    },
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-8525",
+      "quantity": 4,
+      "rate": 58.87,
+      "amount": 235.48
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 94
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0178.pdf",
+    "image": "images/inv_ar_0178.jpg"
+  }
+}

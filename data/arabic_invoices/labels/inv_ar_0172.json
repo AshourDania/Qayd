@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0172",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "60700",
+  "invoice_date": "2024-06-07",
+  "bill_to": "رغد عبدالله السبيعي",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "توصيل في نفس اليوم",
+  "order_id": "SA-2024-288238-31435",
+  "currency": "SAR",
+  "subtotal": 2233.97,
+  "discount_rate": 10,
+  "discount": 223.4,
+  "shipping": 50.43,
+  "total": 2061.0,
+  "balance_due": 2061.0,
+  "net_total": 2233.97,
+  "gross_total": 2061.0,
+  "items": [
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-8133",
+      "quantity": 1,
+      "rate": 2044.93,
+      "amount": 2044.93
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-3947",
+      "quantity": 2,
+      "rate": 94.52,
+      "amount": 189.04
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.01,
+    "blur_radius": 0.41,
+    "noise_sigma": 3.3,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0172.pdf",
+    "image": "images/inv_ar_0172.jpg"
+  }
+}

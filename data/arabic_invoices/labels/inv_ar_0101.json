@@ -1,0 +1,61 @@
+{
+  "id": "inv_ar_0101",
+  "layout": "ocr",
+  "invoice_number": "13670974",
+  "invoice_date": "2025-06-02",
+  "issue_time": "16:24:19",
+  "seller": "متجر القمة للطباعة والنشر",
+  "client": "مكتب الإتقان للتسويق الرقمي القابضة",
+  "seller_address": {
+    "building": "4010",
+    "street": "شارع صاري",
+    "district": "حي الياسمين",
+    "city": "الرياض",
+    "postal_code": "32007",
+    "additional": "3229"
+  },
+  "client_address": {
+    "building": "7564",
+    "street": "شارع التحلية",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "21012",
+    "additional": "6140"
+  },
+  "seller_tax_id": "334327560417763",
+  "client_tax_id": "356124815698573",
+  "iban": "SA7180112382965772429543",
+  "currency": "SAR",
+  "net_total": 143.1,
+  "vat_total": 21.47,
+  "gross_total": 164.57,
+  "items": [
+    {
+      "no": 1,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 2,
+      "unit": "كيس",
+      "unit_price": 71.55,
+      "net_amount": 143.1,
+      "vat_rate": 15,
+      "vat_amount": 21.47,
+      "gross_amount": 164.57
+    }
+  ],
+  "qr_payload": "AS/Zhdiq2KzYsSDYp9mE2YLZhdipINmE2YTYt9io2KfYudipINmI2KfZhNmG2LTYsQIPMzM0MzI3NTYwNDE3NzYzAxQyMDI1LTA2LTAyVDE2OjI0OjE5WgQGMTY0LjU3BQUyMS40Nw==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 93
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0101.pdf",
+    "image": "images/inv_ar_0101.jpg"
+  }
+}

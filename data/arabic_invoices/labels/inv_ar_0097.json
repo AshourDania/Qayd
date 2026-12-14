@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0097",
+  "layout": "ocr",
+  "invoice_number": "75965276",
+  "invoice_date": "2024-10-02",
+  "issue_time": "08:06:47",
+  "seller": "شركة الريادة للتسويق الرقمي",
+  "client": "مؤسسة الفجر للمستلزمات الطبية المحدودة",
+  "seller_address": {
+    "building": "3203",
+    "street": "شارع الستين",
+    "district": "حي النميص",
+    "city": "أبها",
+    "postal_code": "23749",
+    "additional": "8986"
+  },
+  "client_address": {
+    "building": "9037",
+    "street": "شارع صاري",
+    "district": "حي النعيم",
+    "city": "جدة",
+    "postal_code": "33458",
+    "additional": "9837"
+  },
+  "seller_tax_id": "334778485880063",
+  "client_tax_id": "316756770028423",
+  "iban": "SA1180778280647969545009",
+  "currency": "SAR",
+  "net_total": 5703.72,
+  "vat_total": 855.56,
+  "gross_total": 6559.28,
+  "items": [
+    {
+      "no": 1,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 1,
+      "unit": "طن",
+      "unit_price": 3208.14,
+      "net_amount": 3208.14,
+      "vat_rate": 15,
+      "vat_amount": 481.22,
+      "gross_amount": 3689.36
+    },
+    {
+      "no": 2,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 3,
+      "unit": "لفة",
+      "unit_price": 831.86,
+      "net_amount": 2495.58,
+      "vat_rate": 15,
+      "vat_amount": 374.34,
+      "gross_amount": 2869.92
+    }
+  ],
+  "qr_payload": "ATPYtNix2YPYqSDYp9mE2LHZitin2K/YqSDZhNmE2KrYs9mI2YrZgiDYp9mE2LHZgtmF2YoCDzMzNDc3ODQ4NTg4MDA2MwMUMjAyNC0xMC0wMlQwODowNjo0N1oEBzY1NTkuMjgFBjg1NS41Ng==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 95
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0097.pdf",
+    "image": "images/inv_ar_0097.jpg"
+  }
+}

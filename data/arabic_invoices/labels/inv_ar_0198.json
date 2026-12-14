@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0198",
+  "layout": "superstore",
+  "store_name": "متجر الدانة",
+  "invoice_number": "76688",
+  "invoice_date": "2026-04-13",
+  "bill_to": "تركي أحمد الزهراني",
+  "ship_to": "الخبر، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-354763-19753",
+  "currency": "SAR",
+  "subtotal": 25548.58,
+  "discount_rate": 15,
+  "discount": 3832.29,
+  "shipping": 34.93,
+  "total": 21751.22,
+  "balance_due": 21751.22,
+  "net_total": 25548.58,
+  "gross_total": 21751.22,
+  "items": [
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-5614",
+      "quantity": 9,
+      "rate": 2560.97,
+      "amount": 23048.73
+    },
+    {
+      "description": "رف كتب خشبي خمسة أدراج",
+      "category": "أثاث، رفوف",
+      "product_code": "FUR-BO-8370",
+      "quantity": 5,
+      "rate": 499.97,
+      "amount": 2499.85
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.17,
+    "blur_radius": 0.49,
+    "noise_sigma": 4.0,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0198.pdf",
+    "image": "images/inv_ar_0198.jpg"
+  }
+}

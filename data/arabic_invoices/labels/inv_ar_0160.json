@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0160",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "86216",
+  "invoice_date": "2025-08-18",
+  "bill_to": "ريم يوسف البلوي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-788976-29670",
+  "currency": "SAR",
+  "subtotal": 1297.32,
+  "discount_rate": 15,
+  "discount": 194.6,
+  "shipping": 198.51,
+  "total": 1301.23,
+  "balance_due": 1301.23,
+  "net_total": 1297.32,
+  "gross_total": 1301.23,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-9368",
+      "quantity": 4,
+      "rate": 324.33,
+      "amount": 1297.32
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.7,
+    "blur_radius": 0.36,
+    "noise_sigma": 3.3,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0160.pdf",
+    "image": "images/inv_ar_0160.jpg"
+  }
+}

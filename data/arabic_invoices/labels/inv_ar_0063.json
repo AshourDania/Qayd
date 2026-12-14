@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0063",
+  "layout": "ocr",
+  "invoice_number": "23459168",
+  "invoice_date": "2025-04-21",
+  "issue_time": "21:05:18",
+  "seller": "مكتب الدانة للأثاث المكتبي المحدودة",
+  "client": "مؤسسة الأفق للتجارة والتوزيع",
+  "seller_address": {
+    "building": "9328",
+    "street": "شارع العروبة",
+    "district": "حي الدفاع",
+    "city": "المدينة المنورة",
+    "postal_code": "29041",
+    "additional": "1852"
+  },
+  "client_address": {
+    "building": "7375",
+    "street": "شارع صاري",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "13984",
+    "additional": "3381"
+  },
+  "seller_tax_id": "369594636887253",
+  "client_tax_id": "388744956213723",
+  "iban": "SA3255961143519066984902",
+  "currency": "SAR",
+  "net_total": 18586.04,
+  "vat_total": 2787.9,
+  "gross_total": 21373.94,
+  "items": [
+    {
+      "no": 1,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 11253.2,
+      "net_amount": 11253.2,
+      "vat_rate": 15,
+      "vat_amount": 1687.98,
+      "gross_amount": 12941.18
+    },
+    {
+      "no": 2,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1190.61,
+      "net_amount": 2381.22,
+      "vat_rate": 15,
+      "vat_amount": 357.18,
+      "gross_amount": 2738.4
+    },
+    {
+      "no": 3,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 920.86,
+      "net_amount": 920.86,
+      "vat_rate": 15,
+      "vat_amount": 138.13,
+      "gross_amount": 1058.99
+    },
+    {
+      "no": 4,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 20,
+      "unit": "كيس",
+      "unit_price": 87.2,
+      "net_amount": 1744.0,
+      "vat_rate": 15,
+      "vat_amount": 261.6,
+      "gross_amount": 2005.6
+    },
+    {
+      "no": 5,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1143.38,
+      "net_amount": 2286.76,
+      "vat_rate": 15,
+      "vat_amount": 343.01,
+      "gross_amount": 2629.77
+    }
+  ],
+  "qr_payload": "AULZhdmD2KrYqCDYp9mE2K/Yp9mG2Kkg2YTZhNij2KvYp9irINin2YTZhdmD2KrYqNmKINin2YTZhdit2K/ZiNiv2KkCDzM2OTU5NDYzNjg4NzI1MwMUMjAyNS0wNC0yMVQyMTowNToxOFoECDIxMzczLjk0BQcyNzg3Ljkw",
+  "render": {
+    "digits": "western",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.32,
+    "blur_radius": 0.6,
+    "noise_sigma": 8.1,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0063.pdf",
+    "image": "images/inv_ar_0063.jpg"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "inv_ar_0006",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "53404",
+  "invoice_date": "2026-02-22",
+  "bill_to": "أحمد تركي السبيعي",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-708792-44795",
+  "currency": "SAR",
+  "subtotal": 35765.87,
+  "discount_rate": 10,
+  "discount": 3576.59,
+  "shipping": 174.69,
+  "total": 32363.97,
+  "balance_due": 32363.97,
+  "net_total": 35765.87,
+  "gross_total": 32363.97,
+  "items": [
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-4728",
+      "quantity": 5,
+      "rate": 185.9,
+      "amount": 929.5
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-4164",
+      "quantity": 4,
+      "rate": 22.13,
+      "amount": 88.52
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-2137",
+      "quantity": 7,
+      "rate": 2513.05,
+      "amount": 17591.35
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-9346",
+      "quantity": 5,
+      "rate": 3431.3,
+      "amount": 17156.5
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 92
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0006.pdf",
+    "image": "images/inv_ar_0006.jpg"
+  }
+}

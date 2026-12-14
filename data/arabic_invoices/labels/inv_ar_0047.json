@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0047",
+  "layout": "ocr",
+  "invoice_number": "75645462",
+  "invoice_date": "2024-08-02",
+  "issue_time": "09:21:10",
+  "seller": "مصنع البيان للتجارة والتوزيع",
+  "client": "مكتب الريادة للمواد الغذائية وشركاه",
+  "seller_address": {
+    "building": "2493",
+    "street": "شارع صاري",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "17058",
+    "additional": "7078"
+  },
+  "client_address": {
+    "building": "7052",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الموظفين",
+    "city": "أبها",
+    "postal_code": "12462",
+    "additional": "5313"
+  },
+  "seller_tax_id": "306987205061493",
+  "client_tax_id": "373103241714673",
+  "iban": "SA6655743490211586938068",
+  "currency": "SAR",
+  "net_total": 10557.92,
+  "vat_total": 1583.69,
+  "gross_total": 12141.61,
+  "items": [
+    {
+      "no": 1,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 3,
+      "unit": "ساعة",
+      "unit_price": 270.7,
+      "net_amount": 812.1,
+      "vat_rate": 15,
+      "vat_amount": 121.82,
+      "gross_amount": 933.92
+    },
+    {
+      "no": 2,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1229.42,
+      "net_amount": 1229.42,
+      "vat_rate": 15,
+      "vat_amount": 184.41,
+      "gross_amount": 1413.83
+    },
+    {
+      "no": 3,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 43.14,
+      "net_amount": 86.28,
+      "vat_rate": 15,
+      "vat_amount": 12.94,
+      "gross_amount": 99.22
+    },
+    {
+      "no": 4,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 933.45,
+      "net_amount": 1866.9,
+      "vat_rate": 15,
+      "vat_amount": 280.04,
+      "gross_amount": 2146.94
+    },
+    {
+      "no": 5,
+      "description": "اشتراك سنوي في نظام محاسبي سحابي",
+      "quantity": 2,
+      "unit": "اشتراك",
+      "unit_price": 3281.61,
+      "net_amount": 6563.22,
+      "vat_rate": 15,
+      "vat_amount": 984.48,
+      "gross_amount": 7547.7
+    }
+  ],
+  "qr_payload": "ATXZhdi12YbYuSDYp9mE2KjZitin2YYg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuQIPMzA2OTg3MjA1MDYxNDkzAxQyMDI0LTA4LTAyVDA5OjIxOjEwWgQIMTIxNDEuNjEFBzE1ODMuNjk=",
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.6,
+    "blur_radius": 0.4,
+    "noise_sigma": 2.5,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0047.pdf",
+    "image": "images/inv_ar_0047.jpg"
+  }
+}

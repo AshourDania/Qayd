@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0140",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "34607",
+  "invoice_date": "2026-05-18",
+  "bill_to": "عمر عبدالله المطيري",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-189170-84727",
+  "currency": "SAR",
+  "subtotal": 1923.19,
+  "discount_rate": 10,
+  "discount": 192.32,
+  "shipping": 17.58,
+  "total": 1748.45,
+  "balance_due": 1748.45,
+  "net_total": 1923.19,
+  "gross_total": 1748.45,
+  "items": [
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-6496",
+      "quantity": 6,
+      "rate": 264.93,
+      "amount": 1589.58
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-3666",
+      "quantity": 1,
+      "rate": 41.56,
+      "amount": 41.56
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-4471",
+      "quantity": 9,
+      "rate": 32.45,
+      "amount": 292.05
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.26,
+    "blur_radius": 0.79,
+    "noise_sigma": 6.6,
+    "jpeg_quality": 69
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0140.pdf",
+    "image": "images/inv_ar_0140.jpg"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "inv_ar_0149",
+  "layout": "ocr",
+  "invoice_number": "78978156",
+  "invoice_date": "2026-08-01",
+  "issue_time": "09:08:20",
+  "seller": "مؤسسة الوفاء للأثاث المكتبي القابضة",
+  "client": "متجر الواحة للاستشارات الهندسية وشركاه",
+  "seller_address": {
+    "building": "6108",
+    "street": "شارع الثلاثين",
+    "district": "حي الحزام الذهبي",
+    "city": "الخبر",
+    "postal_code": "32472",
+    "additional": "3523"
+  },
+  "client_address": {
+    "building": "2731",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الريان",
+    "city": "بريدة",
+    "postal_code": "22915",
+    "additional": "7317"
+  },
+  "seller_tax_id": "373144158331173",
+  "client_tax_id": "303037637153983",
+  "iban": "SA1855983631462491271130",
+  "currency": "SAR",
+  "net_total": 3742.16,
+  "vat_total": 561.33,
+  "gross_total": 4303.49,
+  "items": [
+    {
+      "no": 1,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 3,
+      "unit": "رحلة",
+      "unit_price": 882.26,
+      "net_amount": 2646.78,
+      "vat_rate": 15,
+      "vat_amount": 397.02,
+      "gross_amount": 3043.8
+    },
+    {
+      "no": 2,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 2,
+      "unit": "ساعة",
+      "unit_price": 547.69,
+      "net_amount": 1095.38,
+      "vat_rate": 15,
+      "vat_amount": 164.31,
+      "gross_amount": 1259.69
+    }
+  ],
+  "qr_payload": "AULZhdik2LPYs9ipINin2YTZiNmB2KfYoSDZhNmE2KPYq9in2Ksg2KfZhNmF2YPYqtio2Yog2KfZhNmC2KfYqNi22KkCDzM3MzE0NDE1ODMzMTE3MwMUMjAyNi0wOC0wMVQwOTowODoyMFoEBzQzMDMuNDkFBjU2MS4zMw==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 0.06,
+    "blur_radius": 0.93,
+    "noise_sigma": 12.7,
+    "resample_factor": 0.59,
+    "jpeg_quality": 55
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0149.pdf",
+    "image": "images/inv_ar_0149.jpg"
+  }
+}

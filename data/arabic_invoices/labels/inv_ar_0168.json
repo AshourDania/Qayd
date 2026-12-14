@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0168",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "83373",
+  "invoice_date": "2025-12-14",
+  "bill_to": "عمر لطيفة الرشيدي",
+  "ship_to": "حائل، منطقة حائل، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2025-883945-11398",
+  "currency": "SAR",
+  "subtotal": 45912.8,
+  "discount_rate": 15,
+  "discount": 6886.92,
+  "shipping": 114.66,
+  "total": 39140.54,
+  "balance_due": 39140.54,
+  "net_total": 45912.8,
+  "gross_total": 39140.54,
+  "items": [
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-6668",
+      "quantity": 8,
+      "rate": 5739.1,
+      "amount": 45912.8
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.28,
+    "blur_radius": 0.32,
+    "noise_sigma": 2.2,
+    "jpeg_quality": 89
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0168.pdf",
+    "image": "images/inv_ar_0168.jpg"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0095",
+  "layout": "ocr",
+  "invoice_number": "87812909",
+  "invoice_date": "2025-12-01",
+  "issue_time": "10:45:19",
+  "seller": "شركة الواحة للخدمات اللوجستية",
+  "client": "متجر الصفوة للتجارة والتوزيع",
+  "seller_address": {
+    "building": "6770",
+    "street": "طريق الملك عبدالعزيز",
+    "district": "حي الثقبة",
+    "city": "الخبر",
+    "postal_code": "27544",
+    "additional": "2119"
+  },
+  "client_address": {
+    "building": "1229",
+    "street": "شارع الأمير ماجد",
+    "district": "حي الشاطئ",
+    "city": "جدة",
+    "postal_code": "34455",
+    "additional": "4138"
+  },
+  "seller_tax_id": "303108907140143",
+  "client_tax_id": "301193932501243",
+  "iban": "SA2140280138759271256638",
+  "currency": "SAR",
+  "net_total": 19988.44,
+  "vat_total": 2998.27,
+  "gross_total": 22986.71,
+  "items": [
+    {
+      "no": 1,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 906.28,
+      "net_amount": 2718.84,
+      "vat_rate": 15,
+      "vat_amount": 407.83,
+      "gross_amount": 3126.67
+    },
+    {
+      "no": 2,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 463.18,
+      "net_amount": 463.18,
+      "vat_rate": 15,
+      "vat_amount": 69.48,
+      "gross_amount": 532.66
+    },
+    {
+      "no": 3,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 5602.14,
+      "net_amount": 16806.42,
+      "vat_rate": 15,
+      "vat_amount": 2520.96,
+      "gross_amount": 19327.38
+    }
+  ],
+  "qr_payload": "ATfYtNix2YPYqSDYp9mE2YjYp9it2Kkg2YTZhNiu2K/Zhdin2Kog2KfZhNmE2YjYrNiz2KrZitipAg8zMDMxMDg5MDcxNDAxNDMDFDIwMjUtMTItMDFUMTA6NDU6MTlaBAgyMjk4Ni43MQUHMjk5OC4yNw==",
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.77,
+    "blur_radius": 0.29,
+    "noise_sigma": 3.3,
+    "jpeg_quality": 82
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0095.pdf",
+    "image": "images/inv_ar_0095.jpg"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0164",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "65731",
+  "invoice_date": "2025-03-16",
+  "bill_to": "منيرة راكان العتيبي",
+  "ship_to": "تبوك، منطقة تبوك، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-609089-38697",
+  "currency": "SAR",
+  "subtotal": 2391.12,
+  "discount_rate": 10,
+  "discount": 239.11,
+  "shipping": 106.97,
+  "total": 2258.98,
+  "balance_due": 2258.98,
+  "net_total": 2391.12,
+  "gross_total": 2258.98,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-6203",
+      "quantity": 6,
+      "rate": 398.52,
+      "amount": 2391.12
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.21,
+    "blur_radius": 0.21,
+    "noise_sigma": 4.1,
+    "jpeg_quality": 90
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0164.pdf",
+    "image": "images/inv_ar_0164.jpg"
+  }
+}

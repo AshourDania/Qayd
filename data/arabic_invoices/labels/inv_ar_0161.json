@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0161",
+  "layout": "ocr",
+  "invoice_number": "45349744",
+  "invoice_date": "2026-01-11",
+  "issue_time": "11:29:20",
+  "seller": "متجر الواحة للتجارة والتوزيع",
+  "client": "مصنع الأصالة للمواد الغذائية",
+  "seller_address": {
+    "building": "8698",
+    "street": "شارع الثلاثين",
+    "district": "حي الريان",
+    "city": "بريدة",
+    "postal_code": "15141",
+    "additional": "1558"
+  },
+  "client_address": {
+    "building": "1392",
+    "street": "شارع الثلاثين",
+    "district": "حي المنسك",
+    "city": "أبها",
+    "postal_code": "13392",
+    "additional": "3168"
+  },
+  "seller_tax_id": "328369294455113",
+  "client_tax_id": "366829732702163",
+  "iban": "SA6760866526834155999101",
+  "currency": "SAR",
+  "net_total": 47204.52,
+  "vat_total": 7080.67,
+  "gross_total": 54285.19,
+  "items": [
+    {
+      "no": 1,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 2,
+      "unit": "خدمة",
+      "unit_price": 13933.27,
+      "net_amount": 27866.54,
+      "vat_rate": 15,
+      "vat_amount": 4179.98,
+      "gross_amount": 32046.52
+    },
+    {
+      "no": 2,
+      "description": "تصميم هوية بصرية",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 8387.62,
+      "net_amount": 8387.62,
+      "vat_rate": 15,
+      "vat_amount": 1258.14,
+      "gross_amount": 9645.76
+    },
+    {
+      "no": 3,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 3650.12,
+      "net_amount": 10950.36,
+      "vat_rate": 15,
+      "vat_amount": 1642.55,
+      "gross_amount": 12592.91
+    }
+  ],
+  "qr_payload": "ATXZhdiq2KzYsSDYp9mE2YjYp9it2Kkg2YTZhNiq2KzYp9ix2Kkg2YjYp9mE2KrZiNiy2YrYuQIPMzI4MzY5Mjk0NDU1MTEzAxQyMDI2LTAxLTExVDExOjI5OjIwWgQINTQyODUuMTkFBzcwODAuNjc=",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 2.08,
+    "blur_radius": 0.87,
+    "noise_sigma": 6.5,
+    "jpeg_quality": 77
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0161.pdf",
+    "image": "images/inv_ar_0161.jpg"
+  }
+}

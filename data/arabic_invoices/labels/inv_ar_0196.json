@@ -1,0 +1,69 @@
+{
+  "id": "inv_ar_0196",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "73790",
+  "invoice_date": "2024-11-16",
+  "bill_to": "نورة عبدالله العسيري",
+  "ship_to": "مكة المكرمة، منطقة مكة المكرمة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2024-925189-18566",
+  "currency": "SAR",
+  "subtotal": 34687.6,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 218.99,
+  "total": 34906.59,
+  "balance_due": 34906.59,
+  "net_total": 34687.6,
+  "gross_total": 34906.59,
+  "items": [
+    {
+      "description": "دباسة مكتبية كبيرة",
+      "category": "مستلزمات مكتبية، أدوات",
+      "product_code": "OFF-FA-3823",
+      "quantity": 7,
+      "rate": 78.9,
+      "amount": 552.3
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-3553",
+      "quantity": 5,
+      "rate": 5134.53,
+      "amount": 25672.65
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-4240",
+      "quantity": 7,
+      "rate": 1162.6,
+      "amount": 8138.2
+    },
+    {
+      "description": "ملفات تنظيم بلاستيكية",
+      "category": "مستلزمات مكتبية، تخزين",
+      "product_code": "OFF-ST-8677",
+      "quantity": 3,
+      "rate": 108.15,
+      "amount": 324.45
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 90
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0196.pdf",
+    "image": "images/inv_ar_0196.jpg"
+  }
+}

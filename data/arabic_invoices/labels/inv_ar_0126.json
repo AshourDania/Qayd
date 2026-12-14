@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0126",
+  "layout": "superstore",
+  "store_name": "سوق المدار",
+  "invoice_number": "28201",
+  "invoice_date": "2025-06-28",
+  "bill_to": "أحمد تركي الخالدي",
+  "ship_to": "أبها، منطقة عسير، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2025-833232-42576",
+  "currency": "SAR",
+  "subtotal": 110806.07,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 122.38,
+  "total": 110928.45,
+  "balance_due": 110928.45,
+  "net_total": 110806.07,
+  "gross_total": 110928.45,
+  "items": [
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-6620",
+      "quantity": 6,
+      "rate": 5250.23,
+      "amount": 31501.38
+    },
+    {
+      "description": "آلة نسخ مستندات",
+      "category": "تقنية، آلات",
+      "product_code": "TEC-MA-6918",
+      "quantity": 6,
+      "rate": 11893.74,
+      "amount": 71362.44
+    },
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-1937",
+      "quantity": 7,
+      "rate": 1050.11,
+      "amount": 7350.77
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-2641",
+      "quantity": 6,
+      "rate": 98.58,
+      "amount": 591.48
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.91,
+    "blur_radius": 0.44,
+    "noise_sigma": 3.2,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0126.pdf",
+    "image": "images/inv_ar_0126.jpg"
+  }
+}

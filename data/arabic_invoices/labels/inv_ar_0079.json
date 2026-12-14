@@ -1,0 +1,108 @@
+{
+  "id": "inv_ar_0079",
+  "layout": "ocr",
+  "invoice_number": "15019076",
+  "invoice_date": "2024-03-13",
+  "issue_time": "18:08:30",
+  "seller": "مؤسسة المستقبل للاستشارات الهندسية المحدودة",
+  "client": "مصنع الأصالة للتجارة والتوزيع",
+  "seller_address": {
+    "building": "2517",
+    "street": "شارع الخليج",
+    "district": "حي قباء",
+    "city": "المدينة المنورة",
+    "postal_code": "26815",
+    "additional": "9192"
+  },
+  "client_address": {
+    "building": "4116",
+    "street": "طريق الأمير محمد بن سلمان",
+    "district": "حي الزاهر",
+    "city": "مكة المكرمة",
+    "postal_code": "28158",
+    "additional": "6084"
+  },
+  "seller_tax_id": "368299629145043",
+  "client_tax_id": "361735743842153",
+  "iban": "SA2045218230768104091570",
+  "currency": "SAR",
+  "net_total": 13158.17,
+  "vat_total": 1973.74,
+  "gross_total": 15131.91,
+  "items": [
+    {
+      "no": 1,
+      "description": "حديد تسليح 12 مم",
+      "quantity": 1,
+      "unit": "طن",
+      "unit_price": 2766.61,
+      "net_amount": 2766.61,
+      "vat_rate": 15,
+      "vat_amount": 414.99,
+      "gross_amount": 3181.6
+    },
+    {
+      "no": 2,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 2,
+      "unit": "رحلة",
+      "unit_price": 749.65,
+      "net_amount": 1499.3,
+      "vat_rate": 15,
+      "vat_amount": 224.9,
+      "gross_amount": 1724.2
+    },
+    {
+      "no": 3,
+      "description": "حبر طابعة أصلي",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 143.84,
+      "net_amount": 431.52,
+      "vat_rate": 15,
+      "vat_amount": 64.73,
+      "gross_amount": 496.25
+    },
+    {
+      "no": 4,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 1,
+      "unit": "علبة",
+      "unit_price": 25.57,
+      "net_amount": 25.57,
+      "vat_rate": 15,
+      "vat_amount": 3.84,
+      "gross_amount": 29.41
+    },
+    {
+      "no": 5,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 8435.17,
+      "net_amount": 8435.17,
+      "vat_rate": 15,
+      "vat_amount": 1265.28,
+      "gross_amount": 9700.45
+    }
+  ],
+  "qr_payload": "AVLZhdik2LPYs9ipINin2YTZhdiz2KrZgtio2YQg2YTZhNin2LPYqti02KfYsdin2Kog2KfZhNmH2YbYr9iz2YrYqSDYp9mE2YXYrdiv2YjYr9ipAg8zNjgyOTk2MjkxNDUwNDMDFDIwMjQtMDMtMTNUMTg6MDg6MzBaBAgxNTEzMS45MQUHMTk3My43NA==",
+  "render": {
+    "digits": "western",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.34,
+    "blur_radius": 0.28,
+    "noise_sigma": 3.7,
+    "jpeg_quality": 81
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0079.pdf",
+    "image": "images/inv_ar_0079.jpg"
+  }
+}

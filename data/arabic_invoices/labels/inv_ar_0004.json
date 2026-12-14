@@ -1,0 +1,56 @@
+{
+  "id": "inv_ar_0004",
+  "layout": "superstore",
+  "store_name": "متجر الواحة",
+  "invoice_number": "17665",
+  "invoice_date": "2026-04-01",
+  "bill_to": "عبدالرحمن نورة العتيبي",
+  "ship_to": "المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2026-712554-72493",
+  "currency": "SAR",
+  "subtotal": 10556.96,
+  "discount_rate": 0,
+  "discount": 0.0,
+  "shipping": 59.63,
+  "total": 10616.59,
+  "balance_due": 10616.59,
+  "net_total": 10556.96,
+  "gross_total": 10616.59,
+  "items": [
+    {
+      "description": "كرسي دوار بمسند ظهر",
+      "category": "أثاث، كراسي",
+      "product_code": "FUR-CH-8454",
+      "quantity": 7,
+      "rate": 840.63,
+      "amount": 5884.41
+    },
+    {
+      "description": "ميكروويف منزلي، أحمر",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-8973",
+      "quantity": 5,
+      "rate": 934.51,
+      "amount": 4672.55
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -1.27,
+    "blur_radius": 0.74,
+    "noise_sigma": 7.1,
+    "jpeg_quality": 71
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0004.pdf",
+    "image": "images/inv_ar_0004.jpg"
+  }
+}

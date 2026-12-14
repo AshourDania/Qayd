@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0070",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "81137",
+  "invoice_date": "2026-09-26",
+  "bill_to": "أمل عمر الأحمدي",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الأولى",
+  "order_id": "SA-2026-670027-55569",
+  "currency": "SAR",
+  "subtotal": 39335.98,
+  "discount_rate": 15,
+  "discount": 5900.4,
+  "shipping": 117.81,
+  "total": 33553.39,
+  "balance_due": 33553.39,
+  "net_total": 39335.98,
+  "gross_total": 33553.39,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-1349",
+      "quantity": 8,
+      "rate": 846.53,
+      "amount": 6772.24
+    },
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-3207",
+      "quantity": 7,
+      "rate": 50.07,
+      "amount": 350.49
+    },
+    {
+      "description": "طاولة اجتماعات بيضاوية",
+      "category": "أثاث، طاولات",
+      "product_code": "FUR-TA-8951",
+      "quantity": 5,
+      "rate": 6442.65,
+      "amount": 32213.25
+    }
+  ],
+  "render": {
+    "digits": "western",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": 0.55,
+    "blur_radius": 0.35,
+    "noise_sigma": 3.1,
+    "jpeg_quality": 83
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0070.pdf",
+    "image": "images/inv_ar_0070.jpg"
+  }
+}

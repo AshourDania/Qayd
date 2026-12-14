@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0059",
+  "layout": "ocr",
+  "invoice_number": "36082023",
+  "invoice_date": "2024-05-28",
+  "issue_time": "13:59:32",
+  "seller": "شركة الرواد للطباعة والنشر المحدودة",
+  "client": "مكتب الريادة للأجهزة الكهربائية القابضة",
+  "seller_address": {
+    "building": "3971",
+    "street": "شارع صاري",
+    "district": "حي النعيم",
+    "city": "جدة",
+    "postal_code": "12782",
+    "additional": "9992"
+  },
+  "client_address": {
+    "building": "2198",
+    "street": "شارع الستين",
+    "district": "حي السليمانية",
+    "city": "تبوك",
+    "postal_code": "13207",
+    "additional": "5107"
+  },
+  "seller_tax_id": "350882100996883",
+  "client_tax_id": "314353682223943",
+  "iban": "SA4115397552314913577594",
+  "currency": "SAR",
+  "net_total": 5467.76,
+  "vat_total": 820.16,
+  "gross_total": 6287.92,
+  "items": [
+    {
+      "no": 1,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 84.34,
+      "net_amount": 84.34,
+      "vat_rate": 15,
+      "vat_amount": 12.65,
+      "gross_amount": 96.99
+    },
+    {
+      "no": 2,
+      "description": "حبر طابعة أصلي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 388.83,
+      "net_amount": 388.83,
+      "vat_rate": 15,
+      "vat_amount": 58.32,
+      "gross_amount": 447.15
+    },
+    {
+      "no": 3,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 2330.23,
+      "net_amount": 4660.46,
+      "vat_rate": 15,
+      "vat_amount": 699.07,
+      "gross_amount": 5359.53
+    },
+    {
+      "no": 4,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 334.13,
+      "net_amount": 334.13,
+      "vat_rate": 15,
+      "vat_amount": 50.12,
+      "gross_amount": 384.25
+    }
+  ],
+  "qr_payload": "AULYtNix2YPYqSDYp9mE2LHZiNin2K8g2YTZhNi32KjYp9i52Kkg2YjYp9mE2YbYtNixINin2YTZhdit2K/ZiNiv2KkCDzM1MDg4MjEwMDk5Njg4MwMUMjAyNC0wNS0yOFQxMzo1OTozMloEBzYyODcuOTIFBjgyMC4xNg==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.7,
+    "blur_radius": 0.77,
+    "noise_sigma": 8.1,
+    "jpeg_quality": 68
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0059.pdf",
+    "image": "images/inv_ar_0059.jpg"
+  }
+}

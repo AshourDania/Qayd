@@ -1,0 +1,75 @@
+{
+  "id": "inv_ar_0093",
+  "layout": "ocr",
+  "invoice_number": "61240239",
+  "invoice_date": "2026-05-25",
+  "issue_time": "13:24:23",
+  "seller": "شركة الرواد للمواد الغذائية المحدودة",
+  "client": "مجموعة المستقبل للاستشارات الهندسية",
+  "seller_address": {
+    "building": "9037",
+    "street": "طريق الملك فهد",
+    "district": "حي الريان",
+    "city": "الدمام",
+    "postal_code": "30176",
+    "additional": "5979"
+  },
+  "client_address": {
+    "building": "8593",
+    "street": "شارع التحلية",
+    "district": "حي المروج",
+    "city": "تبوك",
+    "postal_code": "11080",
+    "additional": "3523"
+  },
+  "seller_tax_id": "362991234785193",
+  "client_tax_id": "361064628792323",
+  "iban": "SA3440471462730147195979",
+  "currency": "SAR",
+  "net_total": 553.09,
+  "vat_total": 82.97,
+  "gross_total": 636.06,
+  "items": [
+    {
+      "no": 1,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 5,
+      "unit": "علبة",
+      "unit_price": 66.65,
+      "net_amount": 333.25,
+      "vat_rate": 15,
+      "vat_amount": 49.99,
+      "gross_amount": 383.24
+    },
+    {
+      "no": 2,
+      "description": "زيت زيتون بكر ممتاز 1 لتر",
+      "quantity": 4,
+      "unit": "حبة",
+      "unit_price": 54.96,
+      "net_amount": 219.84,
+      "vat_rate": 15,
+      "vat_amount": 32.98,
+      "gross_amount": 252.82
+    }
+  ],
+  "qr_payload": "AUTYtNix2YPYqSDYp9mE2LHZiNin2K8g2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2Kkg2KfZhNmF2K3Yr9mI2K/YqQIPMzYyOTkxMjM0Nzg1MTkzAxQyMDI2LTA1LTI1VDEzOjI0OjIzWgQGNjM2LjA2BQU4Mi45Nw==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "light",
+    "rotation_deg": -0.08,
+    "blur_radius": 0.41,
+    "noise_sigma": 3.9,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0093.pdf",
+    "image": "images/inv_ar_0093.jpg"
+  }
+}

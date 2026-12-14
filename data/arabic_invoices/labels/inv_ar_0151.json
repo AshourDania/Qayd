@@ -1,0 +1,98 @@
+{
+  "id": "inv_ar_0151",
+  "layout": "ocr",
+  "invoice_number": "76817911",
+  "invoice_date": "2024-06-06",
+  "issue_time": "10:43:48",
+  "seller": "شركة النماء للمواد الغذائية القابضة",
+  "client": "مكتب الأفق للتسويق الرقمي",
+  "seller_address": {
+    "building": "5003",
+    "street": "طريق المدينة",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "33800",
+    "additional": "8056"
+  },
+  "client_address": {
+    "building": "4380",
+    "street": "شارع الثلاثين",
+    "district": "حي العقربية",
+    "city": "الخبر",
+    "postal_code": "17351",
+    "additional": "7189"
+  },
+  "seller_tax_id": "357758474570543",
+  "client_tax_id": "358971480263253",
+  "iban": "SA6515487824556964430985",
+  "currency": "SAR",
+  "net_total": 7017.41,
+  "vat_total": 1052.62,
+  "gross_total": 8070.03,
+  "items": [
+    {
+      "no": 1,
+      "description": "شاشة عرض 27 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 1702.43,
+      "net_amount": 3404.86,
+      "vat_rate": 15,
+      "vat_amount": 510.73,
+      "gross_amount": 3915.59
+    },
+    {
+      "no": 2,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 10,
+      "unit": "كرتون",
+      "unit_price": 122.74,
+      "net_amount": 1227.4,
+      "vat_rate": 15,
+      "vat_amount": 184.11,
+      "gross_amount": 1411.51
+    },
+    {
+      "no": 3,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 2006.7,
+      "net_amount": 2006.7,
+      "vat_rate": 15,
+      "vat_amount": 301.01,
+      "gross_amount": 2307.71
+    },
+    {
+      "no": 4,
+      "description": "نقل بضائع داخل المدينة",
+      "quantity": 1,
+      "unit": "رحلة",
+      "unit_price": 378.45,
+      "net_amount": 378.45,
+      "vat_rate": 15,
+      "vat_amount": 56.77,
+      "gross_amount": 435.22
+    }
+  ],
+  "qr_payload": "AULYtNix2YPYqSDYp9mE2YbZhdin2KEg2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2Kkg2KfZhNmC2KfYqNi22KkCDzM1Nzc1ODQ3NDU3MDU0MwMUMjAyNC0wNi0wNlQxMDo0Mzo0OFoEBzgwNzAuMDMFBzEwNTIuNjI=",
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "ر.س",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 0.19,
+    "blur_radius": 1.04,
+    "noise_sigma": 9.3,
+    "resample_factor": 0.56,
+    "jpeg_quality": 59
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0151.pdf",
+    "image": "images/inv_ar_0151.jpg"
+  }
+}

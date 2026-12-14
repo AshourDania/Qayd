@@ -219,3 +219,29 @@ __marimo__/
 
 # Invoice ETL: files saved by the upload API
 data/uploads/
+
+# ---- Qayd project ----
+# Secrets: the real .env (with MOTHERDUCK_TOKEN) never goes to GitHub.
+# .env.example (placeholders only) does.
+!.env.example
+
+# Local DuckDB warehouse and DuckDB scratch files
+*.duckdb
+*.duckdb.wal
+export.parquet
+
+# dbt build output and logs (rebuilt by `run_dbt build`)
+transform/target/
+transform/logs/
+transform/dbt_packages/
+transform/.user.yml
+
+# Tesseract language files downloaded into the project (large, easy to re-download)
+tessdata/
+
+# Delivery zips and editor folders
+*.zip
+.vscode/
+.idea/
+invoice etl tokens/
+Run Website.txt

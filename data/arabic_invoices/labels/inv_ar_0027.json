@@ -1,0 +1,86 @@
+{
+  "id": "inv_ar_0027",
+  "layout": "ocr",
+  "invoice_number": "65907088",
+  "invoice_date": "2025-07-26",
+  "issue_time": "21:39:43",
+  "seller": "مكتب الواحة للتقنية",
+  "client": "مصنع القمة للمواد الغذائية وشركاه",
+  "seller_address": {
+    "building": "6040",
+    "street": "شارع الثلاثين",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "31619",
+    "additional": "1436"
+  },
+  "client_address": {
+    "building": "8775",
+    "street": "شارع الستين",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "29955",
+    "additional": "4728"
+  },
+  "seller_tax_id": "387298259526943",
+  "client_tax_id": "395888794705513",
+  "iban": "SA3510972896230913075626",
+  "currency": "SAR",
+  "net_total": 4273.37,
+  "vat_total": 641.01,
+  "gross_total": 4914.38,
+  "items": [
+    {
+      "no": 1,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 725.07,
+      "net_amount": 2175.21,
+      "vat_rate": 15,
+      "vat_amount": 326.28,
+      "gross_amount": 2501.49
+    },
+    {
+      "no": 2,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 421.64,
+      "net_amount": 421.64,
+      "vat_rate": 15,
+      "vat_amount": 63.25,
+      "gross_amount": 484.89
+    },
+    {
+      "no": 3,
+      "description": "كابل شبكة CAT6 بطول 305 متر",
+      "quantity": 2,
+      "unit": "لفة",
+      "unit_price": 838.26,
+      "net_amount": 1676.52,
+      "vat_rate": 15,
+      "vat_amount": 251.48,
+      "gross_amount": 1928.0
+    }
+  ],
+  "qr_payload": "ASTZhdmD2KrYqCDYp9mE2YjYp9it2Kkg2YTZhNiq2YLZhtmK2KkCDzM4NzI5ODI1OTUyNjk0MwMUMjAyNS0wNy0yNlQyMTozOTo0M1oEBzQ5MTQuMzgFBjY0MS4wMQ==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.13,
+    "blur_radius": 0.63,
+    "noise_sigma": 6.4,
+    "jpeg_quality": 80
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0027.pdf",
+    "image": "images/inv_ar_0027.jpg"
+  }
+}

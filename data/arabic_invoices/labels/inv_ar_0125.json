@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0125",
+  "layout": "ocr",
+  "invoice_number": "75997979",
+  "invoice_date": "2026-05-18",
+  "issue_time": "19:15:15",
+  "seller": "مصنع النخبة للمواد الغذائية",
+  "client": "متجر الصفوة للأجهزة الكهربائية وشركاه",
+  "seller_address": {
+    "building": "2587",
+    "street": "شارع الأمير سلطان",
+    "district": "حي الروضة",
+    "city": "الرياض",
+    "postal_code": "24691",
+    "additional": "9600"
+  },
+  "client_address": {
+    "building": "5724",
+    "street": "شارع الثلاثين",
+    "district": "حي الموظفين",
+    "city": "أبها",
+    "postal_code": "16591",
+    "additional": "3890"
+  },
+  "seller_tax_id": "391836264488693",
+  "client_tax_id": "346119524364023",
+  "iban": "SA5045223728179323023467",
+  "currency": "SAR",
+  "net_total": 9664.45,
+  "vat_total": 1449.67,
+  "gross_total": 11114.12,
+  "items": [
+    {
+      "no": 1,
+      "description": "حبر طابعة أصلي",
+      "quantity": 12,
+      "unit": "حبة",
+      "unit_price": 328.2,
+      "net_amount": 3938.4,
+      "vat_rate": 15,
+      "vat_amount": 590.76,
+      "gross_amount": 4529.16
+    },
+    {
+      "no": 2,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 1,
+      "unit": "خدمة",
+      "unit_price": 261.72,
+      "net_amount": 261.72,
+      "vat_rate": 15,
+      "vat_amount": 39.26,
+      "gross_amount": 300.98
+    },
+    {
+      "no": 3,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 20.44,
+      "net_amount": 20.44,
+      "vat_rate": 15,
+      "vat_amount": 3.07,
+      "gross_amount": 23.51
+    },
+    {
+      "no": 4,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 1814.63,
+      "net_amount": 5443.89,
+      "vat_rate": 15,
+      "vat_amount": 816.58,
+      "gross_amount": 6260.47
+    }
+  ],
+  "qr_payload": "ATPZhdi12YbYuSDYp9mE2YbYrtio2Kkg2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2KkCDzM5MTgzNjI2NDQ4ODY5MwMUMjAyNi0wNS0xOFQxOToxNToxNVoECDExMTE0LjEyBQcxNDQ5LjY3",
+  "render": {
+    "digits": "arabic",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -2.0,
+    "blur_radius": 0.52,
+    "noise_sigma": 9.0,
+    "jpeg_quality": 71
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0125.pdf",
+    "image": "images/inv_ar_0125.jpg"
+  }
+}

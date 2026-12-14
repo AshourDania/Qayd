@@ -1,0 +1,48 @@
+{
+  "id": "inv_ar_0192",
+  "layout": "superstore",
+  "store_name": "متجر الصفوة",
+  "invoice_number": "78376",
+  "invoice_date": "2026-09-10",
+  "bill_to": "منيرة عمر الشهري",
+  "ship_to": "بريدة، منطقة القصيم، المملكة العربية السعودية",
+  "ship_mode": "الدرجة الثانية",
+  "order_id": "SA-2026-242056-68707",
+  "currency": "SAR",
+  "subtotal": 1560.68,
+  "discount_rate": 10,
+  "discount": 156.07,
+  "shipping": 147.3,
+  "total": 1551.91,
+  "balance_due": 1551.91,
+  "net_total": 1560.68,
+  "gross_total": 1551.91,
+  "items": [
+    {
+      "description": "سماعات لاسلكية",
+      "category": "تقنية، ملحقات",
+      "product_code": "TEC-AC-6251",
+      "quantity": 2,
+      "rate": 780.34,
+      "amount": 1560.68
+    }
+  ],
+  "render": {
+    "digits": "mixed",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 1.43,
+    "blur_radius": 0.61,
+    "noise_sigma": 5.8,
+    "jpeg_quality": 74
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0192.pdf",
+    "image": "images/inv_ar_0192.jpg"
+  }
+}

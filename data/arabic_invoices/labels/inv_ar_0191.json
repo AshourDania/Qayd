@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0191",
+  "layout": "ocr",
+  "invoice_number": "13711597",
+  "invoice_date": "2025-01-06",
+  "issue_time": "08:41:59",
+  "seller": "مصنع الواحة للمواد الغذائية",
+  "client": "شركة الفجر للمستلزمات الطبية القابضة",
+  "seller_address": {
+    "building": "7141",
+    "street": "شارع الأمير سلطان",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "17176",
+    "additional": "9162"
+  },
+  "client_address": {
+    "building": "9768",
+    "street": "شارع التحلية",
+    "district": "حي النسيم",
+    "city": "مكة المكرمة",
+    "postal_code": "14177",
+    "additional": "3534"
+  },
+  "seller_tax_id": "346335157184093",
+  "client_tax_id": "308051208005643",
+  "iban": "SA9280592728270908144152",
+  "currency": "SAR",
+  "net_total": 3977.51,
+  "vat_total": 596.63,
+  "gross_total": 4574.14,
+  "items": [
+    {
+      "no": 1,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 1,
+      "unit": "كيس",
+      "unit_price": 60.27,
+      "net_amount": 60.27,
+      "vat_rate": 15,
+      "vat_amount": 9.04,
+      "gross_amount": 69.31
+    },
+    {
+      "no": 2,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 2,
+      "unit": "ساعة",
+      "unit_price": 279.83,
+      "net_amount": 559.66,
+      "vat_rate": 15,
+      "vat_amount": 83.95,
+      "gross_amount": 643.61
+    },
+    {
+      "no": 3,
+      "description": "خدمة صيانة أجهزة التكييف",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 1085.11,
+      "net_amount": 3255.33,
+      "vat_rate": 15,
+      "vat_amount": 488.3,
+      "gross_amount": 3743.63
+    },
+    {
+      "no": 4,
+      "description": "قفازات طبية مقاس متوسط",
+      "quantity": 5,
+      "unit": "علبة",
+      "unit_price": 20.45,
+      "net_amount": 102.25,
+      "vat_rate": 15,
+      "vat_amount": 15.34,
+      "gross_amount": 117.59
+    }
+  ],
+  "qr_payload": "ATPZhdi12YbYuSDYp9mE2YjYp9it2Kkg2YTZhNmF2YjYp9ivINin2YTYutiw2KfYptmK2KkCDzM0NjMzNTE1NzE4NDA5MwMUMjAyNS0wMS0wNlQwODo0MTo1OVoEBzQ1NzQuMTQFBjU5Ni42Mw==",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 2.22,
+    "blur_radius": 0.77,
+    "noise_sigma": 8.8,
+    "jpeg_quality": 71
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0191.pdf",
+    "image": "images/inv_ar_0191.jpg"
+  }
+}

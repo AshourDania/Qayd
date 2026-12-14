@@ -1,0 +1,105 @@
+{
+  "id": "inv_ar_0109",
+  "layout": "ocr",
+  "invoice_number": "70820382",
+  "invoice_date": "2024-01-17",
+  "issue_time": "21:17:57",
+  "seller": "مكتب النماء للتقنية القابضة",
+  "client": "مصنع المدار للاستشارات الهندسية وشركاه",
+  "seller_address": {
+    "building": "4868",
+    "street": "شارع الثلاثين",
+    "district": "حي الثقبة",
+    "city": "الخبر",
+    "postal_code": "22479",
+    "additional": "5902"
+  },
+  "client_address": {
+    "building": "3293",
+    "street": "شارع الثلاثين",
+    "district": "حي النزهة",
+    "city": "الدمام",
+    "postal_code": "28028",
+    "additional": "5057"
+  },
+  "seller_tax_id": "348520089434683",
+  "client_tax_id": "310548510174903",
+  "iban": "SA9615589357126611062737",
+  "currency": "SAR",
+  "net_total": 3058.27,
+  "vat_total": 458.75,
+  "gross_total": 3517.02,
+  "items": [
+    {
+      "no": 1,
+      "description": "موجه لاسلكي للشبكات",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 311.02,
+      "net_amount": 622.04,
+      "vat_rate": 15,
+      "vat_amount": 93.31,
+      "gross_amount": 715.35
+    },
+    {
+      "no": 2,
+      "description": "تمور خلاص فاخرة 3 كجم",
+      "quantity": 10,
+      "unit": "علبة",
+      "unit_price": 70.09,
+      "net_amount": 700.9,
+      "vat_rate": 15,
+      "vat_amount": 105.14,
+      "gross_amount": 806.04
+    },
+    {
+      "no": 3,
+      "description": "كمامات طبية ثلاثية الطبقات",
+      "quantity": 1,
+      "unit": "كرتون",
+      "unit_price": 101.64,
+      "net_amount": 101.64,
+      "vat_rate": 15,
+      "vat_amount": 15.25,
+      "gross_amount": 116.89
+    },
+    {
+      "no": 4,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 10,
+      "unit": "كيس",
+      "unit_price": 70.62,
+      "net_amount": 706.2,
+      "vat_rate": 15,
+      "vat_amount": 105.93,
+      "gross_amount": 812.13
+    },
+    {
+      "no": 5,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 927.49,
+      "net_amount": 927.49,
+      "vat_rate": 15,
+      "vat_amount": 139.12,
+      "gross_amount": 1066.61
+    }
+  ],
+  "qr_payload": "ATPZhdmD2KrYqCDYp9mE2YbZhdin2KEg2YTZhNiq2YLZhtmK2Kkg2KfZhNmC2KfYqNi22KkCDzM0ODUyMDA4OTQzNDY4MwMUMjAyNC0wMS0xN1QyMToxNzo1N1oEBzM1MTcuMDIFBjQ1OC43NQ==",
+  "render": {
+    "digits": "mixed",
+    "font": "Amiri",
+    "currency_label": "SAR",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "clean",
+    "jpeg_quality": 94
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0109.pdf",
+    "image": "images/inv_ar_0109.jpg"
+  }
+}

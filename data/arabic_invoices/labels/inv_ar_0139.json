@@ -1,0 +1,64 @@
+{
+  "id": "inv_ar_0139",
+  "layout": "ocr",
+  "invoice_number": "59022249",
+  "invoice_date": "2025-03-25",
+  "issue_time": "19:05:15",
+  "seller": "مجموعة الأفق للخدمات اللوجستية",
+  "client": "مجموعة الدانة للتسويق الرقمي",
+  "seller_address": {
+    "building": "2294",
+    "street": "شارع التحلية",
+    "district": "حي العزيزية",
+    "city": "مكة المكرمة",
+    "postal_code": "11408",
+    "additional": "7823"
+  },
+  "client_address": {
+    "building": "3988",
+    "street": "شارع الخليج",
+    "district": "حي الشوقية",
+    "city": "مكة المكرمة",
+    "postal_code": "28283",
+    "additional": "5907"
+  },
+  "seller_tax_id": "324728633302123",
+  "client_tax_id": "360650191792023",
+  "iban": "SA4555657041200928206678",
+  "currency": "SAR",
+  "net_total": 336.18,
+  "vat_total": 50.43,
+  "gross_total": 386.61,
+  "items": [
+    {
+      "no": 1,
+      "description": "ورق تصوير A4 عبوة 500 ورقة",
+      "quantity": 3,
+      "unit": "كرتون",
+      "unit_price": 112.06,
+      "net_amount": 336.18,
+      "vat_rate": 15,
+      "vat_amount": 50.43,
+      "gross_amount": 386.61
+    }
+  ],
+  "qr_payload": "ATnZhdis2YXZiNi52Kkg2KfZhNij2YHZgiDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2KkCDzMyNDcyODYzMzMwMjEyMwMUMjAyNS0wMy0yNVQxOTowNToxNVoEBjM4Ni42MQUFNTAuNDM=",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.5,
+    "blur_radius": 0.52,
+    "noise_sigma": 7.4,
+    "jpeg_quality": 79
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0139.pdf",
+    "image": "images/inv_ar_0139.jpg"
+  }
+}

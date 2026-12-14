@@ -1,0 +1,16 @@
+# Where dbt builds its tables.
+#   motherduck (default): the invoice_etl database in your MotherDuck
+#                         account. DuckDB reads MOTHERDUCK_TOKEN itself.
+#   local:                a DuckDB file on your computer, for trying
+#                         things out offline.
+invoice_etl:
+  target: motherduck
+  outputs:
+    motherduck:
+      type: duckdb
+      path: "md:{{ env_var('MOTHERDUCK_DATABASE', 'invoice_etl') }}"
+      threads: 4
+    local:
+      type: duckdb
+      path: "{{ env_var('LOCAL_WAREHOUSE', 'invoice_etl.duckdb') }}"
+      threads: 4

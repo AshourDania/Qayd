@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0145",
+  "layout": "ocr",
+  "invoice_number": "20572666",
+  "invoice_date": "2026-04-29",
+  "issue_time": "08:00:01",
+  "seller": "مؤسسة القمة للاستشارات الهندسية وشركاه",
+  "client": "مجموعة الجزيرة للتقنية وشركاه",
+  "seller_address": {
+    "building": "7265",
+    "street": "طريق الملك فهد",
+    "district": "حي الوسيطاء",
+    "city": "حائل",
+    "postal_code": "15277",
+    "additional": "8433"
+  },
+  "client_address": {
+    "building": "4056",
+    "street": "شارع التحلية",
+    "district": "حي الثقبة",
+    "city": "الخبر",
+    "postal_code": "20729",
+    "additional": "4175"
+  },
+  "seller_tax_id": "358263128196483",
+  "client_tax_id": "325311060920983",
+  "iban": "SA2060364041209117911244",
+  "currency": "SAR",
+  "net_total": 25023.41,
+  "vat_total": 3753.51,
+  "gross_total": 28776.92,
+  "items": [
+    {
+      "no": 1,
+      "description": "مكتب خشبي مع أدراج",
+      "quantity": 3,
+      "unit": "حبة",
+      "unit_price": 2805.66,
+      "net_amount": 8416.98,
+      "vat_rate": 15,
+      "vat_amount": 1262.55,
+      "gross_amount": 9679.53
+    },
+    {
+      "no": 2,
+      "description": "حملة إعلانية على منصات التواصل",
+      "quantity": 3,
+      "unit": "خدمة",
+      "unit_price": 4755.23,
+      "net_amount": 14265.69,
+      "vat_rate": 15,
+      "vat_amount": 2139.85,
+      "gross_amount": 16405.54
+    },
+    {
+      "no": 3,
+      "description": "أرز بسمتي 10 كجم",
+      "quantity": 20,
+      "unit": "كيس",
+      "unit_price": 76.47,
+      "net_amount": 1529.4,
+      "vat_rate": 15,
+      "vat_amount": 229.41,
+      "gross_amount": 1758.81
+    },
+    {
+      "no": 4,
+      "description": "كرسي مكتبي طبي",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 811.34,
+      "net_amount": 811.34,
+      "vat_rate": 15,
+      "vat_amount": 121.7,
+      "gross_amount": 933.04
+    }
+  ],
+  "qr_payload": "AUjZhdik2LPYs9ipINin2YTZgtmF2Kkg2YTZhNin2LPYqti02KfYsdin2Kog2KfZhNmH2YbYr9iz2YrYqSDZiNi02LHZg9in2YcCDzM1ODI2MzEyODE5NjQ4MwMUMjAyNi0wNC0yOVQwODowMDowMVoECDI4Nzc2LjkyBQczNzUzLjUx",
+  "render": {
+    "digits": "western",
+    "font": "Noto Kufi Arabic",
+    "currency_label": "SAR",
+    "bilingual_title": true,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "heavy",
+    "rotation_deg": 1.5,
+    "blur_radius": 1.09,
+    "noise_sigma": 9.9,
+    "jpeg_quality": 51
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0145.pdf",
+    "image": "images/inv_ar_0145.jpg"
+  }
+}

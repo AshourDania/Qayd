@@ -1,0 +1,97 @@
+{
+  "id": "inv_ar_0009",
+  "layout": "ocr",
+  "invoice_number": "63238057",
+  "invoice_date": "2026-08-03",
+  "issue_time": "10:03:16",
+  "seller": "مصنع الجزيرة للخدمات اللوجستية القابضة",
+  "client": "مجموعة الجزيرة للأثاث المكتبي المحدودة",
+  "seller_address": {
+    "building": "2245",
+    "street": "طريق المدينة",
+    "district": "حي العوالي",
+    "city": "المدينة المنورة",
+    "postal_code": "14339",
+    "additional": "5941"
+  },
+  "client_address": {
+    "building": "2983",
+    "street": "طريق المدينة",
+    "district": "حي النقرة",
+    "city": "حائل",
+    "postal_code": "22377",
+    "additional": "9728"
+  },
+  "seller_tax_id": "333092327193743",
+  "client_tax_id": "352991241904963",
+  "iban": "SA0750518506716572628498",
+  "currency": "SAR",
+  "net_total": 9925.9,
+  "vat_total": 1488.89,
+  "gross_total": 11414.79,
+  "items": [
+    {
+      "no": 1,
+      "description": "أسمنت بورتلاندي كيس 50 كجم",
+      "quantity": 10,
+      "unit": "كيس",
+      "unit_price": 14.52,
+      "net_amount": 145.2,
+      "vat_rate": 15,
+      "vat_amount": 21.78,
+      "gross_amount": 166.98
+    },
+    {
+      "no": 2,
+      "description": "جهاز حاسب محمول 15 بوصة",
+      "quantity": 2,
+      "unit": "حبة",
+      "unit_price": 3629.62,
+      "net_amount": 7259.24,
+      "vat_rate": 15,
+      "vat_amount": 1088.89,
+      "gross_amount": 8348.13
+    },
+    {
+      "no": 3,
+      "description": "ساعات استشارة هندسية",
+      "quantity": 1,
+      "unit": "ساعة",
+      "unit_price": 551.55,
+      "net_amount": 551.55,
+      "vat_rate": 15,
+      "vat_amount": 82.73,
+      "gross_amount": 634.28
+    },
+    {
+      "no": 4,
+      "description": "طابعة ليزر متعددة الوظائف",
+      "quantity": 1,
+      "unit": "حبة",
+      "unit_price": 1969.91,
+      "net_amount": 1969.91,
+      "vat_rate": 15,
+      "vat_amount": 295.49,
+      "gross_amount": 2265.4
+    }
+  ],
+  "qr_payload": "AUjZhdi12YbYuSDYp9mE2KzYstmK2LHYqSDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2Kkg2KfZhNmC2KfYqNi22KkCDzMzMzA5MjMyNzE5Mzc0MwMUMjAyNi0wOC0wM1QxMDowMzoxNloECDExNDE0Ljc5BQcxNDg4Ljg5",
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Naskh Arabic",
+    "currency_label": "ر.س",
+    "bilingual_title": false,
+    "hijri_date_shown": true
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": 0.84,
+    "blur_radius": 0.63,
+    "noise_sigma": 6.4,
+    "jpeg_quality": 75
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0009.pdf",
+    "image": "images/inv_ar_0009.jpg"
+  }
+}

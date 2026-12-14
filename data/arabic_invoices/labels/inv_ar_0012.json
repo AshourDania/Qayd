@@ -1,0 +1,72 @@
+{
+  "id": "inv_ar_0012",
+  "layout": "superstore",
+  "store_name": "سوق النخبة",
+  "invoice_number": "52372",
+  "invoice_date": "2025-07-23",
+  "bill_to": "تركي منيرة الخالدي",
+  "ship_to": "الدمام، المنطقة الشرقية، المملكة العربية السعودية",
+  "ship_mode": "شحن عادي",
+  "order_id": "SA-2025-789606-81118",
+  "currency": "SAR",
+  "subtotal": 12274.07,
+  "discount_rate": 10,
+  "discount": 1227.41,
+  "shipping": 35.69,
+  "total": 11082.35,
+  "balance_due": 11082.35,
+  "net_total": 12274.07,
+  "gross_total": 11082.35,
+  "items": [
+    {
+      "description": "أقلام حبر جاف عبوة 50",
+      "category": "مستلزمات مكتبية، فنون",
+      "product_code": "OFF-AR-6260",
+      "quantity": 6,
+      "rate": 53.58,
+      "amount": 321.48
+    },
+    {
+      "description": "هاتف ذكي 128 جيجابايت",
+      "category": "تقنية، هواتف",
+      "product_code": "TEC-PH-6403",
+      "quantity": 2,
+      "rate": 4630.93,
+      "amount": 9261.86
+    },
+    {
+      "description": "غلاية كهربائية ستانلس",
+      "category": "أجهزة منزلية، مستلزمات مكتبية",
+      "product_code": "OFF-AP-5722",
+      "quantity": 7,
+      "rate": 291.17,
+      "amount": 2038.19
+    },
+    {
+      "description": "ظروف بريدية مقاس كبير",
+      "category": "مستلزمات مكتبية، ظروف",
+      "product_code": "OFF-EN-1601",
+      "quantity": 7,
+      "rate": 93.22,
+      "amount": 652.54
+    }
+  ],
+  "render": {
+    "digits": "arabic",
+    "font": "Noto Sans Arabic",
+    "currency_label": "ريال",
+    "bilingual_title": false,
+    "hijri_date_shown": false
+  },
+  "scan": {
+    "profile": "medium",
+    "rotation_deg": -0.08,
+    "blur_radius": 0.51,
+    "noise_sigma": 6.2,
+    "jpeg_quality": 78
+  },
+  "files": {
+    "pdf": "pdf/inv_ar_0012.pdf",
+    "image": "images/inv_ar_0012.jpg"
+  }
+}
